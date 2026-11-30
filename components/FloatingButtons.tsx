@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { MessageCircle, ArrowUp } from 'lucide-react';
+import { MessageCircle, ArrowUp, UsersRound } from 'lucide-react';
 
 export const FloatingButtons: React.FC = () => {
   const [showTopBtn, setShowTopBtn] = useState(false);
@@ -14,6 +14,20 @@ export const FloatingButtons: React.FC = () => {
 
   return (
     <>
+      <a
+        href="https://profile.google/@canalsupremavideos"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Comunidade Suprema: mais de 50 mil seguidores nas redes (abre em nova aba)"
+        className="fixed bottom-[max(0.75rem,env(safe-area-inset-bottom))] left-[max(0.5rem,env(safe-area-inset-left))] z-40 inline-flex min-h-12 max-w-[min(10rem,calc(100vw-9.5rem))] items-center gap-1.5 rounded-2xl border border-[#b99855] bg-[#1a1a2e] px-2.5 py-1.5 leading-tight text-white shadow-lg hover:bg-[#282844] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b99855] sm:bottom-6 sm:left-6 sm:max-w-none sm:gap-2 sm:px-4"
+      >
+        <UsersRound size={18} className="shrink-0 text-[#f0ce88]" aria-hidden="true" />
+        <span>
+          <span className="block text-xs font-bold">Comunidade Suprema</span>
+          <span className="block text-[10px] text-[#f0ce88]">Mais de 50 mil seguidores</span>
+        </span>
+      </a>
+
       {/* Floating Action WhatsApp Button */}
       <div className="floating-contact-actions fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
         {showTopBtn && (
