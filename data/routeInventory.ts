@@ -17,3 +17,4 @@ staticRoutes.push("/como-encontrar-clientes","/como-encontrar-clientes/grupos","
 staticRoutes.push('/criacao-de-sites/oeste-paulista');
 
 staticRoutes.push('/monetizacao-de-conteudo-com-ia');
+staticRoutes.push('/site-express-servicos');

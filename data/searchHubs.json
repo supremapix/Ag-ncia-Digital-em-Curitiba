@@ -1,762 +1,911 @@
 [
-  {
-    "path": "/criacao-de-sites",
-    "title": "Criação de sites: projeto, localidades e escolhas | Suprema",
-    "heading": "Um site pensado para o seu negócio.",
-    "intro": "Defina o que sua empresa precisa comunicar, onde atende e qual ação o visitante deve conseguir realizar. Este guia reúne os caminhos para escolher o projeto e consultar a presença local sem confundir criação do site com mensalidade regional.",
-    "description": "Compare formatos de site e encontre os guias de localidades. Criação por R$ 1.680; plano regional separado, mínimo de 11 bairros por R$ 220/mês.",
-    "sections": [
-      {
-        "title": "Primeiro, escolha a função do site",
-        "text": "Um site institucional apresenta a empresa, os serviços e os meios de contato. Uma landing page concentra a comunicação em uma oferta específica. Uma loja virtual precisa contemplar catálogo, pagamento e operação de pedidos. Sistemas têm requisitos próprios. A proposta deve explicitar páginas, conteúdo, integrações e responsabilidades; esses formatos não são automaticamente incluídos na mesma oferta.",
-        "links": [
-          [
-            "Conhecer os serviços e seus escopos",
-            "/servicos"
-          ],
-          [
-            "Guia para escolher seu projeto",
-            "/criacao-de-sites/como-escolher"
-          ],
-          [
-            "Criação de sites em Curitiba: passo a passo",
-            "/criacao-de-sites/curitiba/passo-a-passo"
-          ]
-        ]
-      },
-      {
-        "title": "Depois, delimite a área de atendimento",
-        "text": "Informe as localidades em que sua empresa realmente atende e como presta o serviço: no endereço do cliente, à distância ou em um ponto físico verdadeiro. Esses dados orientam o conteúdo do site. Uma página sobre uma cidade não comprova a existência de uma filial e não representa contratação de cobertura regional.",
-        "links": [
-          [
-            "Pesquisar por capital e UF",
-            "/criacao-de-sites/capitais"
-          ],
-          [
-            "Consultar localidades e simular bairros de Curitiba",
-            "/presenca-local"
-          ]
-        ]
-      },
-      {
-        "title": "Guias estaduais já disponíveis",
-        "text": "Nesta etapa, os guias estaduais publicados são Paraná, Santa Catarina e Rio Grande do Sul. Eles organizam caminhos locais existentes. Para os demais estados, comece pelo catálogo de capitais e descreva sua necessidade; não há um preço estadual automático.",
-        "links": [
-          [
-            "Criação de sites no Paraná",
-            "/sites-em-parana"
-          ],
-          [
-            "Criação de sites em Santa Catarina",
-            "/sites-em-santa-catarina"
-          ],
-          [
-            "Criação de sites no Rio Grande do Sul",
-            "/sites-em-rio-grande-do-sul"
-          ]
-        ]
-      },
-      {
-        "title": "Guia para empresas do Oeste Paulista",
-        "text": "Confira exemplos práticos para estruturar o site de empresas em Presidente Prudente, Araçatuba, Assis e Birigui. A proposta local dessas cidades é separada do simulador de Curitiba.",
-        "links": [
-          [
-            "Criação de sites no Oeste Paulista",
-            "/criacao-de-sites/oeste-paulista"
-          ]
-        ]
-      },
-      {
-        "title": "O que preparar para conversar com a Suprema",
-        "text": "Separe os serviços prioritários, a área atendida, a identidade visual disponível, os textos e imagens que você pode utilizar e os canais de contato. Avise se já existe site ou domínio para que a proposta considere o que deve ser preservado. Prazos, revisões e entregas precisam estar definidos antes do início.",
-        "links": [
-          [
-            "Ver projetos do portfólio",
-            "/portfolio"
-          ],
-          [
-            "Solicitar contato",
-            "/contato"
-          ]
-        ]
-      }
+ {
+  "path": "/criacao-de-sites",
+  "title": "Criação de sites: projeto, localidades e escolhas | Suprema",
+  "heading": "Um site pensado para o seu negócio.",
+  "intro": "Defina o que sua empresa precisa comunicar, onde atende e qual ação o visitante deve conseguir realizar. Este guia reúne os caminhos para escolher o projeto e consultar a presença local sem confundir criação do site com mensalidade regional.",
+  "description": "Compare formatos de site e encontre os guias de localidades. Criação por R$ 1.680; plano regional separado, mínimo de 11 bairros por R$ 220/mês.",
+  "sections": [
+   {
+    "title": "Primeiro, escolha a função do site",
+    "text": "Um site institucional apresenta a empresa, os serviços e os meios de contato. Uma landing page concentra a comunicação em uma oferta específica. Uma loja virtual precisa contemplar catálogo, pagamento e operação de pedidos. Sistemas têm requisitos próprios. A proposta deve explicitar páginas, conteúdo, integrações e responsabilidades; esses formatos não são automaticamente incluídos na mesma oferta.",
+    "links": [
+     [
+      "Conhecer os serviços e seus escopos",
+      "/servicos"
+     ],
+     [
+      "Guia para escolher seu projeto",
+      "/criacao-de-sites/como-escolher"
+     ],
+     [
+      "Criação de sites em Curitiba: passo a passo",
+      "/criacao-de-sites/curitiba/passo-a-passo"
+     ],
+     [
+      "Site Express Serviços",
+      "/site-express-servicos"
+     ]
     ]
-  },
-  {
-    "path": "/criacao-de-sites/capitais",
-    "title": "Criação de sites nas capitais: pesquisa por UF | Suprema",
-    "heading": "Encontre o caminho da sua capital.",
-    "intro": "Pesquise a capital e consulte a classificação das localidades antes de definir a área do projeto. O catálogo reúne fontes municipais e do IBGE, com data e limites de cada base. Uma lista geográfica não equivale a uma oferta para contratar a cidade inteira.",
-    "description": "Pesquise as 27 capitais por nome ou UF e consulte bairros, distritos e regiões administrativas com fontes e limites. Valores territoriais sob consulta.",
-    "sections": [
-      {
-        "title": "Como usar esta pesquisa",
-        "text": "Escolha a capital no diretório abaixo. O link abre o catálogo com a capital selecionada, onde você pode buscar a localidade, conferir a fonte e informar nomes ausentes. As bases são publicadas por etapas: a ausência de uma lista não significa ausência de bairros. Confira a data territorial, especialmente nos recortes do Censo 2022.",
-        "links": [
-          [
-            "Entender os formatos de projeto",
-            "/criacao-de-sites/como-escolher"
-          ]
-        ]
-      },
-      {
-        "title": "Bairro, distrito e região administrativa não são equivalentes",
-        "text": "Curitiba mantém 75 bairros no seletor. São Paulo está organizado nesta base por distritos, sem tratá-los como bairros. Para Brasília, o catálogo apresenta regiões administrativas do Distrito Federal. Belo Horizonte identifica bairros populares para endereçamento. Os rótulos da fonte são preservados; as unidades não são somadas como se tivessem o mesmo escopo comercial.",
-        "links": [
-          [
-            "Bairros de Curitiba",
-            "/bairros-curitiba"
-          ],
-          [
-            "Ver condições e fontes no catálogo",
-            "/presenca-local"
-          ]
-        ]
-      },
-      {
-        "title": "Páginas locais já publicadas no Sul",
-        "text": "As páginas de Curitiba, Florianópolis e Porto Alegre continuam nos endereços existentes. Este diretório não cria versões concorrentes para essas cidades. Para outras capitais, o caminho nesta etapa é a consulta do catálogo e o levantamento de escopo, sem anunciar escritório local nem resultados de busca.",
-        "links": [
-          [
-            "Criação de sites em Curitiba",
-            "/site-em/curitiba"
-          ],
-          [
-            "Criação de sites em Florianópolis",
-            "/site-em/florianopolis"
-          ],
-          [
-            "Criação de sites em Porto Alegre",
-            "/site-em/porto-alegre"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Depois, delimite a área de atendimento",
+    "text": "Informe as localidades em que sua empresa realmente atende e como presta o serviço: no endereço do cliente, à distância ou em um ponto físico verdadeiro. Esses dados orientam o conteúdo do site. Uma página sobre uma cidade não comprova a existência de uma filial e não representa contratação de cobertura regional.",
+    "links": [
+     [
+      "Pesquisar por capital e UF",
+      "/criacao-de-sites/capitais"
+     ],
+     [
+      "Consultar localidades e simular bairros de Curitiba",
+      "/presenca-local"
+     ]
     ]
-  },
-  {
-    "path": "/criacao-de-sites/como-escolher",
-    "title": "Como escolher site, landing page e presença local | Suprema",
-    "heading": "Escolha pelo que seu cliente precisa fazer.",
-    "intro": "Antes de escolher um formato, descreva a tarefa principal do visitante: entender um serviço, pedir um orçamento, comprar um produto ou acompanhar um processo. Essa decisão ajuda a separar o que pertence ao site e o que depende de uma operação adicional.",
-    "description": "Guia para comparar site institucional, landing page, loja virtual e presença local. Saiba o que definir na proposta e como separar os investimentos.",
-    "sections": [
-      {
-        "title": "Apresentar a empresa ou concentrar uma oferta?",
-        "text": "Quando o visitante precisa conhecer diferentes serviços, equipe e formas de atendimento, um site institucional organiza essas informações em páginas e seções. Quando a conversa gira em torno de uma oferta específica, uma landing page pode concentrar explicação, dúvidas e contato. A escolha depende do conteúdo necessário, e não de uma promessa de conversão.",
-        "links": [
-          [
-            "Comparar os serviços disponíveis",
-            "/servicos"
-          ]
-        ]
-      },
-      {
-        "title": "Vender online exige definir a operação",
-        "text": "Para uma loja, liste produtos, variações, formas de pagamento, entrega e quem atualizará o catálogo. Integrações e taxas de terceiros precisam ser discutidas separadamente. Se o objetivo é organizar rotinas, cadastros ou fluxos internos, descreva os usuários e processos antes de pedir um sistema. Não presuma que e-commerce ou software estejam incluídos na criação do site por R$ 1.680.",
-        "links": [
-          [
-            "Ver exemplos de projetos",
-            "/portfolio"
-          ]
-        ]
-      },
-      {
-        "title": "Presença local é um trabalho separado",
-        "text": "O site apresenta sua empresa; o plano regional trabalha presença e visibilidade nas localidades contratadas. Na simulação de Curitiba, o mínimo é 11 bairros por R$ 220/mês. De 11 a 29, são R$ 20 por bairro; a partir de 30, todos ficam por R$ 10 cada. Não há garantia de posição no Google, prazo de ranking ou volume de vendas. Cidades, estados e regiões administrativas exigem proposta específica.",
-        "links": [
-          [
-            "Simular e conferir condições",
-            "/presenca-local"
-          ],
-          [
-            "Entender SEO local",
-            "/seo-local-curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "Leve estas definições para a proposta",
-        "text": "Confirme o conteúdo a produzir, as páginas previstas, quem aprova materiais, as integrações, a manutenção e as condições de renovação. Peça que prazos e entregas sejam registrados. Enquanto o plano regional mensal estiver ativo, a Suprema assume a renovação anual do domínio e mantém a hospedagem incluída após os 60 meses iniciais; a mensalidade regional continua paga. Sem plano ativo, consulte a renovação.",
-        "links": [
-          [
-            "Conversar sobre o projeto",
-            "/contato"
-          ],
-          [
-            "Pesquisar localidades",
-            "/criacao-de-sites/capitais"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Guias estaduais já disponíveis",
+    "text": "Nesta etapa, os guias estaduais publicados são Paraná, Santa Catarina e Rio Grande do Sul. Eles organizam caminhos locais existentes. Para os demais estados, comece pelo catálogo de capitais e descreva sua necessidade; não há um preço estadual automático.",
+    "links": [
+     [
+      "Criação de sites no Paraná",
+      "/sites-em-parana"
+     ],
+     [
+      "Criação de sites em Santa Catarina",
+      "/sites-em-santa-catarina"
+     ],
+     [
+      "Criação de sites no Rio Grande do Sul",
+      "/sites-em-rio-grande-do-sul"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes",
-    "title": "Como encontrar clientes para serviços sem depender de mensagens em massa | Suprema",
-    "heading": "Como encontrar clientes para serviços sem depender de mensagens em massa",
-    "intro": "Um guia prático para identificar pedidos reais, organizar oportunidades e conectar grupos, buscas e um site claro. Comece por um canal e respeite a privacidade de quem participa.",
-    "description": "Um guia prático para identificar pedidos reais, organizar oportunidades e conectar grupos, buscas e um site claro. Comece por um canal e respeite a privacidade de quem participa.",
-    "sections": [
-      {
-        "title": "Comece pelo problema que você resolve",
-        "text": "Escolha um serviço, uma região em que realmente atende e o perfil de cliente. “Preciso de um site para minha clínica” é diferente de uma conversa genérica sobre marketing. Anote o problema apresentado, o contexto e a data antes de oferecer algo. Uma manifestação de interesse não autoriza adicionar a pessoa a campanhas.",
-        "links": [
-          [
-            "Encontrar pedidos em grupos",
-            "/como-encontrar-clientes/grupos"
-          ]
-        ]
-      },
-      {
-        "title": "Encontre intenção, não apenas uma lista de contatos",
-        "text": "Um pedido de indicação, uma pergunta sobre orçamento e uma dificuldade relatada podem abrir uma conversa. Pesquise combinações do serviço com cidade e necessidade. A existência de uma empresa no Google ou de um perfil no LinkedIn não prova interesse em contratar. Priorize pedidos explícitos e não compre listas.",
-        "links": [
-          [
-            "Pesquisar no Google e no LinkedIn",
-            "/como-encontrar-clientes/google-linkedin"
-          ]
-        ]
-      },
-      {
-        "title": "Faça seu site responder à próxima pergunta",
-        "text": "Depois de uma indicação, a pessoa precisa confirmar o que você faz, onde atende, ver exemplos autorizados e encontrar um contato. Organize serviços reais em páginas claras, com dúvidas frequentes e condições verificáveis. Isso ajuda visitantes e mecanismos de busca a entender a oferta, mas não garante ranking, indicação por IA ou vendas.",
-        "links": [
-          [
-            "Transformar interesse em conversa",
-            "/como-encontrar-clientes/site-e-conteudo"
-          ],
-          [
-            "Conhecer os serviços da Suprema",
-            "/servicos"
-          ]
-        ]
-      },
-      {
-        "title": "Registre o mínimo necessário e acompanhe o resultado",
-        "text": "Use um controle simples de oportunidades com origem, necessidade e próxima ação. Separe contato encontrado, conversa iniciada, orçamento e contratação. Uma resposta negativa encerra a abordagem. Compare os canais pelas conversas pertinentes e propostas reais, não pelo tamanho da lista.",
-        "links": [
-          [
-            "Organizar uma planilha",
-            "/como-encontrar-clientes/planilha"
-          ],
-          [
-            "Privacidade e abordagem responsável",
-            "/como-encontrar-clientes/boas-praticas"
-          ]
-        ]
-      },
-      {
-        "title": "Uma rotina que cabe no dia a dia",
-        "text": "Reserve um período para ler os canais autorizados, outro para responder aos pedidos adequados e outro para atualizar o controle. Releia as regras do grupo antes de divulgar. Ao final da semana, veja quais dúvidas se repetiram e transforme as perguntas em conteúdo útil no seu site, sem identificar participantes.",
-        "links": [
-          [
-            "Conversar com a Suprema sobre seu projeto",
-            "/contato"
-          ]
-        ]
-      },
-      {
-        "title": "Seu site é só o Instagram?",
-        "text": "Entenda como site próprio, redes sociais e Perfil da Empresa no Google podem trabalhar juntos. O objetivo é organizar informações e contatos, sem descartar sua audiência atual nem prometer posições nas buscas.",
-        "links": [
-          [
-            "Ler o guia: Meu site é o Instagram",
-            "/como-encontrar-clientes/meu-site-e-o-instagram"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Guia para empresas do Oeste Paulista",
+    "text": "Confira exemplos práticos para estruturar o site de empresas em Presidente Prudente, Araçatuba, Assis e Birigui. A proposta local dessas cidades é separada do simulador de Curitiba.",
+    "links": [
+     [
+      "Criação de sites no Oeste Paulista",
+      "/criacao-de-sites/oeste-paulista"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/grupos",
-    "title": "Como encontrar oportunidades em grupos sem fazer spam | Suprema",
-    "heading": "Como encontrar oportunidades em grupos sem fazer spam",
-    "intro": "Saiba reconhecer pedidos de indicação em grupos de negócios, responder com contexto e respeitar as regras do WhatsApp, Facebook e outras comunidades.",
-    "description": "Saiba reconhecer pedidos de indicação em grupos de negócios, responder com contexto e respeitar as regras do WhatsApp, Facebook e outras comunidades.",
-    "sections": [
-      {
-        "title": "Entre por afinidade e com permissão",
-        "text": "Escolha comunidades do seu segmento ou região e leia as regras fixadas. Em grupos privados, participe apenas com acesso autorizado; não tente obter mensagens de terceiros nem contornar restrições. Acompanhar um grupo significa ler o que você tem permissão para ver, não vigiar seus integrantes.",
-        "links": []
-      },
-      {
-        "title": "Busque frases que revelam uma necessidade",
-        "text": "Na busca interna disponível, experimente “preciso de um site”, “alguém indica”, “minha empresa não aparece no Google”, “orçamento de site” e o nome da cidade. Adapte ao seu serviço. Confira quando a mensagem foi publicada e se alguém já resolveu o pedido. Nem toda menção ao tema é uma oportunidade comercial.",
-        "links": []
-      },
-      {
-        "title": "Responda primeiro à pergunta",
-        "text": "Uma resposta possível: “Olá! Você precisa apresentar os serviços ou também vender pelo site? Trabalho com criação de sites e posso explicar as opções, se fizer sentido.” Use isso somente quando a conversa e as regras permitirem. Não publique a mesma oferta repetidamente; mostre um exemplo pertinente, sem expor dados de clientes.",
-        "links": []
-      },
-      {
-        "title": "Peça abertura antes de mudar de canal",
-        "text": "Se o grupo permite ofertas, responda ali de forma breve. Antes de enviar uma proposta em particular, pergunte se a pessoa quer receber e em qual canal. Não copie telefones de participantes, exporte listas ou adicione pessoas a grupos e disparos. Se não houver abertura, não insista.",
-        "links": [
-          [
-            "Boas práticas de contato",
-            "/como-encontrar-clientes/boas-praticas"
-          ]
-        ]
-      },
-      {
-        "title": "Transforme perguntas recorrentes em conteúdo próprio",
-        "text": "Dúvidas sobre prazo, manutenção e o que enviar para criar um site podem virar artigos ou uma seção de perguntas frequentes. Explique o tema sem copiar a publicação nem identificar quem perguntou. Seu site passa a oferecer uma referência útil quando surgir outra conversa semelhante.",
-        "links": [
-          [
-            "Conteúdo e site para apoiar vendas",
-            "/como-encontrar-clientes/site-e-conteudo"
-          ],
-          [
-            "Voltar ao guia principal",
-            "/como-encontrar-clientes"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "O que preparar para conversar com a Suprema",
+    "text": "Separe os serviços prioritários, a área atendida, a identidade visual disponível, os textos e imagens que você pode utilizar e os canais de contato. Avise se já existe site ou domínio para que a proposta considere o que deve ser preservado. Prazos, revisões e entregas precisam estar definidos antes do início.",
+    "links": [
+     [
+      "Ver projetos do portfólio",
+      "/portfolio"
+     ],
+     [
+      "Solicitar contato",
+      "/contato"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/google-linkedin",
-    "title": "Como pesquisar oportunidades no Google e no LinkedIn | Suprema",
-    "heading": "Como pesquisar oportunidades no Google e no LinkedIn",
-    "intro": "Combine buscas por necessidade e localidade com leitura de publicações profissionais. Separe pesquisa de mercado de autorização para entrar em contato.",
-    "description": "Combine buscas por necessidade e localidade com leitura de publicações profissionais. Separe pesquisa de mercado de autorização para entrar em contato.",
-    "sections": [
-      {
-        "title": "Use buscas específicas como ponto de partida",
-        "text": "Pesquise combinações como “preciso de site Curitiba”, “indicação criação de site” e “como divulgar empresa de serviços”. As sugestões exibidas pelo buscador ajudam a formular perguntas, mas não são comprovação de volume de busca. Os resultados mudam com data, localização e contexto; confira a fonte e a atualidade.",
-        "links": []
-      },
-      {
-        "title": "Leia o contexto no LinkedIn",
-        "text": "Procure publicações sobre expansão, lançamento de serviços ou dificuldades de comunicação. Use filtros disponíveis para o seu setor e região e leia a postagem inteira antes de comentar. Cargo e empresa podem ajudar a entender o contexto profissional, mas não significam que a pessoa queira uma proposta. Não use robôs para extrair perfis ou disparar convites.",
-        "links": []
-      },
-      {
-        "title": "Google Maps ajuda a entender a jornada do cliente",
-        "text": "Observe informações públicas de empresas do setor: serviços divulgados, área de atendimento e facilidade de encontrar o site. Não copie avaliações ou dados para formar listas de disparo. Um site ausente ou antigo é um ponto a investigar, não prova de problema nem autorização de contato. Use exemplos de melhorias sem inventar perdas financeiras.",
-        "links": []
-      },
-      {
-        "title": "Valide os temas com dados da própria empresa",
-        "text": "No Search Console, quando você tem acesso autorizado, compare consultas, impressões e cliques do seu site. No Google Trends, compare temas, região e período lembrando que o índice é relativo, não uma contagem absoluta de clientes. Combine esses sinais com dúvidas recebidas; não anuncie que determinada expressão é a mais buscada sem evidência.",
-        "links": [
-          [
-            "Entender SEO local",
-            "/seo-local-curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "Priorize antes de responder",
-        "text": "Pergunte: existe pedido explícito? O serviço corresponde ao que ofereço? A região faz parte do atendimento? Há uma forma de contato apropriada? Se a resposta for não, guarde apenas o aprendizado de mercado. Se for sim, responda ao pedido com uma orientação e uma pergunta útil, sem prometer resultados.",
-        "links": [
-          [
-            "Registrar oportunidades",
-            "/como-encontrar-clientes/planilha"
-          ],
-          [
-            "Voltar ao guia principal",
-            "/como-encontrar-clientes"
-          ]
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "path": "/criacao-de-sites/capitais",
+  "title": "Criação de sites nas capitais: pesquisa por UF | Suprema",
+  "heading": "Encontre o caminho da sua capital.",
+  "intro": "Pesquise a capital e consulte a classificação das localidades antes de definir a área do projeto. O catálogo reúne fontes municipais e do IBGE, com data e limites de cada base. Uma lista geográfica não equivale a uma oferta para contratar a cidade inteira.",
+  "description": "Pesquise as 27 capitais por nome ou UF e consulte bairros, distritos e regiões administrativas com fontes e limites. Valores territoriais sob consulta.",
+  "sections": [
+   {
+    "title": "Como usar esta pesquisa",
+    "text": "Escolha a capital no diretório abaixo. O link abre o catálogo com a capital selecionada, onde você pode buscar a localidade, conferir a fonte e informar nomes ausentes. As bases são publicadas por etapas: a ausência de uma lista não significa ausência de bairros. Confira a data territorial, especialmente nos recortes do Censo 2022.",
+    "links": [
+     [
+      "Entender os formatos de projeto",
+      "/criacao-de-sites/como-escolher"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/planilha",
-    "title": "Planilha de oportunidades: o que registrar e como acompanhar | Suprema",
-    "heading": "Planilha de oportunidades: o que registrar e como acompanhar",
-    "intro": "Organize pedidos, conversas e propostas sem acumular dados desnecessários. Um controle simples ajuda a saber o que foi combinado e quando encerrar o contato.",
-    "description": "Organize pedidos, conversas e propostas sem acumular dados desnecessários. Um controle simples ajuda a saber o que foi combinado e quando encerrar o contato.",
-    "sections": [
-      {
-        "title": "Campos que ajudam na próxima ação",
-        "text": "Registre data, canal de origem, empresa quando pertinente, necessidade relatada, serviço de interesse, etapa e próxima ação combinada. Um link para a publicação pública pode substituir a cópia da conversa. Inclua um contato somente quando for necessário e houver fundamento adequado para utilizá-lo; nunca registre dados sensíveis para vender serviços.",
-        "links": []
-      },
-      {
-        "title": "Use etapas com significado claro",
-        "text": "Separe: pedido identificado, contato permitido, conversa iniciada, proposta solicitada, proposta enviada, contratado e encerrado. “Mensagem enviada” não significa entrega, leitura ou interesse. Registre devoluções e pedidos de não receber novas mensagens para não repetir uma abordagem indevida.",
-        "links": []
-      },
-      {
-        "title": "Exemplo sem dados de uma pessoa real",
-        "text": "Uma linha fictícia: 12/11/2026; grupo empresarial autorizado; pedido de site institucional; proposta solicitada; enviar escopo pelo canal escolhido na sexta-feira. Sem autorização para contato, a próxima ação deve ser responder ao pedido no próprio espaço permitido, não procurar o telefone da pessoa.",
-        "links": []
-      },
-      {
-        "title": "Compartilhe apenas com quem precisa",
-        "text": "Restrinja o arquivo à equipe responsável e não publique a planilha na internet. Evite copiar conversas inteiras, telefones de grupos e listas de membros. Defina um prazo de revisão conforme a finalidade e remova dados que deixaram de ser necessários, preservando apenas o mínimo adequado para respeitar recusas e obrigações aplicáveis.",
-        "links": [
-          [
-            "Privacidade na prospecção",
-            "/como-encontrar-clientes/boas-praticas"
-          ]
-        ]
-      },
-      {
-        "title": "Revise a qualidade, não só o volume",
-        "text": "Conte quantos pedidos tinham relação com seu serviço, quantas pessoas pediram proposta e quantas contratações ocorreram. Registre o motivo de encerramento quando conhecido, sem deduzi-lo do silêncio. Use isso para melhorar o conteúdo e a proposta, não para aumentar insistência. Integrações ou CRM exigem escopo e permissões próprios.",
-        "links": [
-          [
-            "Conhecer serviços e projetos",
-            "/servicos"
-          ],
-          [
-            "Voltar ao guia principal",
-            "/como-encontrar-clientes"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Bairro, distrito e região administrativa não são equivalentes",
+    "text": "Curitiba mantém 75 bairros no seletor. São Paulo está organizado nesta base por distritos, sem tratá-los como bairros. Para Brasília, o catálogo apresenta regiões administrativas do Distrito Federal. Belo Horizonte identifica bairros populares para endereçamento. Os rótulos da fonte são preservados; as unidades não são somadas como se tivessem o mesmo escopo comercial.",
+    "links": [
+     [
+      "Bairros de Curitiba",
+      "/bairros-curitiba"
+     ],
+     [
+      "Ver condições e fontes no catálogo",
+      "/presenca-local"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/site-e-conteudo",
-    "title": "Como preparar seu site para receber clientes de grupos e buscas | Suprema",
-    "heading": "Como preparar seu site para receber clientes de grupos e buscas",
-    "intro": "Uma recomendação precisa encontrar uma página que explique a oferta. Organize serviços, provas autorizadas e contatos para que a pessoa possa decidir com clareza.",
-    "description": "Uma recomendação precisa encontrar uma página que explique a oferta. Organize serviços, provas autorizadas e contatos para que a pessoa possa decidir com clareza.",
-    "sections": [
-      {
-        "title": "Crie páginas para serviços reais",
-        "text": "Cada página deve explicar o problema atendido, o que está incluído, limites, informações necessárias para orçamento e próximo passo. Evite publicar dezenas de páginas iguais trocando apenas o bairro. Cite somente localidades atendidas de verdade e não apresente escritórios que não existem.",
-        "links": [
-          [
-            "Guia de criação de sites",
-            "/criacao-de-sites"
-          ]
-        ]
-      },
-      {
-        "title": "Responda às perguntas antes da contratação",
-        "text": "Para criação de sites, explique diferenças entre site institucional, landing page e loja virtual, além de domínio, hospedagem, conteúdo e manutenção. Quando preços e prazos dependem do projeto, diga quais fatores influenciam a proposta. Não anuncie condições que sua operação não pode cumprir.",
-        "links": [
-          [
-            "Como escolher o projeto",
-            "/criacao-de-sites/como-escolher"
-          ]
-        ]
-      },
-      {
-        "title": "Facilite o contato no celular",
-        "text": "Use texto legível, contraste adequado e botões identificados como pedir orçamento ou falar sobre o projeto. Confira se o telefone está correto, se o formulário funciona e se a página abre bem em telas pequenas. Animações não devem dificultar a leitura nem esconder o contato.",
-        "links": [
-          [
-            "Ver o portfólio da Suprema",
-            "/portfolio"
-          ]
-        ]
-      },
-      {
-        "title": "Ajude buscadores e leitores a entender o conteúdo",
-        "text": "Use um título específico, uma descrição fiel, seções claras e links para assuntos relacionados. Identifique a empresa responsável e mantenha as informações atualizadas. Dados estruturados precisam representar o conteúdo visível. Nenhuma marcação, arquivo ou texto garante presença nas respostas de IAs, Google ou Bing.",
-        "links": [
-          [
-            "SEO local em Curitiba",
-            "/seo-local-curitiba"
-          ],
-          [
-            "IA e marketing",
-            "/ia-marketing-curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "Leve a conversa para a página certa",
-        "text": "Ao responder a um pedido autorizado, compartilhe a página do serviço que resolve aquela dúvida, em vez de um catálogo genérico. Meça os contatos pelo contexto e revise o que ficou confuso. A Suprema pode ajudar a organizar o site e sua presença digital com escopo definido, sem promessa de vendas ou posição garantida.",
-        "links": [
-          [
-            "Conversar sobre seu site",
-            "/contato"
-          ],
-          [
-            "Voltar ao guia principal",
-            "/como-encontrar-clientes"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Páginas locais já publicadas no Sul",
+    "text": "As páginas de Curitiba, Florianópolis e Porto Alegre continuam nos endereços existentes. Este diretório não cria versões concorrentes para essas cidades. Para outras capitais, o caminho nesta etapa é a consulta do catálogo e o levantamento de escopo, sem anunciar escritório local nem resultados de busca.",
+    "links": [
+     [
+      "Criação de sites em Curitiba",
+      "/site-em/curitiba"
+     ],
+     [
+      "Criação de sites em Florianópolis",
+      "/site-em/florianopolis"
+     ],
+     [
+      "Criação de sites em Porto Alegre",
+      "/site-em/porto-alegre"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/boas-praticas",
-    "title": "Prospecção responsável: privacidade, permissão e boas práticas | Suprema",
-    "heading": "Prospecção responsável: privacidade, permissão e boas práticas",
-    "intro": "Encontrar uma informação pública não autoriza qualquer uso. Respeite as regras dos canais, a finalidade do contato e a escolha de quem não quer receber uma oferta.",
-    "description": "Encontrar uma informação pública não autoriza qualquer uso. Respeite as regras dos canais, a finalidade do contato e a escolha de quem não quer receber uma oferta.",
-    "sections": [
-      {
-        "title": "Diferencie acompanhar e coletar",
-        "text": "Ler uma publicação que você está autorizado a acessar é diferente de copiar membros, extrair telefones ou monitorar conversas privadas. Não use acessos emprestados, extensões que contornam restrições ou robôs para coletar participantes. Ferramentas de monitoramento só devem usar fontes e integrações permitidas, com finalidade definida.",
-        "links": []
-      },
-      {
-        "title": "Não trate dados públicos como autorização geral",
-        "text": "A LGPD também pode se aplicar a dados pessoais disponíveis na internet. Defina finalidade, necessidade e base legal adequada antes de tratar dados; consentimento não é a única base legal, mas interesse legítimo não é um passe livre para disparos. Se houver dúvidas sobre uma operação de prospecção, procure orientação jurídica. Este guia não substitui essa análise.",
-        "links": []
-      },
-      {
-        "title": "Identifique-se e respeite a resposta",
-        "text": "Diga quem você é e por que aquela oferta se relaciona ao pedido. Use apenas o canal apropriado e facilite a recusa. Não finja ser cliente, não invente parceria e não use urgência falsa. Ausência de resposta não equivale a autorização para insistir; combine o próximo contato quando houver interesse.",
-        "links": []
-      },
-      {
-        "title": "Cuide de exemplos, capturas e depoimentos",
-        "text": "Não publique capturas de grupos privados ou conversas com nomes e números. Para mostrar resultados e depoimentos, obtenha autorização e preserve o contexto. Não atribua aumentos de vendas a um trabalho sem medição que sustente a afirmação. Prefira exemplos fictícios claramente identificados quando quiser ensinar.",
-        "links": []
-      },
-      {
-        "title": "Onde conferir regras e continuar",
-        "text": "Consulte as políticas oficiais de cada plataforma e as orientações da Autoridade Nacional de Proteção de Dados em gov.br/anpd. Revise permissões e registros periodicamente. Uma rotina pequena, pertinente e respeitosa tende a preservar melhor a relação com a comunidade do que uma lista crescente de mensagens não solicitadas.",
-        "links": [
-          [
-            "Consultar o guia principal",
-            "/como-encontrar-clientes"
-          ],
-          [
-            "Controle de oportunidades",
-            "/como-encontrar-clientes/planilha"
-          ],
-          [
-            "Falar com a Suprema",
-            "/contato"
-          ]
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "path": "/criacao-de-sites/como-escolher",
+  "title": "Como escolher site, landing page e presença local | Suprema",
+  "heading": "Escolha pelo que seu cliente precisa fazer.",
+  "intro": "Antes de escolher um formato, descreva a tarefa principal do visitante: entender um serviço, pedir um orçamento, comprar um produto ou acompanhar um processo. Essa decisão ajuda a separar o que pertence ao site e o que depende de uma operação adicional.",
+  "description": "Guia para comparar site institucional, landing page, loja virtual e presença local. Saiba o que definir na proposta e como separar os investimentos.",
+  "sections": [
+   {
+    "title": "Apresentar a empresa ou concentrar uma oferta?",
+    "text": "Quando o visitante precisa conhecer diferentes serviços, equipe e formas de atendimento, um site institucional organiza essas informações em páginas e seções. Quando a conversa gira em torno de uma oferta específica, uma landing page pode concentrar explicação, dúvidas e contato. A escolha depende do conteúdo necessário, e não de uma promessa de conversão.",
+    "links": [
+     [
+      "Comparar os serviços disponíveis",
+      "/servicos"
+     ]
     ]
-  },
-  {
-    "path": "/como-encontrar-clientes/meu-site-e-o-instagram",
-    "title": "Meu site é o Instagram: por que ter um site próprio? | Suprema",
-    "heading": "“Meu site é o Instagram.” Mas cada canal tem um papel.",
-    "intro": "O Instagram pode apresentar sua marca e iniciar conversas. Um site próprio organiza serviços, informações e contatos. Entenda como conectar os dois ao Perfil da Empresa no Google, sem abandonar o que já funciona.",
-    "description": "Instagram substitui um site? Entenda os papéis do site próprio, da rede social e do Perfil da Empresa no Google para organizar sua presença digital.",
-    "sections": [
-      {
-        "title": "O problema não é ter Instagram. É depender somente dele.",
-        "text": "Quando alguém pede o site da empresa e recebe apenas um perfil social, pode encontrar boas fotos, mas também precisar procurar entre publicações antigas para descobrir serviços, área de atendimento e como pedir orçamento. Isso depende de como o perfil foi organizado. O Instagram pode gerar contatos e suas páginas públicas podem aparecer em buscas; dizer que ele nunca aparece no Google seria incorreto. A questão é oferecer um caminho claro para quem quer contratar, e não escolher um canal para eliminar o outro.",
-        "links": []
-      },
-      {
-        "title": "Site, Instagram e Google: três funções complementares",
-        "text": "O Instagram ajuda a mostrar novidades, bastidores e trabalhos autorizados. O site reúne informações estáveis em páginas próprias: o que a empresa faz, o que está incluído e qual o próximo passo. O Perfil da Empresa no Google apresenta dados do negócio na Pesquisa e no Maps quando ele é elegível. Ter um site não é requisito universal para aparecer no Google, nem garante posicionamento. A combinação deve facilitar a vida de quem pesquisa e manter os dados coerentes.",
-        "links": [
-          [
-            "Entender SEO local",
-            "/seo-local-curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "Por que começar pelo site na organização da presença digital",
-        "text": "Começar pelo site significa definir a base da comunicação antes de espalhar links: serviços reais, público, localidades atendidas, condições e contatos. Em um domínio administrado pela empresa, essa estrutura pode ser organizada sem depender do formato de um feed. Isso não elimina dependência de hospedagem, manutenção ou outros fornecedores. Garanta acesso ao domínio, cópias de segurança e responsabilidades documentadas. Para alguns negócios, um projeto enxuto é suficiente; uma loja virtual ou sistema tem necessidades diferentes.",
-        "links": [
-          [
-            "Escolher o formato do projeto",
-            "/criacao-de-sites/como-escolher"
-          ]
-        ]
-      },
-      {
-        "title": "O que muda no Perfil da Empresa no Google",
-        "text": "Quando existe um site adequado, o campo de website pode levar a uma página que represente aquele negócio e ajude o visitante a decidir. Confira nome, telefone, horário e área atendida para evitar contradições. Se houver várias unidades, o destino deve corresponder à unidade correta, conforme as diretrizes do Google. Links sociais têm finalidade própria, quando o recurso estiver disponível. Não invente endereços, filiais ou avaliações. Trocar o link sozinho não assegura melhora de posição: relevância, distância e destaque também fazem parte dos resultados locais.",
-        "links": []
-      },
-      {
-        "title": "Um exemplo simples da jornada de quem precisa contratar",
-        "text": "Imagine uma pessoa procurando um serviço em Curitiba. Ela encontra a empresa, abre o site, confirma se atende sua região e lê o que precisa informar para receber uma proposta. Depois consulta o Instagram para conhecer trabalhos recentes ou entra diretamente em contato. Esse é um exemplo de caminho possível, não uma garantia de venda. O importante é não obrigar o visitante a adivinhar onde está a informação. Cada botão precisa levar ao destino anunciado.",
-        "links": [
-          [
-            "Preparar conteúdo que apoia a decisão",
-            "/como-encontrar-clientes/site-e-conteudo"
-          ]
-        ]
-      },
-      {
-        "title": "Checklist para conectar os canais",
-        "text": "Primeiro, confirme os acessos e quem é responsável pelo domínio e perfis. Depois, publique páginas claras de serviços, contato e informações da empresa. Teste tudo no celular, incluindo links e formulários. No Instagram, direcione a pessoa à página pertinente e mantenha a bio clara. No perfil do Google, revise dados e o link do site com acesso autorizado. Por fim, acompanhe consultas e contatos com ferramentas adequadas, respeitando a privacidade; compare períodos sem atribuir qualquer mudança a uma única ação.",
-        "links": [
-          [
-            "Organizar oportunidades em uma planilha",
-            "/como-encontrar-clientes/planilha"
-          ]
-        ]
-      },
-      {
-        "title": "Já tenho um Instagram bom. Preciso começar do zero?",
-        "text": "Não. Preserve o conteúdo útil, a identidade e o relacionamento construído. O site pode complementar o perfil com informações que hoje estão espalhadas. Fotos e depoimentos só devem ser reutilizados com os direitos e autorizações necessários. Evite copiar posts inteiros apenas para aumentar o número de páginas. Transforme dúvidas reais em orientações completas e mantenha links entre os temas relacionados.",
-        "links": [
-          [
-            "Conhecer o guia de criação de sites",
-            "/criacao-de-sites"
-          ]
-        ]
-      },
-      {
-        "title": "Site próprio garante aparecer nas respostas das IAs?",
-        "text": "Não. Conteúdo claro, acessível e atualizado ajuda pessoas e sistemas a compreender a empresa, mas não assegura indexação, citação por inteligência artificial, posição no Google ou resultado no Bing. A Suprema pode avaliar a estrutura existente e propor um projeto coerente com os serviços e a área de atendimento. O escopo deve definir entregas e condições, sem promessas de ranking ou volume de vendas.",
-        "links": [
-          [
-            "Conversar com a Suprema sobre meu site",
-            "/contato"
-          ],
-          [
-            "Voltar ao guia de oportunidades",
-            "/como-encontrar-clientes"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Vender online exige definir a operação",
+    "text": "Para uma loja, liste produtos, variações, formas de pagamento, entrega e quem atualizará o catálogo. Integrações e taxas de terceiros precisam ser discutidas separadamente. Se o objetivo é organizar rotinas, cadastros ou fluxos internos, descreva os usuários e processos antes de pedir um sistema. Não presuma que e-commerce ou software estejam incluídos na criação do site por R$ 1.680.",
+    "links": [
+     [
+      "Ver exemplos de projetos",
+      "/portfolio"
+     ]
     ]
-  },
-  {
-    "path": "/criacao-de-sites/oeste-paulista",
-    "title": "Criação de sites no Oeste Paulista | Suprema Sites Express",
-    "heading": "Criação de sites no Oeste Paulista",
-    "intro": "Planeje um site para sua empresa em Presidente Prudente, Araçatuba, Assis ou Birigui. Comece pelo que o cliente precisa encontrar e pela região que você realmente atende. O projeto pode ser combinado à distância, sem depender de uma filial local.",
-    "description": "Guia para criar um site em Presidente Prudente, Araçatuba, Assis ou Birigui. Compare estratégias locais, catálogo, orçamento e áreas de atendimento.",
-    "sections": [
-      {
-        "title": "Presidente Prudente: do serviço ao agendamento",
-        "text": "Para uma empresa que recebe clientes no endereço, o site deve mostrar como chegar, horário e como agendar. Para quem presta serviço no local do cliente, vale mais explicar o que está incluso, em quais bairros atende e o que informar para pedir orçamento. Uma página por serviço ajuda a separar, por exemplo, manutenção recorrente de atendimento avulso.",
-        "links": [
-          [
-            "Comparar formatos de site",
-            "/criacao-de-sites/como-escolher"
-          ]
-        ]
-      },
-      {
-        "title": "Araçatuba: orçamento técnico sem idas e vindas",
-        "text": "Fornecedores e prestadores que atendem empresas podem organizar a página por tipo de solução. Uma oficina que recebe pedidos de peças, por exemplo, pode pedir modelo, aplicação, quantidade e destino logo no contato. Separe atendimento em Araçatuba de entrega ou visitas a outros municípios e publique apenas o que de fato pode cumprir.",
-        "links": [
-          [
-            "Conhecer os serviços digitais",
-            "/servicos"
-          ]
-        ]
-      },
-      {
-        "title": "Assis: catálogo local e retirada sem dúvidas",
-        "text": "Uma loja de Assis que divulga a maior parte dos produtos pelo Instagram pode usar o site como catálogo permanente. Agrupe as linhas, informe se é preciso confirmar estoque e deixe claras as opções de retirada e entrega. Quando o cliente abrir o WhatsApp, inclua o nome do item no pedido para evitar perguntas repetidas.",
-        "links": [
-          [
-            "Entender como site e Instagram se complementam",
-            "/como-encontrar-clientes/meu-site-e-o-instagram"
-          ]
-        ]
-      },
-      {
-        "title": "Birigui: mostre o produto e facilite pedidos por volume",
-        "text": "Para uma marca que vende por modelo, cor ou numeração, como uma loja de calçados, o site pode mostrar variações, medidas e instruções de compra. Se atende lojistas, separe a consulta de atacado do pedido de varejo e deixe claro como consultar lotes, quantidades e envio. Só inclua tabela ou condições que a empresa consiga manter atualizadas.",
-        "links": [
-          [
-            "Ver exemplos no portfólio",
-            "/portfolio"
-          ]
-        ]
-      },
-      {
-        "title": "Como contratar presença local nessas cidades?",
-        "text": "Informe a cidade, os serviços prioritários e a área de atendimento real. Se houver uma loja física, confirme endereço e horário; se atende por visita ou entrega, informe o limite de cobertura. A tabela de bairros da calculadora é de Curitiba. Para Presidente Prudente, Araçatuba, Assis, Birigui e outras cidades paulistas, a presença regional tem proposta sob consulta. O trabalho pode melhorar a visibilidade, mas não garante posição no Google, indexação ou vendas.",
-        "links": [
-          [
-            "Solicitar proposta para sua cidade",
-            "/contato"
-          ],
-          [
-            "Entender a diferença entre o site e o plano regional",
-            "/presenca-local"
-          ]
-        ]
-      }
+   },
+   {
+    "title": "Presença local é um trabalho separado",
+    "text": "O site apresenta sua empresa; o plano regional trabalha presença e visibilidade nas localidades contratadas. Na simulação de Curitiba, o mínimo é 11 bairros por R$ 220/mês. De 11 a 29, são R$ 20 por bairro; a partir de 30, todos ficam por R$ 10 cada. Não há garantia de posição no Google, prazo de ranking ou volume de vendas. Cidades, estados e regiões administrativas exigem proposta específica.",
+    "links": [
+     [
+      "Simular e conferir condições",
+      "/presenca-local"
+     ],
+     [
+      "Entender SEO local",
+      "/seo-local-curitiba"
+     ]
     ]
-  },
-  {
-    "path": "/criacao-de-sites/curitiba/passo-a-passo",
-    "title": "Criação de sites em Curitiba: passo a passo | Suprema",
-    "heading": "Criação de sites em Curitiba: passo a passo",
-    "intro": "Para colocar o site da sua empresa no ar, comece definindo o que o visitante precisa fazer. Escolha o formato, organize o domínio e o conteúdo, teste no celular e só então publique. Este guia mostra o que decidir e o que conferir em cada etapa.",
-    "description": "Aprenda a criar um site em Curitiba: escolha o formato, prepare domínio e conteúdo, compare propostas e use um checklist para publicar e medir.",
-    "sections": [
-      {
-        "title": "1. Defina o que o visitante precisa fazer",
-        "text": "Escolha uma ação principal: pedir orçamento, agendar, consultar um catálogo ou comprar. Um prestador que atende no Portão e em bairros vizinhos pode pedir ao visitante que informe o bairro e descreva o serviço no WhatsApp. Já uma loja no Centro pode priorizar os horários e a rota. Essa escolha define o menu, os botões e as páginas do projeto.",
-        "links": [
-          [
-            "Ver serviços e formatos de projeto",
-            "/servicos"
-          ]
-        ]
-      },
-      {
-        "title": "2. Escolha o formato: institucional, landing page ou loja",
-        "text": "Use um site institucional se o cliente precisa conhecer sua empresa e comparar serviços antes de entrar em contato. Uma landing page funciona para uma oferta com um único objetivo. Uma loja virtual faz sentido quando o cliente precisa consultar produtos, pagar e acompanhar o pedido. Antes de contratar uma loja, confirme quem cuidará de estoque, frete, trocas e atualização do catálogo.",
-        "links": [
-          [
-            "Compare os formatos de site",
-            "/criacao-de-sites/como-escolher"
-          ]
-        ]
-      },
-      {
-        "title": "3. Organize domínio, hospedagem e e-mail",
-        "text": "Domínio é o endereço; hospedagem é onde o site funciona. Combine em nome de quem será registrado o domínio, quem terá acesso e quanto custa renovar cada serviço. Se já usa e-mails no domínio, peça que a publicação preserve os registros de e-mail e preveja um teste depois da mudança. Confirme também HTTPS, backups e como restaurar o site se algo der errado.",
-        "links": []
-      },
-      {
-        "title": "4. Prepare as páginas e a área de atendimento",
-        "text": "Reúna logo, fotos autorizadas, serviços, dúvidas frequentes, horários e contatos. Faça uma página própria para cada serviço importante quando houver informação suficiente para responder às dúvidas de quem procura. Se atende em Curitiba e em Pinhais, por exemplo, explique o que muda na prática: visita, entrega, deslocamento ou agendamento. Só indique um endereço físico quando o cliente realmente puder encontrar a empresa ali.",
-        "links": [
-          [
-            "Simule a presença em bairros de Curitiba",
-            "/presenca-local"
-          ],
-          [
-            "Consulte a página da Suprema em Curitiba",
-            "/site-em/curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "5. Compare propostas pelo que será entregue",
-        "text": "Peça a lista de páginas, o responsável pelos textos e fotos, o número de revisões e as condições de manutenção. Compare o valor de criação com os custos de renovar domínio, hospedagem e suporte; não some tudo como se fosse uma mensalidade única. Veja projetos publicados no próprio celular e pergunte como receberá os acessos e os arquivos na entrega.",
-        "links": [
-          [
-            "Veja projetos publicados no portfólio",
-            "/portfolio"
-          ]
-        ]
-      },
-      {
-        "title": "6. Teste a prévia antes de publicar",
-        "text": "Abra as páginas em um celular e em um computador. Confira menu, contraste, tamanho dos textos e tempo de carregamento. Teste o link do WhatsApp, o telefone, os formulários e as confirmações de envio. Se for substituir um site antigo, liste as páginas que já recebem visitas e combine redirecionamentos para os novos endereços. Guarde uma cópia que possa ser restaurada.",
-        "links": []
-      },
-      {
-        "title": "7. Verifique se o site pode ser encontrado",
-        "text": "Depois da publicação, confirme que as páginas principais abrem no domínio definitivo, que os links internos funcionam e que o sitemap lista os endereços corretos. Use o Google Search Console para acompanhar descoberta e desempenho. Compare impressões, cliques e contatos de períodos semelhantes. Um sitemap ajuda os buscadores a descobrir páginas, mas não garante indexação, posição ou vendas.",
-        "links": [
-          [
-            "Entenda o trabalho de SEO local",
-            "/seo-local-curitiba"
-          ]
-        ]
-      },
-      {
-        "title": "O que levar para a primeira conversa com a agência?",
-        "text": "Envie os três serviços prioritários, os bairros ou cidades atendidos, o contato comercial e, se já tiver, o endereço do site. Inclua duas dúvidas que os clientes sempre fazem e diga qual resultado espera: mais pedidos de orçamento, agendamentos ou vendas. Não envie senhas nessa conversa.",
-        "links": [
-          [
-            "Converse com a Suprema",
-            "/contato"
-          ]
-        ]
-      },
-      {
-        "title": "Preciso trocar de domínio para refazer meu site?",
-        "text": "Não, se o domínio atual ainda serve para a marca. Na maioria dos casos, é possível manter o endereço e trocar só o site. Peça que a proposta detalhe o que será preservado: contas de e-mail, páginas já divulgadas e redirecionamentos necessários.",
-        "links": []
-      }
+   },
+   {
+    "title": "Leve estas definições para a proposta",
+    "text": "Confirme o conteúdo a produzir, as páginas previstas, quem aprova materiais, as integrações, a manutenção e as condições de renovação. Peça que prazos e entregas sejam registrados. Enquanto o plano regional mensal estiver ativo, a Suprema assume a renovação anual do domínio e mantém a hospedagem incluída após os 60 meses iniciais; a mensalidade regional continua paga. Sem plano ativo, consulte a renovação.",
+    "links": [
+     [
+      "Conversar sobre o projeto",
+      "/contato"
+     ],
+     [
+      "Pesquisar localidades",
+      "/criacao-de-sites/capitais"
+     ]
     ]
-  }
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes",
+  "title": "Como encontrar clientes para serviços sem depender de mensagens em massa | Suprema",
+  "heading": "Como encontrar clientes para serviços sem depender de mensagens em massa",
+  "intro": "Um guia prático para identificar pedidos reais, organizar oportunidades e conectar grupos, buscas e um site claro. Comece por um canal e respeite a privacidade de quem participa.",
+  "description": "Um guia prático para identificar pedidos reais, organizar oportunidades e conectar grupos, buscas e um site claro. Comece por um canal e respeite a privacidade de quem participa.",
+  "sections": [
+   {
+    "title": "Comece pelo problema que você resolve",
+    "text": "Escolha um serviço, uma região em que realmente atende e o perfil de cliente. “Preciso de um site para minha clínica” é diferente de uma conversa genérica sobre marketing. Anote o problema apresentado, o contexto e a data antes de oferecer algo. Uma manifestação de interesse não autoriza adicionar a pessoa a campanhas.",
+    "links": [
+     [
+      "Encontrar pedidos em grupos",
+      "/como-encontrar-clientes/grupos"
+     ]
+    ]
+   },
+   {
+    "title": "Encontre intenção, não apenas uma lista de contatos",
+    "text": "Um pedido de indicação, uma pergunta sobre orçamento e uma dificuldade relatada podem abrir uma conversa. Pesquise combinações do serviço com cidade e necessidade. A existência de uma empresa no Google ou de um perfil no LinkedIn não prova interesse em contratar. Priorize pedidos explícitos e não compre listas.",
+    "links": [
+     [
+      "Pesquisar no Google e no LinkedIn",
+      "/como-encontrar-clientes/google-linkedin"
+     ]
+    ]
+   },
+   {
+    "title": "Faça seu site responder à próxima pergunta",
+    "text": "Depois de uma indicação, a pessoa precisa confirmar o que você faz, onde atende, ver exemplos autorizados e encontrar um contato. Organize serviços reais em páginas claras, com dúvidas frequentes e condições verificáveis. Isso ajuda visitantes e mecanismos de busca a entender a oferta, mas não garante ranking, indicação por IA ou vendas.",
+    "links": [
+     [
+      "Transformar interesse em conversa",
+      "/como-encontrar-clientes/site-e-conteudo"
+     ],
+     [
+      "Conhecer os serviços da Suprema",
+      "/servicos"
+     ]
+    ]
+   },
+   {
+    "title": "Registre o mínimo necessário e acompanhe o resultado",
+    "text": "Use um controle simples de oportunidades com origem, necessidade e próxima ação. Separe contato encontrado, conversa iniciada, orçamento e contratação. Uma resposta negativa encerra a abordagem. Compare os canais pelas conversas pertinentes e propostas reais, não pelo tamanho da lista.",
+    "links": [
+     [
+      "Organizar uma planilha",
+      "/como-encontrar-clientes/planilha"
+     ],
+     [
+      "Privacidade e abordagem responsável",
+      "/como-encontrar-clientes/boas-praticas"
+     ]
+    ]
+   },
+   {
+    "title": "Uma rotina que cabe no dia a dia",
+    "text": "Reserve um período para ler os canais autorizados, outro para responder aos pedidos adequados e outro para atualizar o controle. Releia as regras do grupo antes de divulgar. Ao final da semana, veja quais dúvidas se repetiram e transforme as perguntas em conteúdo útil no seu site, sem identificar participantes.",
+    "links": [
+     [
+      "Conversar com a Suprema sobre seu projeto",
+      "/contato"
+     ]
+    ]
+   },
+   {
+    "title": "Seu site é só o Instagram?",
+    "text": "Entenda como site próprio, redes sociais e Perfil da Empresa no Google podem trabalhar juntos. O objetivo é organizar informações e contatos, sem descartar sua audiência atual nem prometer posições nas buscas.",
+    "links": [
+     [
+      "Ler o guia: Meu site é o Instagram",
+      "/como-encontrar-clientes/meu-site-e-o-instagram"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/grupos",
+  "title": "Como encontrar oportunidades em grupos sem fazer spam | Suprema",
+  "heading": "Como encontrar oportunidades em grupos sem fazer spam",
+  "intro": "Saiba reconhecer pedidos de indicação em grupos de negócios, responder com contexto e respeitar as regras do WhatsApp, Facebook e outras comunidades.",
+  "description": "Saiba reconhecer pedidos de indicação em grupos de negócios, responder com contexto e respeitar as regras do WhatsApp, Facebook e outras comunidades.",
+  "sections": [
+   {
+    "title": "Entre por afinidade e com permissão",
+    "text": "Escolha comunidades do seu segmento ou região e leia as regras fixadas. Em grupos privados, participe apenas com acesso autorizado; não tente obter mensagens de terceiros nem contornar restrições. Acompanhar um grupo significa ler o que você tem permissão para ver, não vigiar seus integrantes.",
+    "links": []
+   },
+   {
+    "title": "Busque frases que revelam uma necessidade",
+    "text": "Na busca interna disponível, experimente “preciso de um site”, “alguém indica”, “minha empresa não aparece no Google”, “orçamento de site” e o nome da cidade. Adapte ao seu serviço. Confira quando a mensagem foi publicada e se alguém já resolveu o pedido. Nem toda menção ao tema é uma oportunidade comercial.",
+    "links": []
+   },
+   {
+    "title": "Responda primeiro à pergunta",
+    "text": "Uma resposta possível: “Olá! Você precisa apresentar os serviços ou também vender pelo site? Trabalho com criação de sites e posso explicar as opções, se fizer sentido.” Use isso somente quando a conversa e as regras permitirem. Não publique a mesma oferta repetidamente; mostre um exemplo pertinente, sem expor dados de clientes.",
+    "links": []
+   },
+   {
+    "title": "Peça abertura antes de mudar de canal",
+    "text": "Se o grupo permite ofertas, responda ali de forma breve. Antes de enviar uma proposta em particular, pergunte se a pessoa quer receber e em qual canal. Não copie telefones de participantes, exporte listas ou adicione pessoas a grupos e disparos. Se não houver abertura, não insista.",
+    "links": [
+     [
+      "Boas práticas de contato",
+      "/como-encontrar-clientes/boas-praticas"
+     ]
+    ]
+   },
+   {
+    "title": "Transforme perguntas recorrentes em conteúdo próprio",
+    "text": "Dúvidas sobre prazo, manutenção e o que enviar para criar um site podem virar artigos ou uma seção de perguntas frequentes. Explique o tema sem copiar a publicação nem identificar quem perguntou. Seu site passa a oferecer uma referência útil quando surgir outra conversa semelhante.",
+    "links": [
+     [
+      "Conteúdo e site para apoiar vendas",
+      "/como-encontrar-clientes/site-e-conteudo"
+     ],
+     [
+      "Voltar ao guia principal",
+      "/como-encontrar-clientes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/google-linkedin",
+  "title": "Como pesquisar oportunidades no Google e no LinkedIn | Suprema",
+  "heading": "Como pesquisar oportunidades no Google e no LinkedIn",
+  "intro": "Combine buscas por necessidade e localidade com leitura de publicações profissionais. Separe pesquisa de mercado de autorização para entrar em contato.",
+  "description": "Combine buscas por necessidade e localidade com leitura de publicações profissionais. Separe pesquisa de mercado de autorização para entrar em contato.",
+  "sections": [
+   {
+    "title": "Use buscas específicas como ponto de partida",
+    "text": "Pesquise combinações como “preciso de site Curitiba”, “indicação criação de site” e “como divulgar empresa de serviços”. As sugestões exibidas pelo buscador ajudam a formular perguntas, mas não são comprovação de volume de busca. Os resultados mudam com data, localização e contexto; confira a fonte e a atualidade.",
+    "links": []
+   },
+   {
+    "title": "Leia o contexto no LinkedIn",
+    "text": "Procure publicações sobre expansão, lançamento de serviços ou dificuldades de comunicação. Use filtros disponíveis para o seu setor e região e leia a postagem inteira antes de comentar. Cargo e empresa podem ajudar a entender o contexto profissional, mas não significam que a pessoa queira uma proposta. Não use robôs para extrair perfis ou disparar convites.",
+    "links": []
+   },
+   {
+    "title": "Google Maps ajuda a entender a jornada do cliente",
+    "text": "Observe informações públicas de empresas do setor: serviços divulgados, área de atendimento e facilidade de encontrar o site. Não copie avaliações ou dados para formar listas de disparo. Um site ausente ou antigo é um ponto a investigar, não prova de problema nem autorização de contato. Use exemplos de melhorias sem inventar perdas financeiras.",
+    "links": []
+   },
+   {
+    "title": "Valide os temas com dados da própria empresa",
+    "text": "No Search Console, quando você tem acesso autorizado, compare consultas, impressões e cliques do seu site. No Google Trends, compare temas, região e período lembrando que o índice é relativo, não uma contagem absoluta de clientes. Combine esses sinais com dúvidas recebidas; não anuncie que determinada expressão é a mais buscada sem evidência.",
+    "links": [
+     [
+      "Entender SEO local",
+      "/seo-local-curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "Priorize antes de responder",
+    "text": "Pergunte: existe pedido explícito? O serviço corresponde ao que ofereço? A região faz parte do atendimento? Há uma forma de contato apropriada? Se a resposta for não, guarde apenas o aprendizado de mercado. Se for sim, responda ao pedido com uma orientação e uma pergunta útil, sem prometer resultados.",
+    "links": [
+     [
+      "Registrar oportunidades",
+      "/como-encontrar-clientes/planilha"
+     ],
+     [
+      "Voltar ao guia principal",
+      "/como-encontrar-clientes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/planilha",
+  "title": "Planilha de oportunidades: o que registrar e como acompanhar | Suprema",
+  "heading": "Planilha de oportunidades: o que registrar e como acompanhar",
+  "intro": "Organize pedidos, conversas e propostas sem acumular dados desnecessários. Um controle simples ajuda a saber o que foi combinado e quando encerrar o contato.",
+  "description": "Organize pedidos, conversas e propostas sem acumular dados desnecessários. Um controle simples ajuda a saber o que foi combinado e quando encerrar o contato.",
+  "sections": [
+   {
+    "title": "Campos que ajudam na próxima ação",
+    "text": "Registre data, canal de origem, empresa quando pertinente, necessidade relatada, serviço de interesse, etapa e próxima ação combinada. Um link para a publicação pública pode substituir a cópia da conversa. Inclua um contato somente quando for necessário e houver fundamento adequado para utilizá-lo; nunca registre dados sensíveis para vender serviços.",
+    "links": []
+   },
+   {
+    "title": "Use etapas com significado claro",
+    "text": "Separe: pedido identificado, contato permitido, conversa iniciada, proposta solicitada, proposta enviada, contratado e encerrado. “Mensagem enviada” não significa entrega, leitura ou interesse. Registre devoluções e pedidos de não receber novas mensagens para não repetir uma abordagem indevida.",
+    "links": []
+   },
+   {
+    "title": "Exemplo sem dados de uma pessoa real",
+    "text": "Uma linha fictícia: 12/11/2026; grupo empresarial autorizado; pedido de site institucional; proposta solicitada; enviar escopo pelo canal escolhido na sexta-feira. Sem autorização para contato, a próxima ação deve ser responder ao pedido no próprio espaço permitido, não procurar o telefone da pessoa.",
+    "links": []
+   },
+   {
+    "title": "Compartilhe apenas com quem precisa",
+    "text": "Restrinja o arquivo à equipe responsável e não publique a planilha na internet. Evite copiar conversas inteiras, telefones de grupos e listas de membros. Defina um prazo de revisão conforme a finalidade e remova dados que deixaram de ser necessários, preservando apenas o mínimo adequado para respeitar recusas e obrigações aplicáveis.",
+    "links": [
+     [
+      "Privacidade na prospecção",
+      "/como-encontrar-clientes/boas-praticas"
+     ]
+    ]
+   },
+   {
+    "title": "Revise a qualidade, não só o volume",
+    "text": "Conte quantos pedidos tinham relação com seu serviço, quantas pessoas pediram proposta e quantas contratações ocorreram. Registre o motivo de encerramento quando conhecido, sem deduzi-lo do silêncio. Use isso para melhorar o conteúdo e a proposta, não para aumentar insistência. Integrações ou CRM exigem escopo e permissões próprios.",
+    "links": [
+     [
+      "Conhecer serviços e projetos",
+      "/servicos"
+     ],
+     [
+      "Voltar ao guia principal",
+      "/como-encontrar-clientes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/site-e-conteudo",
+  "title": "Como preparar seu site para receber clientes de grupos e buscas | Suprema",
+  "heading": "Como preparar seu site para receber clientes de grupos e buscas",
+  "intro": "Uma recomendação precisa encontrar uma página que explique a oferta. Organize serviços, provas autorizadas e contatos para que a pessoa possa decidir com clareza.",
+  "description": "Uma recomendação precisa encontrar uma página que explique a oferta. Organize serviços, provas autorizadas e contatos para que a pessoa possa decidir com clareza.",
+  "sections": [
+   {
+    "title": "Crie páginas para serviços reais",
+    "text": "Cada página deve explicar o problema atendido, o que está incluído, limites, informações necessárias para orçamento e próximo passo. Evite publicar dezenas de páginas iguais trocando apenas o bairro. Cite somente localidades atendidas de verdade e não apresente escritórios que não existem.",
+    "links": [
+     [
+      "Guia de criação de sites",
+      "/criacao-de-sites"
+     ]
+    ]
+   },
+   {
+    "title": "Responda às perguntas antes da contratação",
+    "text": "Para criação de sites, explique diferenças entre site institucional, landing page e loja virtual, além de domínio, hospedagem, conteúdo e manutenção. Quando preços e prazos dependem do projeto, diga quais fatores influenciam a proposta. Não anuncie condições que sua operação não pode cumprir.",
+    "links": [
+     [
+      "Como escolher o projeto",
+      "/criacao-de-sites/como-escolher"
+     ]
+    ]
+   },
+   {
+    "title": "Facilite o contato no celular",
+    "text": "Use texto legível, contraste adequado e botões identificados como pedir orçamento ou falar sobre o projeto. Confira se o telefone está correto, se o formulário funciona e se a página abre bem em telas pequenas. Animações não devem dificultar a leitura nem esconder o contato.",
+    "links": [
+     [
+      "Ver o portfólio da Suprema",
+      "/portfolio"
+     ]
+    ]
+   },
+   {
+    "title": "Ajude buscadores e leitores a entender o conteúdo",
+    "text": "Use um título específico, uma descrição fiel, seções claras e links para assuntos relacionados. Identifique a empresa responsável e mantenha as informações atualizadas. Dados estruturados precisam representar o conteúdo visível. Nenhuma marcação, arquivo ou texto garante presença nas respostas de IAs, Google ou Bing.",
+    "links": [
+     [
+      "SEO local em Curitiba",
+      "/seo-local-curitiba"
+     ],
+     [
+      "IA e marketing",
+      "/ia-marketing-curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "Leve a conversa para a página certa",
+    "text": "Ao responder a um pedido autorizado, compartilhe a página do serviço que resolve aquela dúvida, em vez de um catálogo genérico. Meça os contatos pelo contexto e revise o que ficou confuso. A Suprema pode ajudar a organizar o site e sua presença digital com escopo definido, sem promessa de vendas ou posição garantida.",
+    "links": [
+     [
+      "Conversar sobre seu site",
+      "/contato"
+     ],
+     [
+      "Voltar ao guia principal",
+      "/como-encontrar-clientes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/boas-praticas",
+  "title": "Prospecção responsável: privacidade, permissão e boas práticas | Suprema",
+  "heading": "Prospecção responsável: privacidade, permissão e boas práticas",
+  "intro": "Encontrar uma informação pública não autoriza qualquer uso. Respeite as regras dos canais, a finalidade do contato e a escolha de quem não quer receber uma oferta.",
+  "description": "Encontrar uma informação pública não autoriza qualquer uso. Respeite as regras dos canais, a finalidade do contato e a escolha de quem não quer receber uma oferta.",
+  "sections": [
+   {
+    "title": "Diferencie acompanhar e coletar",
+    "text": "Ler uma publicação que você está autorizado a acessar é diferente de copiar membros, extrair telefones ou monitorar conversas privadas. Não use acessos emprestados, extensões que contornam restrições ou robôs para coletar participantes. Ferramentas de monitoramento só devem usar fontes e integrações permitidas, com finalidade definida.",
+    "links": []
+   },
+   {
+    "title": "Não trate dados públicos como autorização geral",
+    "text": "A LGPD também pode se aplicar a dados pessoais disponíveis na internet. Defina finalidade, necessidade e base legal adequada antes de tratar dados; consentimento não é a única base legal, mas interesse legítimo não é um passe livre para disparos. Se houver dúvidas sobre uma operação de prospecção, procure orientação jurídica. Este guia não substitui essa análise.",
+    "links": []
+   },
+   {
+    "title": "Identifique-se e respeite a resposta",
+    "text": "Diga quem você é e por que aquela oferta se relaciona ao pedido. Use apenas o canal apropriado e facilite a recusa. Não finja ser cliente, não invente parceria e não use urgência falsa. Ausência de resposta não equivale a autorização para insistir; combine o próximo contato quando houver interesse.",
+    "links": []
+   },
+   {
+    "title": "Cuide de exemplos, capturas e depoimentos",
+    "text": "Não publique capturas de grupos privados ou conversas com nomes e números. Para mostrar resultados e depoimentos, obtenha autorização e preserve o contexto. Não atribua aumentos de vendas a um trabalho sem medição que sustente a afirmação. Prefira exemplos fictícios claramente identificados quando quiser ensinar.",
+    "links": []
+   },
+   {
+    "title": "Onde conferir regras e continuar",
+    "text": "Consulte as políticas oficiais de cada plataforma e as orientações da Autoridade Nacional de Proteção de Dados em gov.br/anpd. Revise permissões e registros periodicamente. Uma rotina pequena, pertinente e respeitosa tende a preservar melhor a relação com a comunidade do que uma lista crescente de mensagens não solicitadas.",
+    "links": [
+     [
+      "Consultar o guia principal",
+      "/como-encontrar-clientes"
+     ],
+     [
+      "Controle de oportunidades",
+      "/como-encontrar-clientes/planilha"
+     ],
+     [
+      "Falar com a Suprema",
+      "/contato"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/como-encontrar-clientes/meu-site-e-o-instagram",
+  "title": "Meu site é o Instagram: por que ter um site próprio? | Suprema",
+  "heading": "“Meu site é o Instagram.” Mas cada canal tem um papel.",
+  "intro": "O Instagram pode apresentar sua marca e iniciar conversas. Um site próprio organiza serviços, informações e contatos. Entenda como conectar os dois ao Perfil da Empresa no Google, sem abandonar o que já funciona.",
+  "description": "Instagram substitui um site? Entenda os papéis do site próprio, da rede social e do Perfil da Empresa no Google para organizar sua presença digital.",
+  "sections": [
+   {
+    "title": "O problema não é ter Instagram. É depender somente dele.",
+    "text": "Quando alguém pede o site da empresa e recebe apenas um perfil social, pode encontrar boas fotos, mas também precisar procurar entre publicações antigas para descobrir serviços, área de atendimento e como pedir orçamento. Isso depende de como o perfil foi organizado. O Instagram pode gerar contatos e suas páginas públicas podem aparecer em buscas; dizer que ele nunca aparece no Google seria incorreto. A questão é oferecer um caminho claro para quem quer contratar, e não escolher um canal para eliminar o outro.",
+    "links": []
+   },
+   {
+    "title": "Site, Instagram e Google: três funções complementares",
+    "text": "O Instagram ajuda a mostrar novidades, bastidores e trabalhos autorizados. O site reúne informações estáveis em páginas próprias: o que a empresa faz, o que está incluído e qual o próximo passo. O Perfil da Empresa no Google apresenta dados do negócio na Pesquisa e no Maps quando ele é elegível. Ter um site não é requisito universal para aparecer no Google, nem garante posicionamento. A combinação deve facilitar a vida de quem pesquisa e manter os dados coerentes.",
+    "links": [
+     [
+      "Entender SEO local",
+      "/seo-local-curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "Por que começar pelo site na organização da presença digital",
+    "text": "Começar pelo site significa definir a base da comunicação antes de espalhar links: serviços reais, público, localidades atendidas, condições e contatos. Em um domínio administrado pela empresa, essa estrutura pode ser organizada sem depender do formato de um feed. Isso não elimina dependência de hospedagem, manutenção ou outros fornecedores. Garanta acesso ao domínio, cópias de segurança e responsabilidades documentadas. Para alguns negócios, um projeto enxuto é suficiente; uma loja virtual ou sistema tem necessidades diferentes.",
+    "links": [
+     [
+      "Escolher o formato do projeto",
+      "/criacao-de-sites/como-escolher"
+     ]
+    ]
+   },
+   {
+    "title": "O que muda no Perfil da Empresa no Google",
+    "text": "Quando existe um site adequado, o campo de website pode levar a uma página que represente aquele negócio e ajude o visitante a decidir. Confira nome, telefone, horário e área atendida para evitar contradições. Se houver várias unidades, o destino deve corresponder à unidade correta, conforme as diretrizes do Google. Links sociais têm finalidade própria, quando o recurso estiver disponível. Não invente endereços, filiais ou avaliações. Trocar o link sozinho não assegura melhora de posição: relevância, distância e destaque também fazem parte dos resultados locais.",
+    "links": []
+   },
+   {
+    "title": "Um exemplo simples da jornada de quem precisa contratar",
+    "text": "Imagine uma pessoa procurando um serviço em Curitiba. Ela encontra a empresa, abre o site, confirma se atende sua região e lê o que precisa informar para receber uma proposta. Depois consulta o Instagram para conhecer trabalhos recentes ou entra diretamente em contato. Esse é um exemplo de caminho possível, não uma garantia de venda. O importante é não obrigar o visitante a adivinhar onde está a informação. Cada botão precisa levar ao destino anunciado.",
+    "links": [
+     [
+      "Preparar conteúdo que apoia a decisão",
+      "/como-encontrar-clientes/site-e-conteudo"
+     ]
+    ]
+   },
+   {
+    "title": "Checklist para conectar os canais",
+    "text": "Primeiro, confirme os acessos e quem é responsável pelo domínio e perfis. Depois, publique páginas claras de serviços, contato e informações da empresa. Teste tudo no celular, incluindo links e formulários. No Instagram, direcione a pessoa à página pertinente e mantenha a bio clara. No perfil do Google, revise dados e o link do site com acesso autorizado. Por fim, acompanhe consultas e contatos com ferramentas adequadas, respeitando a privacidade; compare períodos sem atribuir qualquer mudança a uma única ação.",
+    "links": [
+     [
+      "Organizar oportunidades em uma planilha",
+      "/como-encontrar-clientes/planilha"
+     ]
+    ]
+   },
+   {
+    "title": "Já tenho um Instagram bom. Preciso começar do zero?",
+    "text": "Não. Preserve o conteúdo útil, a identidade e o relacionamento construído. O site pode complementar o perfil com informações que hoje estão espalhadas. Fotos e depoimentos só devem ser reutilizados com os direitos e autorizações necessários. Evite copiar posts inteiros apenas para aumentar o número de páginas. Transforme dúvidas reais em orientações completas e mantenha links entre os temas relacionados.",
+    "links": [
+     [
+      "Conhecer o guia de criação de sites",
+      "/criacao-de-sites"
+     ]
+    ]
+   },
+   {
+    "title": "Site próprio garante aparecer nas respostas das IAs?",
+    "text": "Não. Conteúdo claro, acessível e atualizado ajuda pessoas e sistemas a compreender a empresa, mas não assegura indexação, citação por inteligência artificial, posição no Google ou resultado no Bing. A Suprema pode avaliar a estrutura existente e propor um projeto coerente com os serviços e a área de atendimento. O escopo deve definir entregas e condições, sem promessas de ranking ou volume de vendas.",
+    "links": [
+     [
+      "Conversar com a Suprema sobre meu site",
+      "/contato"
+     ],
+     [
+      "Voltar ao guia de oportunidades",
+      "/como-encontrar-clientes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/criacao-de-sites/oeste-paulista",
+  "title": "Criação de sites no Oeste Paulista | Suprema Sites Express",
+  "heading": "Criação de sites no Oeste Paulista",
+  "intro": "Planeje um site para sua empresa em Presidente Prudente, Araçatuba, Assis ou Birigui. Comece pelo que o cliente precisa encontrar e pela região que você realmente atende. O projeto pode ser combinado à distância, sem depender de uma filial local.",
+  "description": "Guia para criar um site em Presidente Prudente, Araçatuba, Assis ou Birigui. Compare estratégias locais, catálogo, orçamento e áreas de atendimento.",
+  "sections": [
+   {
+    "title": "Presidente Prudente: do serviço ao agendamento",
+    "text": "Para uma empresa que recebe clientes no endereço, o site deve mostrar como chegar, horário e como agendar. Para quem presta serviço no local do cliente, vale mais explicar o que está incluso, em quais bairros atende e o que informar para pedir orçamento. Uma página por serviço ajuda a separar, por exemplo, manutenção recorrente de atendimento avulso.",
+    "links": [
+     [
+      "Comparar formatos de site",
+      "/criacao-de-sites/como-escolher"
+     ]
+    ]
+   },
+   {
+    "title": "Araçatuba: orçamento técnico sem idas e vindas",
+    "text": "Fornecedores e prestadores que atendem empresas podem organizar a página por tipo de solução. Uma oficina que recebe pedidos de peças, por exemplo, pode pedir modelo, aplicação, quantidade e destino logo no contato. Separe atendimento em Araçatuba de entrega ou visitas a outros municípios e publique apenas o que de fato pode cumprir.",
+    "links": [
+     [
+      "Conhecer os serviços digitais",
+      "/servicos"
+     ]
+    ]
+   },
+   {
+    "title": "Assis: catálogo local e retirada sem dúvidas",
+    "text": "Uma loja de Assis que divulga a maior parte dos produtos pelo Instagram pode usar o site como catálogo permanente. Agrupe as linhas, informe se é preciso confirmar estoque e deixe claras as opções de retirada e entrega. Quando o cliente abrir o WhatsApp, inclua o nome do item no pedido para evitar perguntas repetidas.",
+    "links": [
+     [
+      "Entender como site e Instagram se complementam",
+      "/como-encontrar-clientes/meu-site-e-o-instagram"
+     ]
+    ]
+   },
+   {
+    "title": "Birigui: mostre o produto e facilite pedidos por volume",
+    "text": "Para uma marca que vende por modelo, cor ou numeração, como uma loja de calçados, o site pode mostrar variações, medidas e instruções de compra. Se atende lojistas, separe a consulta de atacado do pedido de varejo e deixe claro como consultar lotes, quantidades e envio. Só inclua tabela ou condições que a empresa consiga manter atualizadas.",
+    "links": [
+     [
+      "Ver exemplos no portfólio",
+      "/portfolio"
+     ]
+    ]
+   },
+   {
+    "title": "Como contratar presença local nessas cidades?",
+    "text": "Informe a cidade, os serviços prioritários e a área de atendimento real. Se houver uma loja física, confirme endereço e horário; se atende por visita ou entrega, informe o limite de cobertura. A tabela de bairros da calculadora é de Curitiba. Para Presidente Prudente, Araçatuba, Assis, Birigui e outras cidades paulistas, a presença regional tem proposta sob consulta. O trabalho pode melhorar a visibilidade, mas não garante posição no Google, indexação ou vendas.",
+    "links": [
+     [
+      "Solicitar proposta para sua cidade",
+      "/contato"
+     ],
+     [
+      "Entender a diferença entre o site e o plano regional",
+      "/presenca-local"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/criacao-de-sites/curitiba/passo-a-passo",
+  "title": "Criação de sites em Curitiba: passo a passo | Suprema",
+  "heading": "Criação de sites em Curitiba: passo a passo",
+  "intro": "Para colocar o site da sua empresa no ar, comece definindo o que o visitante precisa fazer. Escolha o formato, organize o domínio e o conteúdo, teste no celular e só então publique. Este guia mostra o que decidir e o que conferir em cada etapa.",
+  "description": "Aprenda a criar um site em Curitiba: escolha o formato, prepare domínio e conteúdo, compare propostas e use um checklist para publicar e medir.",
+  "sections": [
+   {
+    "title": "1. Defina o que o visitante precisa fazer",
+    "text": "Escolha uma ação principal: pedir orçamento, agendar, consultar um catálogo ou comprar. Um prestador que atende no Portão e em bairros vizinhos pode pedir ao visitante que informe o bairro e descreva o serviço no WhatsApp. Já uma loja no Centro pode priorizar os horários e a rota. Essa escolha define o menu, os botões e as páginas do projeto.",
+    "links": [
+     [
+      "Ver serviços e formatos de projeto",
+      "/servicos"
+     ]
+    ]
+   },
+   {
+    "title": "2. Escolha o formato: institucional, landing page ou loja",
+    "text": "Use um site institucional se o cliente precisa conhecer sua empresa e comparar serviços antes de entrar em contato. Uma landing page funciona para uma oferta com um único objetivo. Uma loja virtual faz sentido quando o cliente precisa consultar produtos, pagar e acompanhar o pedido. Antes de contratar uma loja, confirme quem cuidará de estoque, frete, trocas e atualização do catálogo.",
+    "links": [
+     [
+      "Compare os formatos de site",
+      "/criacao-de-sites/como-escolher"
+     ]
+    ]
+   },
+   {
+    "title": "3. Organize domínio, hospedagem e e-mail",
+    "text": "Domínio é o endereço; hospedagem é onde o site funciona. Combine em nome de quem será registrado o domínio, quem terá acesso e quanto custa renovar cada serviço. Se já usa e-mails no domínio, peça que a publicação preserve os registros de e-mail e preveja um teste depois da mudança. Confirme também HTTPS, backups e como restaurar o site se algo der errado.",
+    "links": []
+   },
+   {
+    "title": "4. Prepare as páginas e a área de atendimento",
+    "text": "Reúna logo, fotos autorizadas, serviços, dúvidas frequentes, horários e contatos. Faça uma página própria para cada serviço importante quando houver informação suficiente para responder às dúvidas de quem procura. Se atende em Curitiba e em Pinhais, por exemplo, explique o que muda na prática: visita, entrega, deslocamento ou agendamento. Só indique um endereço físico quando o cliente realmente puder encontrar a empresa ali.",
+    "links": [
+     [
+      "Simule a presença em bairros de Curitiba",
+      "/presenca-local"
+     ],
+     [
+      "Consulte a página da Suprema em Curitiba",
+      "/site-em/curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "5. Compare propostas pelo que será entregue",
+    "text": "Peça a lista de páginas, o responsável pelos textos e fotos, o número de revisões e as condições de manutenção. Compare o valor de criação com os custos de renovar domínio, hospedagem e suporte; não some tudo como se fosse uma mensalidade única. Veja projetos publicados no próprio celular e pergunte como receberá os acessos e os arquivos na entrega.",
+    "links": [
+     [
+      "Veja projetos publicados no portfólio",
+      "/portfolio"
+     ]
+    ]
+   },
+   {
+    "title": "6. Teste a prévia antes de publicar",
+    "text": "Abra as páginas em um celular e em um computador. Confira menu, contraste, tamanho dos textos e tempo de carregamento. Teste o link do WhatsApp, o telefone, os formulários e as confirmações de envio. Se for substituir um site antigo, liste as páginas que já recebem visitas e combine redirecionamentos para os novos endereços. Guarde uma cópia que possa ser restaurada.",
+    "links": []
+   },
+   {
+    "title": "7. Verifique se o site pode ser encontrado",
+    "text": "Depois da publicação, confirme que as páginas principais abrem no domínio definitivo, que os links internos funcionam e que o sitemap lista os endereços corretos. Use o Google Search Console para acompanhar descoberta e desempenho. Compare impressões, cliques e contatos de períodos semelhantes. Um sitemap ajuda os buscadores a descobrir páginas, mas não garante indexação, posição ou vendas.",
+    "links": [
+     [
+      "Entenda o trabalho de SEO local",
+      "/seo-local-curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "O que levar para a primeira conversa com a agência?",
+    "text": "Envie os três serviços prioritários, os bairros ou cidades atendidos, o contato comercial e, se já tiver, o endereço do site. Inclua duas dúvidas que os clientes sempre fazem e diga qual resultado espera: mais pedidos de orçamento, agendamentos ou vendas. Não envie senhas nessa conversa.",
+    "links": [
+     [
+      "Converse com a Suprema",
+      "/contato"
+     ]
+    ]
+   },
+   {
+    "title": "Preciso trocar de domínio para refazer meu site?",
+    "text": "Não, se o domínio atual ainda serve para a marca. Na maioria dos casos, é possível manter o endereço e trocar só o site. Peça que a proposta detalhe o que será preservado: contas de e-mail, páginas já divulgadas e redirecionamentos necessários.",
+    "links": []
+   }
+  ]
+ },
+ {
+  "path": "/site-express-servicos",
+  "title": "Site Express Serviços em Curitiba | Suprema Sites Express",
+  "heading": "Site Express Serviços: seu site profissional sem complicação.",
+  "description": "Site Express Serviços da Suprema Sites Express em Curitiba: site profissional por R$ 1.680 em pagamento único, 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x. Divulgação regional a partir de R$ 220/mês.",
+  "intro": "Procurando por Site Express Serviços? É o serviço da Suprema Sites Express para quem precisa de um site profissional completo, com identidade da empresa, páginas de serviços, contato direto pelo WhatsApp e estrutura preparada para aparecer no Google e nas respostas das IAs. Atendemos Curitiba e a região, no Batel, e também empresas de outras cidades com atendimento remoto. Nesta página você entende o que é o site express, para quem ele serve, como funciona a contratação e quais são os valores reais — sem letra miúda e sem promessa de posição no Google.",
+  "image": "/images/site-express-servicos.svg",
+  "imageAlt": "Site Express Serviços em Curitiba — notebook e celular com site profissional, Suprema Sites, (41) 99272-1004, Av. Sete de Setembro, 2775, Batel, Curitiba - PR",
+  "sections": [
+   {
+    "title": "O que é o Site Express Serviços",
+    "text": "O site express é o formato enxuto e direto de criação de sites da Suprema Sites Express: em vez de um projeto longo e cheio de etapas, reunimos o essencial para a sua empresa ser encontrada e receber pedidos de orçamento — página inicial com a identidade da marca, páginas dos serviços, área de atendimento, perguntas frequentes e botões de contato. O conteúdo é escrito para responder às buscas reais dos clientes, com estrutura de SEO, GEO e AIO, para o Google e as IAs entenderem o que a empresa faz, onde atende e como falar com ela. É o mesmo padrão dos sites que atualizamos toda semana para clientes de Curitiba e região.",
+    "links": [
+     [
+      "Conhecer os serviços e seus escopos",
+      "/servicos"
+     ],
+     [
+      "Guia de criação de sites",
+      "/criacao-de-sites"
+     ],
+     [
+      "Quanto custa um site profissional em Curitiba",
+      "/blog/7"
+     ]
+    ]
+   },
+   {
+    "title": "Para quem o site express em Curitiba faz sentido",
+    "text": "Para empresas de serviços que dependem de pedidos pelo WhatsApp e de buscas locais: oficinas, clínicas, salões, prestadores, lojas e profissionais autônomos que hoje só têm rede social ou um site antigo que não aparece nas buscas. Também serve para quem já anuncia e percebe que o cliente pesquisa o nome da empresa antes de chamar — sem site, essa confiança se perde. Se a empresa precisa de loja virtual completa, sistema sob medida ou aplicativo, o escopo é outro e a proposta é montada à parte; o site express cobre a presença institucional e comercial da empresa.",
+    "links": [
+     [
+      "Criação de sites em Curitiba: passo a passo",
+      "/criacao-de-sites/curitiba/passo-a-passo"
+     ],
+     [
+      "Como escolher seu site",
+      "/criacao-de-sites/como-escolher"
+     ],
+     [
+      "Ver o portfólio",
+      "/portfolio"
+     ]
+    ]
+   },
+   {
+    "title": "Como funciona: do briefing ao site no ar",
+    "text": "O processo é simples. Primeiro, uma conversa pelo WhatsApp para entender o negócio, os serviços e as localidades atendidas. Depois definimos páginas, textos e identidade visual, montamos o site responsivo (funciona bem no celular, onde a maioria dos clientes pesquisa) e revisamos tudo com você antes de publicar. Com o site no ar, ele já nasce com títulos, descrições, dados estruturados e sitemap preparados para indexação. Não prometemos prazo fechado nem posição no Google: o que entregamos é estrutura completa, conteúdo original e atualização contínua quando o plano de divulgação está ativo.",
+    "links": [
+     [
+      "Falar com a Suprema no WhatsApp",
+      "https://wa.me/5541992721004"
+     ],
+     [
+      "Página de contato",
+      "/contato"
+     ],
+     [
+      "Presença local e localidades",
+      "/presenca-local"
+     ]
+    ]
+   },
+   {
+    "title": "Valores reais do Site Express Serviços",
+    "text": "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos. Se preferir parcelar, são R$ 2.290 em 12x no cartão. A divulgação é separada e opcional: o plano regional parte de R$ 220/mês para 11 bairros ou regiões, com atualizações de conteúdo para o site aparecer nas buscas de cada localidade. Criação e divulgação são valores distintos — você pode contratar só o site ou os dois juntos. Qualquer outro escopo (loja virtual, sistema, aplicativo) é orçado à parte, sem surpresa depois.",
+    "links": [
+     [
+      "Detalhes da oferta local",
+      "/presenca-local"
+     ],
+     [
+      "Quanto custa um site profissional em Curitiba em 2026?",
+      "/blog/7"
+     ],
+     [
+      "Serviços da Suprema",
+      "/servicos"
+     ]
+    ]
+   },
+   {
+    "title": "Site express Curitiba e região: presença em cada bairro",
+    "text": "Para empresas que atendem em vários bairros de Curitiba e cidades da Região Metropolitana, o site express pode ganhar páginas próprias por localidade, cada uma com conteúdo único sobre o serviço naquela região. É assim que a empresa passa a aparecer quando o cliente pesquisa pelo serviço junto do bairro, como no Pinheirinho, no Boqueirão, no Água Verde ou em São José dos Pinhais. O plano regional de divulgação mantém essas páginas atualizadas semana a semana, que é o que sustenta a presença no Google e nas IAs ao longo do tempo.",
+    "links": [
+     [
+      "Bairros de Curitiba atendidos",
+      "/bairros-curitiba"
+     ],
+     [
+      "Sites em Curitiba",
+      "/site-em/curitiba"
+     ],
+     [
+      "Agência digital em Curitiba",
+      "/agencia-digital-curitiba"
+     ]
+    ]
+   },
+   {
+    "title": "Depois do site no ar: atualização toda semana",
+    "text": "Site parado perde espaço. Com o plano de divulgação ativo, a Suprema atualiza o site toda semana com novos conteúdos, páginas de localidades e guias que respondem às perguntas dos clientes — o trabalho contínuo que faz a empresa ser citada pelo Google e pelas IAs. Você recebe os links do que foi atualizado a cada leva e acompanha a evolução sem precisar mexer em nada técnico. Sem o plano, o site continua no ar com a hospedagem incluída pelo período contratado.",
+    "links": [
+     [
+      "Como encontrar clientes",
+      "/como-encontrar-clientes"
+     ],
+     [
+      "Blog da Suprema",
+      "/blog"
+     ],
+     [
+      "Sobre a Suprema Sites Express",
+      "/sobre"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "question": "O que é o Site Express Serviços?",
+    "answer": "É o serviço de criação de sites da Suprema Sites Express, em Curitiba: site profissional completo, com páginas de serviços, contato pelo WhatsApp e estrutura de SEO, GEO e AIO para aparecer no Google e nas IAs, por R$ 1.680 em pagamento único com 60 meses de hospedagem incluídos."
+   },
+   {
+    "question": "Quanto custa um site express em Curitiba?",
+    "answer": "A criação custa R$ 1.680 em pagamento único (60 meses de hospedagem incluídos) ou R$ 2.290 em 12x no cartão. A divulgação regional é separada e parte de R$ 220/mês para 11 bairros ou regiões."
+   },
+   {
+    "question": "O site express serve para a minha empresa?",
+    "answer": "Serve para empresas de serviços, lojas e profissionais que precisam ser encontrados nas buscas e receber pedidos pelo WhatsApp. Loja virtual completa, sistema sob medida ou aplicativo têm escopo e proposta próprios."
+   },
+   {
+    "question": "Vocês atendem só Curitiba?",
+    "answer": "A Suprema Sites Express fica no Batel, em Curitiba, e atende Curitiba e a Região Metropolitana com páginas por bairro e cidade. Empresas de outras cidades são atendidas remotamente."
+   },
+   {
+    "question": "O site já nasce aparecendo no Google?",
+    "answer": "O site nasce com estrutura completa para indexação — títulos, descrições, dados estruturados e sitemap. Posição no Google não é garantida por ninguém; ela é construída com conteúdo atualizado, que é o trabalho do plano de divulgação."
+   },
+   {
+    "question": "Como começo?",
+    "answer": "Chame no WhatsApp (41) 99272-1004, conte o que a sua empresa faz e onde atende, e receba a proposta sem compromisso. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba."
+   }
+  ]
+ }
 ]

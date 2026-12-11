@@ -104,6 +104,7 @@ export const Home: React.FC = () => {
       </section>
       <section className="capabilities"><div className="studio-shell capabilities-layout"><Reveal><p className="eyebrow">02 / O QUE MOVE SUA MARCA</p><h2>Bonito é<br />só o <em>começo.</em></h2><p>Design, desenvolvimento e estratégia trabalhando juntos. Do primeiro clique à próxima etapa do seu negócio.</p><Link className="studio-button orange" to="/servicos">Conheça nossas soluções <ArrowUpRight size={19}/></Link></Reveal><div className="service-list">{[
         ['Sites & e-commerce','Uma presença digital com a identidade da sua empresa.','/servicos'],
+        ['Site Express Serviços','Site profissional completo por R$ 1.680, com 60 meses de hospedagem incluídos.','/site-express-servicos'],
         ['Sistemas & aplicativos','Ferramentas sob medida para simplificar sua operação.','/servicos'],
         ['SEO, GEO & AIO','Estrutura e conteúdo para sua marca ser encontrada.','/agencia-seo-curitiba'],
         ['Tráfego & automação','Google Ads e inteligência artificial conectados à estratégia.','/google-ads-curitiba']
