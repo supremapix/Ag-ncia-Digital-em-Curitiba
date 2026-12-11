@@ -81,6 +81,11 @@ export const Footer: React.FC = () => {
           <p>© {new Date().getFullYear()} Suprema Estúdio Digital. CNPJ: 15.083.543/0001-97</p>
           <Link to="/privacidade" className="hover:text-white">Privacidade</Link>
         </div>
+        <div className="pt-6 mt-6 border-t border-white/10 flex flex-col items-center gap-2 text-center">
+          <a href="https://www.supremasite.com.br/" aria-label="Desenvolvido com amor por Suprema Sites Express">
+            <img src="https://img.supremamidia.com/suprema-img.png" alt="Desenvolvido com ❤️ por Suprema Sites Express" loading="lazy" className="max-h-16 w-auto" />
+          </a>
+        </div>
       </div>
     </footer>
   );
