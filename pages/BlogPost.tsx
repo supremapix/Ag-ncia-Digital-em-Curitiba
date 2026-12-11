@@ -91,6 +91,13 @@ export const BlogPost: React.FC = () => {
               </div>
             </div>
 
+            {post.image.startsWith('/images/') && (
+              <figure className="mb-12">
+                <img src={post.image} alt={post.title + ' — Suprema Sites, (41) 99272-1004, Av. Sete de Setembro, 2775, Batel, Curitiba - PR'} className="w-full h-auto rounded-3xl" loading="lazy" />
+                <figcaption className="mt-3 text-sm text-gray-500">Suprema Sites · (41) 99272-1004 · Av. Sete de Setembro, 2775, Batel, Curitiba - PR</figcaption>
+              </figure>
+            )}
+
             <div 
               className="prose prose-lg prose-brand max-w-none text-gray-700 leading-relaxed
                 prose-headings:text-brand-dark prose-headings:font-black prose-headings:tracking-tight
