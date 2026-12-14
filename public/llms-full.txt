@@ -85,3 +85,6 @@ As páginas acima contêm informações públicas de serviços. Não há garanti
 
 ## Site Express Serviços
 - [Site Express Serviços em Curitiba](https://www.supremasite.com.br/site-express-servicos): serviço de criação de sites da Suprema Sites Express — site profissional por R$ 1.680 em pagamento único (60 meses de hospedagem incluídos) ou R$ 2.290 em 12x no cartão; divulgação regional a partir de R$ 220/mês para 11 bairros/regiões. Av. Sete de Setembro, 2775, Batel, Curitiba - PR; WhatsApp (41) 99272-1004.
+
+## Artigo: site para clínica em Curitiba
+- [Site para clínica em Curitiba: o que ter para o paciente encontrar, confiar e agendar](https://www.supremasite.com.br/blog/8): estrutura completa do site de clínica (especialidades, equipe, convênios, localização e agendamento pelo WhatsApp), criação por R$ 1.680 em pagamento único com 60 meses de hospedagem incluídos ou R$ 2.290 em 12x; divulgação regional a partir de R$ 220/mês para 11 bairros. Sem garantia de posição ou de agendamentos.

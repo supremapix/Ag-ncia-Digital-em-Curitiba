@@ -15,13 +15,95 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 8,
+    title: "Site para clínica em Curitiba: o que ter para o paciente encontrar, confiar e agendar",
+    excerpt: "Um site para clínica em Curitiba precisa apresentar especialidades, equipe, convênios, endereço e agendamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "14 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-clinica-curitiba.jpg",
+    tags: ["Site para clínica em Curitiba", "Criação de sites em Curitiba", "Site para consultório", "Agendamento pelo WhatsApp", "Divulgação por bairro"],
+    faq: [
+      { question: "Quanto custa um site para clínica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "O site da clínica pode ter agendamento pelo WhatsApp?", answer: "Sim. O site pode destacar o botão de WhatsApp da clínica em todas as páginas, com mensagem inicial pronta para o paciente informar especialidade e preferência de horário. Agendamento online com agenda integrada é um escopo maior, orçado conforme a necessidade." },
+      { question: "Quais páginas um site de clínica precisa ter?", answer: "Início, especialidades e tratamentos, equipe médica, convênios atendidos, sobre a clínica, localização e contato, além de conteúdo que responda às dúvidas mais comuns dos pacientes. Cada especialidade merece página própria para ser encontrada nas buscas." },
+      { question: "Site substitui Instagram e perfil no Google da clínica?", answer: "Não substitui: complementa. O perfil no Google ajuda quem já procura pelo nome ou perto do endereço; o Instagram mantém relacionamento. O site é o endereço oficial que reúne especialidades, equipe e convênios e que o Google e as IAs podem citar com profundidade." },
+      { question: "A Suprema garante pacientes ou primeira posição no Google para a clínica?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de agendamentos." },
+      { question: "A clínica pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para clínica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o paciente procura a especialidade perto dele, gerar <strong>confiança</strong> com equipe, estrutura e convênios claros, e facilitar o <strong>agendamento</strong> — em geral pelo WhatsApp. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e o que evitar.</p>
+
+      <h2>Como o paciente escolhe uma clínica em Curitiba</h2>
+      <p>Quase ninguém escolhe clínica por anúncio genérico. O caminho típico é: surge uma dor ou uma indicação, a pessoa pesquisa no celular “cardiologista no Batel”, “clínica de fisioterapia no Água Verde” ou “dentista no Pinheirinho”, compara duas ou três opções, confere endereço, convênios e avaliações — e chama no WhatsApp. Se a sua clínica não aparece nessa busca, ou aparece só com um perfil de rede social sem especialidades e convênios, o paciente fecha com quem respondeu melhor às dúvidas dele.</p>
+      <p>É por isso que o site não é “cartão de visita digital”: ele é a página que o Google indexa, que as respostas das IAs citam e para onde o paciente volta para confirmar se a clínica atende o plano dele, onde fica e como agenda.</p>
+
+      <h2>Estrutura completa de um site para clínica</h2>
+      <ul>
+        <li><strong>Página inicial clara:</strong> nome da clínica, especialidades principais, bairro e cidade, botão de WhatsApp visível sem rolar a tela;</li>
+        <li><strong>Uma página por especialidade ou tratamento:</strong> é assim que a clínica aparece para buscas específicas, em vez de disputar só o termo genérico “clínica em Curitiba”;</li>
+        <li><strong>Equipe médica:</strong> foto, nome, especialidade e registro profissional de cada profissional — confiança se constrói com pessoas reais;</li>
+        <li><strong>Convênios atendidos:</strong> lista atualizada dos planos aceitos, porque “atende meu convênio?” é uma das perguntas que mais travam o agendamento;</li>
+        <li><strong>Localização e acesso:</strong> endereço completo, mapa, estacionamento e referências do bairro;</li>
+        <li><strong>Horários e canais:</strong> funcionamento, telefone, WhatsApp e e-mail, sempre iguais em todo o site;</li>
+        <li><strong>Conteúdo que responde dúvidas:</strong> preparo para exames, como funciona a primeira consulta, documentos para levar — textos úteis que também ajudam o Google e as IAs a entenderem a clínica.</li>
+      </ul>
+      <p>Vale o mesmo para consultórios, clínicas odontológicas, de fisioterapia, psicologia, estética e veterinárias: muda o conteúdo, não a lógica. Veja como organizamos esse tipo de projeto no <a href="/portfolio">portfólio da Suprema</a> e na página de <a href="/site-em/curitiba">criação de sites em Curitiba</a>.</p>
+
+      <h2>Agendamento pelo WhatsApp sem fricção</h2>
+      <p>Para a maioria das clínicas locais, o agendamento acontece no WhatsApp — e o site precisa encurtar esse caminho. O botão de contato deve estar visível no celular, com mensagem inicial já preenchida (“Olá, gostaria de agendar uma consulta de…”), para o paciente só completar. Também ajuda informar no site o que a recepção vai pedir: nome, convênio ou particular e preferência de dia e horário. Quanto menos idas e vindas, menos desistência entre a busca e a consulta marcada.</p>
+      <p>Se a clínica quiser agenda online com horários em tempo real, área do paciente ou integração com sistema de gestão, isso é um escopo de sistema web, orçado à parte conforme a necessidade — o site institucional continua sendo a base.</p>
+
+      <h2>Aparecer nos bairros certos: divulgação regional</h2>
+      <p>Clínica atende uma região, não a cidade inteira de uma vez. Uma clínica no Centro recebe pacientes do Batel, do Água Verde e do Rebouças; outra no Portão atende também no Novo Mundo, no Capão Raso e no Fazendinha. O <strong>plano regional</strong> da Suprema trabalha a presença da clínica exatamente nas localidades contratadas, com preço por bairro:</p>
+      <ul>
+        <li><strong>Mínimo para iniciar: 11 bairros — R$ 220/mês;</strong></li>
+        <li>De <strong>11 a 29 bairros: R$ 20 por bairro/mês</strong>;</li>
+        <li>A partir de <strong>30 bairros: R$ 10 por bairro/mês</strong> para todos os contratados (30 bairros = R$ 300/mês);</li>
+        <li>Com o plano ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong> sem cobrança adicional;</li>
+        <li>Cidades da Região Metropolitana e abrangências maiores têm proposta sob consulta.</li>
+      </ul>
+      <p>Você pode <a href="/presenca-local">simular as localidades</a>, conferir os <a href="/bairros-curitiba">bairros de Curitiba</a> e ler o guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> para entender cada valor. Para o formato expresso de criação, veja também <a href="/site-express-servicos">Site Express Serviços</a>.</p>
+
+      <h2>Cuidados com conteúdo de saúde</h2>
+      <p>Conteúdo de clínica exige responsabilidade: nada de promessa de cura, resultado garantido ou antes-e-depois enganoso. O texto do site deve informar — especialidades, como funciona o atendimento, preparo e cuidados gerais — e deixar diagnóstico e conduta para a consulta. Além de ser o correto com o paciente, conteúdo sério e completo é o que o Google e as IAs tendem a citar quando alguém pergunta onde tratar determinado problema em Curitiba.</p>
+
+      <h2>Erros comuns em sites de clínica</h2>
+      <ul>
+        <li>Só ter Instagram, sem site: quem pesquisa no Google encontra o concorrente;</li>
+        <li>Não listar convênios, ou listar convênios desatualizados;</li>
+        <li>Esconder o WhatsApp no rodapé, obrigando o paciente a procurar;</li>
+        <li>Uma única página genérica para todas as especialidades;</li>
+        <li>Endereço e telefone diferentes no site, no Google e nas redes sociais;</li>
+        <li>Site lento ou quebrado no celular, onde acontece a maioria das buscas.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para clínica em Curitiba</h2>
+      <h3>Quanto custa um site para clínica em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <h3>O site da clínica pode ter agendamento pelo WhatsApp?</h3>
+      <p>Sim. O site pode destacar o botão de WhatsApp da clínica em todas as páginas, com mensagem inicial pronta para o paciente informar especialidade e preferência de horário. Agendamento online com agenda integrada é um escopo maior, orçado conforme a necessidade.</p>
+      <h3>Quais páginas um site de clínica precisa ter?</h3>
+      <p>Início, especialidades e tratamentos, equipe médica, convênios atendidos, sobre a clínica, localização e contato, além de conteúdo que responda às dúvidas mais comuns dos pacientes. Cada especialidade merece página própria para ser encontrada nas buscas.</p>
+      <h3>Site substitui Instagram e perfil no Google da clínica?</h3>
+      <p>Não substitui: complementa. O perfil no Google ajuda quem já procura pelo nome ou perto do endereço; o Instagram mantém relacionamento. O site é o endereço oficial que reúne especialidades, equipe e convênios e que o Google e as IAs podem citar com profundidade.</p>
+      <h3>A Suprema garante pacientes ou primeira posição no Google para a clínica?</h3>
+      <p>Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de agendamentos.</p>
+      <h3>A clínica pode divulgar só nos bairros onde atende?</h3>
+      <p>Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se a sua clínica quer ser encontrada nos bairros que atende, com site profissional e agendamento fácil, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte as especialidades e os bairros da clínica e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 7,
     title: "Quanto custa um site profissional em Curitiba em 2026? Preço, hospedagem e divulgação por bairro",
     excerpt: "Na Suprema Sites, criar o site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos (ou R$ 2.290 em 12x no cartão). A divulgação regional começa em R$ 220/mês para 11 bairros. Entenda o que entra, o que é separado e como comparar propostas em Curitiba.",
     date: "11 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
-    image: "/images/quanto-custa-site-curitiba.svg",
+    image: "/images/quanto-custa-site-curitiba.jpg",
     tags: ["Criação de sites em Curitiba", "Quanto custa um site", "Site profissional", "Divulgação por bairro"],
     faq: [
       { question: "Quanto custa criar um site profissional em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos. Também há a opção de R$ 2.290 em 12x no cartão. O plano regional de divulgação é cobrado à parte, por mês." },
