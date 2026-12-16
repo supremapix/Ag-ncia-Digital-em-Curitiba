@@ -169,4 +169,10 @@
   <url><loc>https://www.supremasite.com.br/criacao-de-sites/refazer-site</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://www.supremasite.com.br/criacao-de-sites/landing-page-para-orcamentos</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://www.supremasite.com.br/criacao-de-sites/contratar-desenvolvedor-99freelas-workana</loc><lastmod>2026-12-16</lastmod></url>
+  <url>
+    <loc>https://www.supremasite.com.br/blog/9</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

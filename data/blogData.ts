@@ -15,6 +15,89 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 9,
+    title: "Site para oficina mecânica em Curitiba: o que ter para o motorista encontrar, confiar e pedir orçamento",
+    excerpt: "Um site para oficina mecânica em Curitiba precisa apresentar serviços, estrutura, equipe, área atendida e orçamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "16 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-oficina-mecanica-curitiba.jpg",
+    tags: ["Site para oficina mecânica em Curitiba", "Criação de sites em Curitiba", "Site para auto center", "Orçamento pelo WhatsApp", "Divulgação por bairro"],
+    faq: [
+      { question: "Quanto custa um site para oficina mecânica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "O site da oficina pode receber pedido de orçamento pelo WhatsApp?", answer: "Sim. O site pode destacar o botão de WhatsApp em todas as páginas, com mensagem inicial pronta para o cliente informar modelo do carro, ano e o serviço ou sintoma. Isso encurta o atendimento e evita que o orçamento se perca no meio das conversas." },
+      { question: "Quais páginas um site de oficina mecânica precisa ter?", answer: "Início, serviços (revisão, freios, suspensão, injeção, elétrica, ar-condicionado, troca de óleo, alinhamento e balanceamento, conforme o que a oficina realmente faz), sobre a oficina e a equipe, localização e área atendida, horários e contato, além de conteúdo que responda às dúvidas mais comuns dos motoristas." },
+      { question: "Site substitui Instagram e perfil no Google da oficina?", answer: "Não substitui: complementa. O perfil no Google ajuda quem procura perto do endereço; o Instagram mostra o dia a dia e os carros atendidos. O site é o endereço oficial que reúne serviços, estrutura e área atendida e que o Google e as IAs podem citar com profundidade." },
+      { question: "A Suprema garante clientes ou primeira posição no Google para a oficina?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de orçamentos." },
+      { question: "A oficina pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para oficina mecânica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o motorista procura o serviço perto dele — “troca de óleo no Portão”, “oficina no Boqueirão”, “freio fazendo barulho no Cajuru” —, gerar <strong>confiança</strong> mostrando serviços, estrutura e equipe reais, e facilitar o <strong>pedido de orçamento pelo WhatsApp</strong>. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a oficina perder orçamento para o concorrente da esquina.</p>
+
+      <h2>Como o motorista escolhe uma oficina em Curitiba</h2>
+      <p>Quase ninguém escolhe oficina por anúncio genérico. O caminho típico é: acende uma luz no painel, o carro começa a fazer barulho ou vence a revisão; a pessoa pesquisa no celular o serviço junto com o bairro onde mora ou trabalha — “revisão de carro no Água Verde”, “oficina mecânica no Pinheirinho”, “troca de embreagem no CIC” —, compara duas ou três opções, confere endereço, serviços e avaliações, e chama no WhatsApp pedindo orçamento. Se a sua oficina não aparece nessa busca, ou aparece só com um perfil de rede social sem lista de serviços, o motorista fecha com quem respondeu melhor às dúvidas dele.</p>
+      <p>É por isso que o site não é “cartão de visita digital”: ele é a página que o Google indexa, que as respostas das IAs citam e para onde o cliente volta para confirmar se a oficina faz o serviço que ele precisa, onde fica e como pede orçamento.</p>
+
+      <h2>Estrutura completa de um site para oficina mecânica</h2>
+      <ul>
+        <li><strong>Página inicial clara:</strong> nome da oficina, serviços principais, bairro e cidade, botão de WhatsApp visível sem rolar a tela;</li>
+        <li><strong>Uma página ou seção por serviço:</strong> revisão preventiva, freios, suspensão, injeção eletrônica e diagnóstico, elétrica, ar-condicionado automotivo, troca de óleo e filtros, alinhamento e balanceamento, embreagem e câmbio — somente os serviços que a oficina realmente executa, porque é assim que ela aparece para buscas específicas, em vez de disputar só o termo genérico “oficina em Curitiba”;</li>
+        <li><strong>Estrutura e equipe reais:</strong> fotos do pátio, dos elevadores, dos equipamentos de diagnóstico e dos mecânicos — confiança se constrói mostrando a oficina de verdade, não banco de imagem genérico;</li>
+        <li><strong>Marcas e tipos de veículo atendidos:</strong> nacionais e importados, carros de passeio, utilitários ou frotas, conforme o atendimento real da oficina;</li>
+        <li><strong>Localização e área atendida:</strong> endereço completo, mapa, referências do bairro e os bairros vizinhos de onde vêm os clientes;</li>
+        <li><strong>Horários e canais:</strong> funcionamento (inclusive sábado, se abrir), telefone, WhatsApp e e-mail, sempre iguais em todo o site;</li>
+        <li><strong>Conteúdo que responde dúvidas:</strong> de quanto em quanto tempo trocar o óleo, sinais de que o freio precisa de revisão, o que entra numa revisão completa — textos úteis que também ajudam o Google e as IAs a entenderem a oficina.</li>
+      </ul>
+      <p>Vale o mesmo para auto centers, oficinas de funilaria e pintura, autoelétricas, borracharias e centros de estética automotiva: muda o conteúdo, não a lógica. Veja como organizamos esse tipo de projeto no <a href="/portfolio">portfólio da Suprema</a> e na página de <a href="/site-em/curitiba">criação de sites em Curitiba</a>. Se a sua empresa é de outro segmento, veja também o guia de <a href="/blog/8">site para clínica em Curitiba</a> para comparar a estrutura.</p>
+
+      <h2>Orçamento pelo WhatsApp sem fricção</h2>
+      <p>Para a maioria das oficinas locais, o orçamento começa no WhatsApp — e o site precisa encurtar esse caminho. O botão de contato deve estar visível no celular, com mensagem inicial já preenchida (“Olá, gostaria de um orçamento para…”), para o motorista só completar com modelo, ano do carro e o serviço ou sintoma. Também ajuda informar no site o que a oficina vai pedir para orçar: placa ou modelo/ano, quilometragem e, quando fizer sentido, foto ou vídeo do problema. Quanto menos idas e vindas, menos desistência entre a busca e o carro entrando no pátio.</p>
+      <p>Se a oficina quiser agendamento online com horários em tempo real, área do cliente com histórico de revisões ou integração com sistema de gestão, isso é um escopo de sistema web, orçado à parte conforme a necessidade — o site institucional continua sendo a base.</p>
+
+      <h2>Transparência que vende: o que mostrar (e o que não prometer)</h2>
+      <p>Motorista tem medo de orçamento surpresa. O site pode reduzir esse medo explicando como a oficina trabalha: diagnóstico antes do reparo, orçamento aprovado pelo cliente antes de executar, peças com procedência, garantia do serviço conforme a política da oficina e formas de pagamento aceitas. O que não pode é prometer preço fechado de reparo sem ver o carro, prazo garantido para qualquer serviço ou “o mais barato de Curitiba” sem base — promessa que não se sustenta vira avaliação negativa, e avaliação negativa pesa mais que qualquer anúncio.</p>
+
+      <h2>Aparecer nos bairros certos: divulgação regional</h2>
+      <p>Oficina atende uma região, não a cidade inteira de uma vez. Uma oficina no Centro recebe carros do Batel, do Água Verde e do Rebouças; outra no Portão atende também no Novo Mundo, no Capão Raso e no Fazendinha; outra no Boqueirão recebe do Hauer, do Xaxim e do Alto Boqueirão. O <strong>plano regional</strong> da Suprema trabalha a presença da oficina exatamente nas localidades contratadas, com preço por bairro:</p>
+      <ul>
+        <li><strong>Mínimo para iniciar: 11 bairros — R$ 220/mês;</strong></li>
+        <li>De <strong>11 a 29 bairros: R$ 20 por bairro/mês</strong>;</li>
+        <li>A partir de <strong>30 bairros: R$ 10 por bairro/mês</strong> para todos os contratados (30 bairros = R$ 300/mês);</li>
+        <li>Com o plano ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong> sem cobrança adicional;</li>
+        <li>Cidades da Região Metropolitana e abrangências maiores têm proposta sob consulta.</li>
+      </ul>
+      <p>Você pode <a href="/presenca-local">simular as localidades</a>, conferir os <a href="/bairros-curitiba">bairros de Curitiba</a> e ler o guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> para entender cada valor. Para o formato expresso de criação, veja também <a href="/site-express-servicos">Site Express Serviços</a> e o guia de <a href="/criacao-de-sites/site-para-pequenos-negocios">site para pequenos negócios, MEI e prestadores</a>.</p>
+
+      <h2>Erros comuns em sites de oficina</h2>
+      <ul>
+        <li>Só ter Instagram, sem site: quem pesquisa no Google encontra o concorrente;</li>
+        <li>Não listar os serviços, ou listar serviços que a oficina não faz;</li>
+        <li>Esconder o WhatsApp no rodapé, obrigando o motorista a procurar;</li>
+        <li>Uma única página genérica para todos os serviços;</li>
+        <li>Endereço, telefone e horários diferentes no site, no Google e nas redes sociais;</li>
+        <li>Fotos genéricas de banco de imagem em vez da estrutura real da oficina;</li>
+        <li>Site lento ou quebrado no celular, onde acontece a maioria das buscas.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para oficina mecânica em Curitiba</h2>
+      <h3>Quanto custa um site para oficina mecânica em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <h3>O site da oficina pode receber pedido de orçamento pelo WhatsApp?</h3>
+      <p>Sim. O site pode destacar o botão de WhatsApp em todas as páginas, com mensagem inicial pronta para o cliente informar modelo do carro, ano e o serviço ou sintoma. Isso encurta o atendimento e evita que o orçamento se perca no meio das conversas.</p>
+      <h3>Quais páginas um site de oficina mecânica precisa ter?</h3>
+      <p>Início, serviços (revisão, freios, suspensão, injeção, elétrica, ar-condicionado, troca de óleo, alinhamento e balanceamento, conforme o que a oficina realmente faz), sobre a oficina e a equipe, localização e área atendida, horários e contato, além de conteúdo que responda às dúvidas mais comuns dos motoristas.</p>
+      <h3>Site substitui Instagram e perfil no Google da oficina?</h3>
+      <p>Não substitui: complementa. O perfil no Google ajuda quem procura perto do endereço; o Instagram mostra o dia a dia e os carros atendidos. O site é o endereço oficial que reúne serviços, estrutura e área atendida e que o Google e as IAs podem citar com profundidade.</p>
+      <h3>A Suprema garante clientes ou primeira posição no Google para a oficina?</h3>
+      <p>Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de orçamentos.</p>
+      <h3>A oficina pode divulgar só nos bairros onde atende?</h3>
+      <p>Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se a sua oficina quer ser encontrada nos bairros que atende, com site profissional e orçamento fácil pelo WhatsApp, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte os serviços e os bairros da oficina e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 8,
     title: "Site para clínica em Curitiba: o que ter para o paciente encontrar, confiar e agendar",
     excerpt: "Um site para clínica em Curitiba precisa apresentar especialidades, equipe, convênios, endereço e agendamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
