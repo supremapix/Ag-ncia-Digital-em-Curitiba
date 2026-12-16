@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-export function usePageMetadata(title:string,description:string,path:string,type='WebPage') {
+export function usePageMetadata(title:string,description:string,path:string,type='WebPage', customSchemas?: object[]) {
  useEffect(()=>{
   const url='https://www.supremasite.com.br'+path;
   document.title=title;
@@ -8,7 +8,7 @@ export function usePageMetadata(title:string,description:string,path:string,type
   document.querySelector('link[rel="canonical"]')?.setAttribute('href',url);
   const old=[...document.querySelectorAll('script[type="application/ld+json"]')].map(node=>node as HTMLScriptElement);
   old.forEach(node=>node.remove());
-  const script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify({'@context':'https://schema.org','@type':type,name:title,description,url});document.head.append(script);
-  return ()=>{script.remove();old.forEach(node=>document.head.append(node));};
- },[title,description,path,type]);
+  const fresh=(customSchemas ?? [{ '@context':'https://schema.org','@type':type,name:title,description,url }]).map(schema=>{const script=document.createElement('script');script.type='application/ld+json';script.textContent=JSON.stringify(schema);document.head.append(script);return script;});
+  return ()=>{fresh.forEach(node=>node.remove());old.forEach(node=>document.head.append(node));};
+ },[title,description,path,type,customSchemas]);
 }

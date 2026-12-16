@@ -563,6 +563,14 @@
     }
   ],
   "rewrites": [
+    {"source": "/criacao-de-sites/oeste-paulista", "destination": "/criacao-de-sites/oeste-paulista/index.html"},
+    {"source": "/site-express-servicos", "destination": "/site-express-servicos/index.html"},
+    {"source": "/criacao-de-sites/google-sites-ou-site-profissional", "destination": "/criacao-de-sites/google-sites-ou-site-profissional/index.html"},
+    {"source": "/criacao-de-sites/orcamento-de-site", "destination": "/criacao-de-sites/orcamento-de-site/index.html"},
+    {"source": "/criacao-de-sites/site-para-pequenos-negocios", "destination": "/criacao-de-sites/site-para-pequenos-negocios/index.html"},
+    {"source": "/criacao-de-sites/refazer-site", "destination": "/criacao-de-sites/refazer-site/index.html"},
+    {"source": "/criacao-de-sites/landing-page-para-orcamentos", "destination": "/criacao-de-sites/landing-page-para-orcamentos/index.html"},
+    {"source": "/criacao-de-sites/contratar-desenvolvedor-99freelas-workana", "destination": "/criacao-de-sites/contratar-desenvolvedor-99freelas-workana/index.html"},
     {
       "source": "/monetizacao-de-conteudo-com-ia",
       "destination": "/monetizacao-de-conteudo-com-ia/index.html"

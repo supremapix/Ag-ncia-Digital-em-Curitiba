@@ -1,3 +1,4 @@
+import { projectGuidePaths } from './projectGuideSchema';
 import { verifiedMunicipalities } from './verifiedMunicipalities';
 import {cities,scCities,rsCities,neighborhoods,slugify} from './locations';
 import {cityData} from './cityData';
@@ -18,3 +19,5 @@ staticRoutes.push('/criacao-de-sites/oeste-paulista');
 
 staticRoutes.push('/monetizacao-de-conteudo-com-ia');
 staticRoutes.push('/site-express-servicos');
+
+staticRoutes.push(...projectGuidePaths);
