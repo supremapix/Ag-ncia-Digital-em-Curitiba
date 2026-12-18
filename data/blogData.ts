@@ -15,6 +15,89 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 10,
+    title: "Site para restaurante em Curitiba: cardápio, reservas e pedidos sem depender só de aplicativo",
+    excerpt: "Um site para restaurante em Curitiba precisa apresentar cardápio com fotos reais, horários, localização e reserva pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "18 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-restaurante-curitiba.jpg",
+    tags: ["Site para restaurante em Curitiba", "Criação de sites em Curitiba", "Cardápio digital", "Reserva pelo WhatsApp", "Divulgação por bairro"],
+    faq: [
+      { question: "Quanto custa um site para restaurante em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "O site do restaurante pode ter cardápio digital e reserva pelo WhatsApp?", answer: "Sim. O site pode publicar o cardápio completo com fotos e preços definidos pelo restaurante e destacar o botão de WhatsApp para reservas, encomendas e eventos, com mensagem inicial pronta para o cliente informar data, horário e número de pessoas." },
+      { question: "Quais páginas um site de restaurante precisa ter?", answer: "Início, cardápio, sobre a casa e a cozinha, localização e área de delivery quando houver, horários de funcionamento, reservas e contato, além de páginas ou seções para almoço executivo, eventos e encomendas, conforme o que o restaurante realmente oferece." },
+      { question: "Site substitui iFood, Instagram e perfil no Google do restaurante?", answer: "Não substitui: complementa. Os aplicativos cobram taxa por pedido e o Instagram depende de alcance; o perfil no Google ajuda quem procura perto. O site é o endereço oficial do restaurante, sem intermediário, que o Google e as IAs podem citar com cardápio, horários e área atendida." },
+      { question: "A Suprema garante reservas, pedidos ou primeira posição no Google?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de reservas e pedidos." },
+      { question: "O restaurante pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para restaurante em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura onde comer perto dele — “restaurante no Batel”, “almoço executivo no Centro”, “pizzaria no Água Verde” —, abrir o apetite com <strong>cardápio e fotos reais</strong> dos pratos e do salão, e facilitar a <strong>reserva ou o pedido pelo WhatsApp</strong> sem intermediário. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o restaurante depender só de aplicativo e rede social.</p>
+
+      <h2>Como o cliente escolhe um restaurante em Curitiba</h2>
+      <p>A decisão quase sempre acontece no celular, minutos antes da refeição: a pessoa pesquisa o tipo de comida junto com o bairro — “sushi no Batel”, “feijoada no Portão”, “restaurante italiano no Bigorrilho” —, compara duas ou três casas, olha fotos dos pratos, confere cardápio, horários e endereço, e chama no WhatsApp para reservar ou pedir. Quem aparece só dentro de aplicativo paga taxa por cada pedido e disputa preço na mesma tela que o concorrente; quem tem site próprio aparece na busca, mostra o cardápio sem intermediário e transforma a visita em reserva direta.</p>
+      <p>É por isso que o site não é “página institucional”: ele é o endereço oficial que o Google indexa, que as respostas das IAs citam quando alguém pergunta onde comer em Curitiba, e para onde o cliente volta para confirmar cardápio, horário e localização.</p>
+
+      <h2>Estrutura completa de um site para restaurante</h2>
+      <ul>
+        <li><strong>Página inicial clara:</strong> nome da casa, tipo de cozinha, bairro e cidade, botão de WhatsApp e de reserva visíveis sem rolar a tela;</li>
+        <li><strong>Cardápio completo e atualizado:</strong> pratos, descrições e preços definidos pelo restaurante, com fotos reais — cardápio em PDF escondido ou foto ilegível de papel afasta o cliente;</li>
+        <li><strong>Fotos reais dos pratos e do salão:</strong> o cliente come primeiro com os olhos; foto de banco de imagem genérica não representa a casa e derruba a confiança;</li>
+        <li><strong>Seções por ocasião:</strong> almoço executivo, jantar, happy hour, eventos e encomendas — somente o que a casa realmente oferece, porque é assim que ela aparece para buscas específicas, em vez de disputar só o termo genérico “restaurante em Curitiba”;</li>
+        <li><strong>Localização e área atendida:</strong> endereço completo, mapa, referências do bairro, estacionamento quando houver e área de delivery, se a casa entrega;</li>
+        <li><strong>Horários exatos:</strong> almoço e jantar, dias de folga e feriados, sempre iguais no site, no Google e nas redes sociais;</li>
+        <li><strong>Conteúdo que responde dúvidas:</strong> como funciona o rodízio, se aceita reserva para grupos, se tem espaço kids ou opções vegetarianas — textos úteis que também ajudam o Google e as IAs a entenderem a casa.</li>
+      </ul>
+      <p>Vale o mesmo para pizzarias, hamburguerias, churrascarias, bares, cafeterias, marmitas e docerias: muda o cardápio, não a lógica. Veja como organizamos esse tipo de projeto no <a href="/portfolio">portfólio da Suprema</a> e na página de <a href="/site-em/curitiba">criação de sites em Curitiba</a>. Se o seu negócio é de outro segmento, compare com os guias de <a href="/blog/8">site para clínica em Curitiba</a> e de <a href="/blog/9">site para oficina mecânica em Curitiba</a>.</p>
+
+      <h2>Reserva e pedido pelo WhatsApp sem fricção</h2>
+      <p>Para a maioria dos restaurantes locais, a reserva e o pedido direto começam no WhatsApp — e o site precisa encurtar esse caminho. O botão de contato deve estar visível no celular, com mensagem inicial já preenchida (“Olá, gostaria de reservar uma mesa para…”), para o cliente só completar com data, horário e número de pessoas. Pedido direto pelo site ou pelo WhatsApp não paga a taxa por pedido dos aplicativos de delivery; o aplicativo continua útil para descoberta, mas o cliente que já conhece a casa pode pedir direto.</p>
+      <p>Se a casa quiser cardápio digital com pedido integrado, área de fidelidade ou sistema de reservas com horários em tempo real, isso é um escopo de sistema web ou loja, orçado à parte conforme a necessidade — o site institucional com cardápio e WhatsApp continua sendo a base.</p>
+
+      <h2>Transparência que vende: o que mostrar (e o que não prometer)</h2>
+      <p>Cliente de restaurante decide por confiança e apetite. O site pode ajudar mostrando cardápio com preços reais, fotos dos pratos servidos de verdade, horários corretos e formas de pagamento aceitas. O que não pode é prometer “o melhor restaurante de Curitiba” sem base, usar foto de prato que a casa não serve ou anunciar promoção vencida — promessa que não se sustenta vira avaliação negativa, e avaliação negativa pesa mais que qualquer anúncio.</p>
+
+      <h2>Aparecer nos bairros certos: divulgação regional</h2>
+      <p>Restaurante atende quem está perto: uma casa no Batel recebe clientes do Água Verde, do Bigorrilho e do Centro; outra no Portão atende também no Novo Mundo, no Capão Raso e no Fazendinha; uma pizzaria no Boqueirão entrega no Hauer, no Xaxim e no Alto Boqueirão. O <strong>plano regional</strong> da Suprema trabalha a presença da casa exatamente nas localidades contratadas, com preço por bairro:</p>
+      <ul>
+        <li><strong>Mínimo para iniciar: 11 bairros — R$ 220/mês;</strong></li>
+        <li>De <strong>11 a 29 bairros: R$ 20 por bairro/mês</strong>;</li>
+        <li>A partir de <strong>30 bairros: R$ 10 por bairro/mês</strong> para todos os contratados (30 bairros = R$ 300/mês);</li>
+        <li>Com o plano ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong> sem cobrança adicional;</li>
+        <li>Cidades da Região Metropolitana e abrangências maiores têm proposta sob consulta.</li>
+      </ul>
+      <p>Você pode <a href="/presenca-local">simular as localidades</a>, conferir os <a href="/bairros-curitiba">bairros de Curitiba</a> e ler o guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> para entender cada valor. Para o formato expresso de criação, veja também <a href="/site-express-servicos">Site Express Serviços</a> e o guia de <a href="/criacao-de-sites/site-para-pequenos-negocios">site para pequenos negócios, MEI e prestadores</a>.</p>
+
+      <h2>Erros comuns em sites de restaurante</h2>
+      <ul>
+        <li>Depender só de aplicativo e Instagram: quem pesquisa no Google encontra o concorrente, e cada pedido por aplicativo sai com taxa;</li>
+        <li>Cardápio desatualizado, em PDF pesado ou como foto ilegível do cardápio de papel;</li>
+        <li>Fotos genéricas de banco de imagem em vez dos pratos e do salão reais;</li>
+        <li>Esconder o WhatsApp de reserva no rodapé, obrigando o cliente a procurar;</li>
+        <li>Horários diferentes no site, no Google e nas redes sociais;</li>
+        <li>Não informar área de delivery, estacionamento e formas de pagamento;</li>
+        <li>Site lento ou quebrado no celular, onde acontece a maioria das buscas.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para restaurante em Curitiba</h2>
+      <h3>Quanto custa um site para restaurante em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <h3>O site do restaurante pode ter cardápio digital e reserva pelo WhatsApp?</h3>
+      <p>Sim. O site pode publicar o cardápio completo com fotos e preços definidos pelo restaurante e destacar o botão de WhatsApp para reservas, encomendas e eventos, com mensagem inicial pronta para o cliente informar data, horário e número de pessoas.</p>
+      <h3>Quais páginas um site de restaurante precisa ter?</h3>
+      <p>Início, cardápio, sobre a casa e a cozinha, localização e área de delivery quando houver, horários de funcionamento, reservas e contato, além de páginas ou seções para almoço executivo, eventos e encomendas, conforme o que o restaurante realmente oferece.</p>
+      <h3>Site substitui iFood, Instagram e perfil no Google do restaurante?</h3>
+      <p>Não substitui: complementa. Os aplicativos cobram taxa por pedido e o Instagram depende de alcance; o perfil no Google ajuda quem procura perto. O site é o endereço oficial do restaurante, sem intermediário, que o Google e as IAs podem citar com cardápio, horários e área atendida.</p>
+      <h3>A Suprema garante reservas, pedidos ou primeira posição no Google?</h3>
+      <p>Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de reservas e pedidos.</p>
+      <h3>O restaurante pode divulgar só nos bairros onde atende?</h3>
+      <p>Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se o seu restaurante quer ser encontrado nos bairros que atende, com cardápio próprio, reserva fácil pelo WhatsApp e sem depender só de aplicativo, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte o tipo de cozinha e os bairros da casa e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 9,
     title: "Site para oficina mecânica em Curitiba: o que ter para o motorista encontrar, confiar e pedir orçamento",
     excerpt: "Um site para oficina mecânica em Curitiba precisa apresentar serviços, estrutura, equipe, área atendida e orçamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
