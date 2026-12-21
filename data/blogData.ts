@@ -15,6 +15,89 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 11,
+    title: "Site para imobiliária em Curitiba: imóveis, captação e WhatsApp",
+    excerpt: "Um site para imobiliária em Curitiba precisa de busca de imóveis por bairro, tipo e preço, ficha completa com fotos reais, WhatsApp em cada imóvel e captação de proprietários — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "21 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-imobiliaria-curitiba.jpg",
+    tags: ["Site para imobiliária em Curitiba", "Criação de sites em Curitiba", "Busca de imóveis por bairro", "Captação de imóveis", "WhatsApp por imóvel"],
+    faq: [
+      { question: "Quanto custa um site para imobiliária em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "O site da imobiliária pode ter busca de imóveis por bairro, tipo e faixa de preço?", answer: "Sim. A estrutura prevê busca e filtros por bairro, tipo de imóvel (apartamento, casa, sobrado, terreno, comercial), faixa de preço, quartos e vagas, para o cliente encontrar o imóvel certo sem depender só dos portais." },
+      { question: "Cada imóvel pode ter botão de WhatsApp próprio?", answer: "Sim. Cada ficha de imóvel pode ter botão de WhatsApp com mensagem inicial já preenchida com o código ou o endereço daquele imóvel, para o corretor saber de imediato qual anúncio gerou o contato." },
+      { question: "O site substitui os portais de imóveis e o Instagram da imobiliária?", answer: "Não substitui: complementa. Os portais cobram por destaque e mostram o concorrente ao lado; o Instagram depende de alcance. O site é o endereço oficial da imobiliária, que o Google e as IAs podem citar, e onde a captação de proprietários acontece sem intermediário." },
+      { question: "A imobiliária pode captar proprietários pelo site?", answer: "Sim. O site pode ter página e formulário de captação para quem quer vender ou alugar o próprio imóvel, com chamada para avaliação pelo WhatsApp — é a frente que alimenta a carteira de imóveis da imobiliária." },
+      { question: "A Suprema garante vendas, locações ou primeira posição no Google?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de vendas, locações e contatos." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para imobiliária em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura imóvel por bairro — “apartamento no Água Verde”, “casa no Boqueirão”, “sobrado no Santa Felicidade” —, apresentar cada imóvel com <strong>ficha completa, fotos reais e busca por bairro, tipo e preço</strong>, e transformar a visita em <strong>contato pelo WhatsApp sobre aquele imóvel específico</strong>, além de <strong>captar proprietários</strong> que querem vender ou alugar. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a imobiliária depender só de portal e rede social.</p>
+
+      <h2>Como o cliente busca imóvel em Curitiba: por bairro</h2>
+      <p>Quem procura imóvel não pensa “imobiliária em Curitiba”: pensa no bairro onde quer morar. A busca nasce como “apartamento de 2 quartos no Portão”, “casa com quintal no Boqueirão”, “cobertura no Batel”, “terreno no Santa Cândida” ou “imóvel comercial no Centro” — quase sempre no celular, comparando fotos, preço, metragem e localização em poucos minutos. Os portais mostram dezenas de imobiliárias disputando a mesma tela, com destaque pago; quem tem site próprio bem estruturado aparece também na busca do Google, constrói a própria audiência e recebe o contato direto, sem pagar por cada clique ou lead.</p>
+      <p>É por isso que o site não é “página institucional”: ele é a vitrine oficial da imobiliária, que o Google indexa imóvel por imóvel, que as respostas das IAs citam quando alguém pergunta onde encontrar apartamento em determinado bairro de Curitiba, e para onde o cliente volta para acompanhar lançamentos e novos imóveis.</p>
+
+      <h2>Estrutura completa de um site para imobiliária</h2>
+      <ul>
+        <li><strong>Busca de imóveis com filtros úteis:</strong> bairro, tipo (apartamento, casa, sobrado, terreno, comercial), finalidade (venda ou locação), faixa de preço, quartos, suítes e vagas — o cliente encontra o imóvel certo em poucos toques, sem rolar uma lista infinita;</li>
+        <li><strong>Páginas por bairro e por tipo de imóvel:</strong> é assim que a imobiliária aparece para buscas específicas de cada região em que atua, em vez de disputar só o termo genérico “imobiliária em Curitiba”;</li>
+        <li><strong>Ficha completa de cada imóvel:</strong> fotos reais e bem iluminadas de todos os ambientes, preço, metragem, quartos, vagas, condomínio e IPTU quando houver, descrição honesta, mapa da região e pontos de referência do bairro;</li>
+        <li><strong>Captação de proprietários:</strong> página e formulário para quem quer vender ou alugar o próprio imóvel, com chamada para avaliação pelo WhatsApp — carteira de imóveis é o estoque da imobiliária, e o site precisa trabalhar essa frente, não só a venda;</li>
+        <li><strong>WhatsApp por imóvel:</strong> botão em cada ficha com mensagem inicial já preenchida com o código ou endereço daquele imóvel, para o corretor saber qual anúncio gerou o contato;</li>
+        <li><strong>Sobre a imobiliária e os corretores:</strong> tempo de mercado, bairros atendidos, CRECI da imobiliária e da equipe quando aplicável, e depoimentos reais de clientes — confiança decide quem recebe a visita;</li>
+        <li><strong>Conteúdo que responde dúvidas:</strong> como funciona a compra com financiamento, documentos para locação, custos de escritura e ITBI — textos úteis que também ajudam o Google e as IAs a entenderem a autoridade da imobiliária.</li>
+      </ul>
+      <p>Vale o mesmo para corretores autônomos, imobiliárias de bairro e construtoras com lançamentos: muda a carteira, não a lógica. Veja como organizamos esse tipo de projeto no <a href="/portfolio">portfólio da Suprema</a> e na página de <a href="/site-em/curitiba">criação de sites em Curitiba</a>. Se o seu negócio é de outro segmento, compare com os guias de <a href="/blog/10">site para restaurante em Curitiba</a> e de <a href="/blog/8">site para clínica em Curitiba</a>.</p>
+
+      <h2>Contato pelo WhatsApp sem fricção, imóvel por imóvel</h2>
+      <p>Para a imobiliária local, o atendimento começa no WhatsApp — e o site precisa encurtar esse caminho. O botão deve estar visível na ficha de cada imóvel, com mensagem inicial já preenchida (“Olá, tenho interesse no imóvel código…” ou com o endereço do anúncio), para o corretor identificar o imóvel na hora e o cliente não precisar repetir o que procura. Contato direto pelo site não paga a taxa por lead dos portais; o portal continua útil para alcance, mas o cliente que chega pelo site é audiência da própria imobiliária.</p>
+      <p>Se a imobiliária quiser área do cliente com segunda via de boleto e documentos, integração automática com CRM ou sincronização de carteira com portais em tempo real, isso é um escopo de sistema web, orçado à parte conforme a necessidade — o site com busca, fichas e WhatsApp continua sendo a base.</p>
+
+      <h2>Transparência que vende: o que mostrar (e o que não prometer)</h2>
+      <p>Cliente de imóvel decide por confiança. O site ajuda mostrando preço e condições reais de cada imóvel, fotos dos ambientes como eles são, metragem e custos declarados e bairros de atuação verdadeiros. O que não pode é anunciar imóvel já vendido como disponível, usar foto de outro imóvel ou prometer valorização garantida — promessa que não se sustenta vira reclamação, e no mercado imobiliário a reputação da imobiliária vale mais que qualquer anúncio.</p>
+
+      <h2>Aparecer nos bairros certos: divulgação regional</h2>
+      <p>Imobiliária atende onde tem carteira e onde quer captar: uma imobiliária no Água Verde trabalha também no Portão, no Batel e no Bigorrilho; outra no Boqueirão atua no Hauer, no Xaxim e no Alto Boqueirão; quem vende no Santa Felicidade atende também no Santo Inácio, no Campo Comprido e no Mossunguê. O <strong>plano regional</strong> da Suprema trabalha a presença da imobiliária exatamente nas localidades contratadas, com preço por bairro:</p>
+      <ul>
+        <li><strong>Mínimo para iniciar: 11 bairros — R$ 220/mês;</strong></li>
+        <li>De <strong>11 a 29 bairros: R$ 20 por bairro/mês</strong>;</li>
+        <li>A partir de <strong>30 bairros: R$ 10 por bairro/mês</strong> para todos os contratados (30 bairros = R$ 300/mês);</li>
+        <li>Com o plano ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong> sem cobrança adicional;</li>
+        <li>Cidades da Região Metropolitana e abrangências maiores têm proposta sob consulta.</li>
+      </ul>
+      <p>Você pode <a href="/presenca-local">simular as localidades</a>, conferir os <a href="/bairros-curitiba">bairros de Curitiba</a> e ler o guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> para entender cada valor. Para o formato expresso de criação, veja também <a href="/site-express-servicos">Site Express Serviços</a>.</p>
+
+      <h2>Erros comuns em sites de imobiliária</h2>
+      <ul>
+        <li>Depender só de portais: cada lead custa caro, o concorrente aparece ao lado e a imobiliária não constrói audiência própria;</li>
+        <li>Carteira desatualizada, com imóvel vendido ou alugado ainda anunciado;</li>
+        <li>Fotos escuras, tortas ou de celular sem preparo — o imóvel é julgado pela foto antes de qualquer visita;</li>
+        <li>Busca sem filtro por bairro, obrigando o cliente a rolar toda a carteira;</li>
+        <li>Esconder o WhatsApp no rodapé, em vez de colocá-lo na ficha de cada imóvel;</li>
+        <li>Não ter página de captação: o site só vende, mas não alimenta a carteira de imóveis;</li>
+        <li>Site lento ou quebrado no celular, onde acontece a maioria das buscas por imóvel.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para imobiliária em Curitiba</h2>
+      <h3>Quanto custa um site para imobiliária em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <h3>O site da imobiliária pode ter busca de imóveis por bairro, tipo e faixa de preço?</h3>
+      <p>Sim. A estrutura prevê busca e filtros por bairro, tipo de imóvel (apartamento, casa, sobrado, terreno, comercial), faixa de preço, quartos e vagas, para o cliente encontrar o imóvel certo sem depender só dos portais.</p>
+      <h3>Cada imóvel pode ter botão de WhatsApp próprio?</h3>
+      <p>Sim. Cada ficha de imóvel pode ter botão de WhatsApp com mensagem inicial já preenchida com o código ou o endereço daquele imóvel, para o corretor saber de imediato qual anúncio gerou o contato.</p>
+      <h3>O site substitui os portais de imóveis e o Instagram da imobiliária?</h3>
+      <p>Não substitui: complementa. Os portais cobram por destaque e mostram o concorrente ao lado; o Instagram depende de alcance. O site é o endereço oficial da imobiliária, que o Google e as IAs podem citar, e onde a captação de proprietários acontece sem intermediário.</p>
+      <h3>A imobiliária pode captar proprietários pelo site?</h3>
+      <p>Sim. O site pode ter página e formulário de captação para quem quer vender ou alugar o próprio imóvel, com chamada para avaliação pelo WhatsApp — é a frente que alimenta a carteira de imóveis da imobiliária.</p>
+      <h3>A Suprema garante vendas, locações ou primeira posição no Google?</h3>
+      <p>Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de vendas, locações e contatos.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se a sua imobiliária quer ser encontrada nos bairros onde atua, com busca de imóveis completa, captação de proprietários e WhatsApp em cada ficha, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte os bairros da sua carteira e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 10,
     title: "Site para restaurante em Curitiba: cardápio, reservas e pedidos sem depender só de aplicativo",
     excerpt: "Um site para restaurante em Curitiba precisa apresentar cardápio com fotos reais, horários, localização e reserva pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
