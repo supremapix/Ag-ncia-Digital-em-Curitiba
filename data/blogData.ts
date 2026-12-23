@@ -15,6 +15,89 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 12,
+    title: "Site para salão de beleza e barbearia em Curitiba: serviços, portfólio e agendamento",
+    excerpt: "Um site para salão de beleza e barbearia em Curitiba precisa organizar serviços e equipe, mostrar trabalhos reais, ter agendamento pelo WhatsApp em cada serviço e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "23 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-salao-barbearia-curitiba.jpg",
+    tags: ["Site para salão de beleza em Curitiba", "Site para barbearia em Curitiba", "Criação de sites em Curitiba", "Agendamento pelo WhatsApp", "Divulgação por bairros"],
+    faq: [
+      { question: "Quanto custa um site para salão de beleza ou barbearia em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "O site pode ter agendamento online de horários?", answer: "O site pode ter botão de agendamento pelo WhatsApp em cada serviço, com mensagem inicial já preenchida com o serviço e o profissional desejados. Sistemas de agenda com calendário, confirmação automática e pagamento de sinal são um escopo de sistema web, orçado à parte conforme a necessidade." },
+      { question: "Cada serviço pode ter preço e botão de agendar próprio?", answer: "Sim. Corte, coloração, mechas, escova, manicure, barba e demais serviços podem ter página ou bloco próprio com descrição, tempo médio de atendimento, faixa de preço quando o salão trabalha com valores públicos e botão de WhatsApp para agendar aquele serviço." },
+      { question: "O site substitui o Instagram do salão ou da barbearia?", answer: "Não substitui: complementa. O Instagram mostra o trabalho do dia a dia, mas depende de alcance e não aparece bem quando a cliente busca 'salão de beleza no Água Verde' no Google. O site é o endereço oficial, indexado pelo Google e citável pelas IAs, onde a tabela de serviços, a equipe e o agendamento ficam sempre disponíveis." },
+      { question: "Salão pequeno, de bairro, precisa de site ou basta o perfil no Google?", answer: "O perfil no Google ajuda a aparecer no mapa, mas não mostra tabela completa de serviços, portfólio organizado por técnica nem a história da equipe. O site junta tudo isso num endereço próprio e permite trabalhar a divulgação nos bairros vizinhos de onde vêm as clientes — é assim que salão de bairro amplia a área de captação sem depender só de indicação." },
+      { question: "A Suprema garante agenda cheia ou primeira posição no Google?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de agendamentos e contatos." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para salão de beleza e barbearia em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando a cliente busca o serviço pelo bairro — “salão de beleza no Água Verde”, “barbearia no Batel”, “mechas no Portão” —, apresentar <strong>serviços, equipe e trabalhos reais</strong> de forma organizada, e transformar a visita em <strong>agendamento pelo WhatsApp</strong> sem fricção. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o salão depender só do Instagram e da indicação.</p>
+
+      <h2>Como a cliente escolhe salão e barbearia em Curitiba: pelo bairro e pelo serviço</h2>
+      <p>Quem procura um salão não digita só “salão de beleza”: busca o serviço que quer fazer, perto de onde mora ou trabalha — “coloração no Bigorrilho”, “corte feminino no Boqueirão”, “barbearia com barba terapia no Centro”, “manicure no Santa Felicidade”, “progressiva no Xaxim”. A comparação acontece no celular, olhando fotos de trabalhos reais, tabela de serviços, avaliações e distância. Quem aparece nessa busca com site próprio completo sai na frente de quem só tem rede social: o Instagram é ótimo para mostrar o dia a dia, mas não é indexado como um site, some no meio do feed e não organiza serviços, preços e equipe num endereço fixo.</p>
+      <p>É por isso que o site não é “cartão de visita online”: ele é o endereço oficial do salão, que o Google indexa serviço por serviço e bairro por bairro, que as respostas das IAs citam quando alguém pergunta por um salão numa região de Curitiba, e para onde a cliente volta para agendar o próximo horário.</p>
+
+      <h2>Estrutura completa de um site para salão e barbearia</h2>
+      <ul>
+        <li><strong>Serviços organizados por categoria:</strong> cabelo (corte, coloração, mechas, tratamentos), unhas, estética, barba e demais frentes do salão, cada um com descrição, tempo médio e faixa de preço quando o salão trabalha com valores públicos;</li>
+        <li><strong>Portfólio de trabalhos reais:</strong> fotos reais da equipe e dos resultados (antes e depois com autorização da cliente), organizadas por técnica — é a prova visual que decide o agendamento;</li>
+        <li><strong>Equipe apresentada:</strong> nome, especialidade e foto real de cada profissional — cliente de salão escolhe também pela profissional, não só pelo endereço;</li>
+        <li><strong>Agendamento pelo WhatsApp em cada serviço:</strong> botão com mensagem inicial já preenchida com o serviço e a profissional desejados, para a recepção confirmar o horário sem vai-e-volta de perguntas;</li>
+        <li><strong>Páginas por bairro atendido:</strong> é assim que o salão aparece nas buscas de cada região de onde vêm as clientes, em vez de disputar só o termo genérico “salão em Curitiba”;</li>
+        <li><strong>Informações práticas sempre visíveis:</strong> endereço, horários (inclusive sábado), estacionamento ou ponto de referência do bairro, formas de pagamento e política de remarcação;</li>
+        <li><strong>Conteúdo que responde dúvidas:</strong> de quanto em quanto tempo retocar mechas, diferença entre técnicas de alisamento, cuidados pós-coloração — textos úteis que mostram autoridade e ajudam o Google e as IAs a entenderem a especialidade do salão.</li>
+      </ul>
+      <p>Vale o mesmo para barbearias, estúdios de unhas, esmalterias e espaços de beleza integrados: muda o mix de serviços, não a lógica. Veja como organizamos esse tipo de projeto no <a href="/portfolio">portfólio da Suprema</a> e na página de <a href="/site-em/curitiba">criação de sites em Curitiba</a>. Se o seu negócio é de outro segmento, compare com os guias de <a href="/blog/11">site para imobiliária em Curitiba</a> e de <a href="/blog/8">site para clínica em Curitiba</a>.</p>
+
+      <h2>Agendamento pelo WhatsApp sem fricção, serviço por serviço</h2>
+      <p>Para salão e barbearia, o atendimento começa no WhatsApp — e o site precisa encurtar esse caminho. O botão deve estar em cada serviço, com mensagem inicial já preenchida (“Olá, quero agendar um corte com a…”), para a cliente não precisar explicar do zero e a recepção já saber o que ela quer. Horário vago em salão é estoque perecível: quanto menor o atrito entre a visita ao site e a conversa, maior a chance de preencher a agenda da semana.</p>
+      <p>Se o salão quiser agenda online com calendário em tempo real, lembretes automáticos, ficha da cliente com histórico de químicas e produtos usados ou cobrança de sinal para reservar, isso é um escopo de sistema web, orçado à parte conforme a necessidade — o site com serviços, portfólio e WhatsApp continua sendo a base que traz a cliente até a conversa.</p>
+
+      <h2>Transparência que vende: o que mostrar (e o que não prometer)</h2>
+      <p>Beleza é confiança: a cliente entrega o próprio cabelo — e a própria imagem — a quem ela acredita que sabe o que faz. O site ajuda mostrando fotos reais dos trabalhos da equipe, tabela de serviços honesta, tempo de casa e especialidades verdadeiras de cada profissional. O que não pode é usar foto de banco de imagem como se fosse trabalho do salão, anunciar técnica que a equipe não executa ou prometer resultado idêntico ao da foto de referência — promessa que não se sustenta vira cliente perdida e avaliação negativa, e no ramo da beleza a reputação é o ativo que enche a agenda.</p>
+
+      <h2>Aparecer nos bairros certos: divulgação regional</h2>
+      <p>Salão e barbearia vivem de proximidade, mas a cliente fiel atravessa bairros pelo profissional certo: um salão no Água Verde recebe clientes do Portão, do Batel e do Bigorrilho; uma barbearia no Boqueirão atende também o Hauer, o Xaxim e o Alto Boqueirão; quem está no Santa Felicidade recebe o Santo Inácio, o Campo Comprido e o Mossunguê. O <strong>plano regional</strong> da Suprema trabalha a presença do salão exatamente nas localidades contratadas, com preço por bairro:</p>
+      <ul>
+        <li><strong>Mínimo para iniciar: 11 bairros — R$ 220/mês;</strong></li>
+        <li>De <strong>11 a 29 bairros: R$ 20 por bairro/mês</strong>;</li>
+        <li>A partir de <strong>30 bairros: R$ 10 por bairro/mês</strong> para todos os contratados (30 bairros = R$ 300/mês);</li>
+        <li>Com o plano ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong> sem cobrança adicional;</li>
+        <li>Cidades da Região Metropolitana e abrangências maiores têm proposta sob consulta.</li>
+      </ul>
+      <p>Você pode <a href="/presenca-local">simular as localidades</a>, conferir os <a href="/bairros-curitiba">bairros de Curitiba</a> e ler o guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> para entender cada valor. Para o formato expresso de criação, veja também <a href="/site-express-servicos">Site Express Serviços</a>.</p>
+
+      <h2>Erros comuns em sites de salão e barbearia</h2>
+      <ul>
+        <li>Depender só do Instagram: alcance instável, busca do Google ignorada e nenhum endereço próprio para a cliente salvar;</li>
+        <li>Usar foto de banco de imagem no lugar de trabalho real da equipe — a cliente percebe e a confiança cai;</li>
+        <li>Esconder a tabela de serviços e obrigar a cliente a perguntar preço um a um no direct;</li>
+        <li>WhatsApp só no rodapé, em vez de botão de agendamento em cada serviço;</li>
+        <li>Não apresentar a equipe: cliente escolhe profissional, e site sem nomes nem especialidades perde esse agendamento;</li>
+        <li>Horário de funcionamento desatualizado, principalmente de sábado, que é o dia forte do salão;</li>
+        <li>Site lento ou quebrado no celular, onde acontece a maioria das buscas por serviço de beleza.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para salão e barbearia em Curitiba</h2>
+      <h3>Quanto custa um site para salão de beleza ou barbearia em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <h3>O site pode ter agendamento online de horários?</h3>
+      <p>O site pode ter botão de agendamento pelo WhatsApp em cada serviço, com mensagem inicial já preenchida com o serviço e o profissional desejados. Sistemas de agenda com calendário, confirmação automática e pagamento de sinal são um escopo de sistema web, orçado à parte conforme a necessidade.</p>
+      <h3>Cada serviço pode ter preço e botão de agendar próprio?</h3>
+      <p>Sim. Corte, coloração, mechas, escova, manicure, barba e demais serviços podem ter página ou bloco próprio com descrição, tempo médio de atendimento, faixa de preço quando o salão trabalha com valores públicos e botão de WhatsApp para agendar aquele serviço.</p>
+      <h3>O site substitui o Instagram do salão ou da barbearia?</h3>
+      <p>Não substitui: complementa. O Instagram mostra o trabalho do dia a dia, mas depende de alcance e não aparece bem quando a cliente busca 'salão de beleza no Água Verde' no Google. O site é o endereço oficial, indexado pelo Google e citável pelas IAs, onde a tabela de serviços, a equipe e o agendamento ficam sempre disponíveis.</p>
+      <h3>Salão pequeno, de bairro, precisa de site ou basta o perfil no Google?</h3>
+      <p>O perfil no Google ajuda a aparecer no mapa, mas não mostra tabela completa de serviços, portfólio organizado por técnica nem a história da equipe. O site junta tudo isso num endereço próprio e permite trabalhar a divulgação nos bairros vizinhos de onde vêm as clientes — é assim que salão de bairro amplia a área de captação sem depender só de indicação.</p>
+      <h3>A Suprema garante agenda cheia ou primeira posição no Google?</h3>
+      <p>Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de agendamentos e contatos.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se o seu salão ou a sua barbearia quer ser encontrada nos bairros de onde vêm as suas clientes, com serviços organizados, portfólio real e agendamento pelo WhatsApp em cada serviço, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte os bairros que você atende e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 11,
     title: "Site para imobiliária em Curitiba: imóveis, captação e WhatsApp",
     excerpt: "Um site para imobiliária em Curitiba precisa de busca de imóveis por bairro, tipo e preço, ficha completa com fotos reais, WhatsApp em cada imóvel e captação de proprietários — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
