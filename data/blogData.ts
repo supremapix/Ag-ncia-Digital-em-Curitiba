@@ -15,6 +15,103 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 13,
+    title: "Agência digital em Curitiba: o que faz, quanto custa e como escolher",
+    excerpt: "O que uma agência digital em Curitiba faz na prática (criação de sites, SEO, GEO/AIO, presença local por bairros, conteúdo e hospedagem), quanto custa — na Suprema Sites, site por R$ 1.680 com 60 meses de hospedagem incluídos e divulgação a partir de R$ 220/mês —, agência x freelancer x faça-você-mesmo e o checklist honesto para escolher sem cair em promessa de ranking garantido.",
+    date: "25 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/agencia-digital-curitiba.jpg",
+    tags: ["Agência digital em Curitiba", "Criação de sites em Curitiba", "SEO em Curitiba", "Site Express Serviços", "Divulgação por bairros"],
+    faq: [
+      { question: "O que faz uma agência digital em Curitiba?", answer: "Uma agência digital cria e mantém a presença online de empresas: criação de sites, lojas virtuais e sistemas web, otimização para o Google (SEO) e para as respostas das IAs, presença local por bairros e cidades, conteúdo e, conforme o escopo, tráfego pago e redes sociais. Na prática, é a parceira que transforma busca no Google e no celular em contato e venda para o negócio." },
+      { question: "Quanto custa contratar uma agência digital em Curitiba?", answer: "Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade." },
+      { question: "Agência digital, freelancer ou fazer o site sozinho: o que vale mais a pena?", answer: "Fazer sozinho sai mais barato no início, mas consome o tempo do dono e costuma parar na parte técnica: SEO, velocidade, segurança e atualização. O freelancer resolve uma entrega pontual, mas pode não acompanhar a evolução. A agência reúne criação, hospedagem, conteúdo e divulgação num fluxo contínuo — faz sentido para quem quer o site trabalhando pela empresa todo mês, não só publicado uma vez." },
+      { question: "A agência cuida também de aparecer no Google e nas respostas das IAs?", answer: "Na Suprema Sites, sim: o trabalho inclui otimização para buscas do Google (SEO), para mecanismos de respostas de IA (GEO/AIO) e presença local nas localidades contratadas, com páginas, guias e perguntas frequentes que ajudam o Google e as IAs a entenderem e citarem o negócio. Não há garantia de posição, de indexação ou de prazo de ranking." },
+      { question: "Preciso estar em Curitiba para contratar uma agência digital daqui?", answer: "Não é obrigatório, mas ter a agência na mesma cidade facilita: ela conhece os bairros, a concorrência local e o jeito que o curitibano busca serviços — e é essa leitura local que orienta as páginas por bairro e por segmento. O atendimento é feito pelo WhatsApp e a Suprema atende Curitiba, a Região Metropolitana e clientes de outras regiões sob consulta." },
+      { question: "A agência garante a primeira posição no Google?", answer: "Não — e desconfie de quem garante. Posição no Google depende de concorrência, histórico do domínio, conteúdo e dezenas de fatores que nenhuma agência controla. O que a agência entrega é o trabalho correto e contínuo: site rápido e completo, conteúdo útil, presença local e acompanhamento. Resultado de ranking é consequência, nunca promessa contratual séria." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> uma <strong>agência digital em Curitiba</strong> é a empresa que cria o site, cuida da hospedagem e faz o negócio ser <strong>encontrado no Google e nas respostas das IAs</strong> nas buscas que importam — por serviço, por segmento e por bairro. Na <strong>Suprema Sites</strong>, a criação do site profissional custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação regional começa em <strong>R$ 220/mês</strong> para 11 bairros. Neste guia você vê o que uma agência digital faz de verdade, quanto custa em Curitiba, como comparar propostas sem cair em promessa vazia e quando vale contratar agência, freelancer ou fazer por conta própria.</p>
+
+      <h2>O que faz uma agência digital, na prática</h2>
+      <p>“Agência digital” virou um nome guarda-chuva, mas o trabalho concreto se divide em frentes bem claras:</p>
+      <ul>
+        <li><strong>Criação de sites:</strong> site institucional, páginas de serviços, portfólio, blog e formulários/WhatsApp — o endereço oficial da empresa na internet;</li>
+        <li><strong>Lojas virtuais e sistemas web:</strong> venda online, catálogos, agendamento e ferramentas sob medida, quando o negócio precisa de mais que um site;</li>
+        <li><strong>SEO (Google):</strong> estrutura, conteúdo e velocidade para o site aparecer nas buscas orgânicas — “criação de sites em Curitiba”, “desentupidora no Boqueirão”, “site para clínica”;</li>
+        <li><strong>GEO/AIO (respostas das IAs):</strong> conteúdo direto, perguntas frequentes e dados estruturados para as IAs entenderem o negócio e o citarem nas respostas;</li>
+        <li><strong>Presença local:</strong> páginas e divulgação por bairro e por cidade da Região Metropolitana, onde a decisão de compra realmente acontece para serviços locais;</li>
+        <li><strong>Conteúdo:</strong> guias e artigos completos que respondem as dúvidas reais dos clientes e constroem autoridade ao longo dos meses;</li>
+        <li><strong>Hospedagem, domínio e manutenção:</strong> o site no ar, seguro, atualizado e com suporte — sem o dono precisar virar técnico.</li>
+      </ul>
+      <p>Agência séria deixa claro o que está dentro e o que está fora de cada escopo. Tráfego pago, gestão diária de redes sociais e produção de vídeo, por exemplo, podem ser serviços separados — pergunte antes de assinar, não depois.</p>
+
+      <h2>Por que a agência ser de Curitiba faz diferença</h2>
+      <p>Para empresa que vende serviço local, a busca é local: o cliente procura “perto de mim”, pelo bairro onde mora ou trabalha — no Batel, no Água Verde, no Portão, no Boqueirão, em São José dos Pinhais, em Colombo, em Pinhais. Uma agência da cidade conhece esses bairros, sabe quais são residenciais, comerciais ou mistos, reconhece a concorrência real de cada segmento e escreve com a geografia certa (bairro leva “no”: no Pinheirinho, no Xaxim; cidade não leva artigo: em Curitiba, em Pinhais). Agência de fora costuma entregar o mesmo texto genérico para qualquer cidade — e texto genérico não posiciona em busca local nenhuma.</p>
+      <p>Tem também o lado prático: mesmo fuso, atendimento pelo WhatsApp em horário comercial local e a possibilidade de conversar olhando para o mesmo mapa da cidade. A Suprema fica na Av. Sete de Setembro, 2775, no Batel, e atende Curitiba e a Região Metropolitana com esse recorte local desde a primeira página.</p>
+
+      <h2>Quanto custa uma agência digital em Curitiba</h2>
+      <p>Preço de agência varia porque escopo varia: um site institucional completo não custa o mesmo que uma loja virtual com meios de pagamento, e divulgação contínua é um trabalho mensal, não uma entrega única. Para você ter uma referência real e pública, estes são os valores da Suprema Sites:</p>
+      <ul>
+        <li><strong>Criação do site: R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> — ou <strong>R$ 2.290 em 12x no cartão</strong>;</li>
+        <li><strong>Divulgação regional: a partir de R$ 220/mês</strong> — mínimo de 11 bairros; de 11 a 29 bairros, R$ 20 por bairro/mês; a partir de 30 bairros, R$ 10 por bairro/mês para todos os contratados;</li>
+        <li>Com o plano de divulgação ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong>;</li>
+        <li>Loja virtual, sistema web e abrangências maiores: proposta sob consulta, conforme o escopo.</li>
+      </ul>
+      <p>Detalhes no guia <a href="/blog/7">quanto custa um site profissional em Curitiba</a> e na página de <a href="/criacao-de-sites">criação de sites</a>. Para quem precisa do site no ar no formato enxuto e direto, existe o <a href="/site-express-servicos">Site Express Serviços</a>. Compare propostas sempre pelo que está incluído — hospedagem por quanto tempo, quantas páginas, divulgação em quantas localidades — e nunca só pelo menor número.</p>
+
+      <h2>Agência, freelancer ou plataforma faça-você-mesmo?</h2>
+      <ul>
+        <li><strong>Plataforma faça-você-mesmo:</strong> barata para começar, mas o tempo é do dono, o resultado costuma ser um modelo genérico e o SEO local fica por conta de quem não é da área. Serve como rascunho, raramente como presença profissional;</li>
+        <li><strong>Freelancer:</strong> pode entregar um bom site pontual; os riscos são disponibilidade futura, manutenção e a divulgação contínua, que normalmente não é o trabalho dele;</li>
+        <li><strong>Agência digital:</strong> junta criação, hospedagem, conteúdo, SEO/GEO e divulgação num fluxo só, com continuidade mês a mês. É a opção de quem quer o site gerando contato de forma recorrente, não apenas “no ar”.</li>
+      </ul>
+      <p>Nenhuma das três opções é errada para todo mundo: o erro é escolher pelo preço sem olhar o que acontece depois da publicação — é depois dela que o site começa (ou não) a trazer cliente.</p>
+
+      <h2>Como escolher uma agência digital em Curitiba: checklist honesto</h2>
+      <ul>
+        <li><strong>Portfólio real e visitável:</strong> abra os sites que a agência diz ter feito, no celular, e veja se carregam rápido e se parecem profissionais — como no <a href="/portfolio">portfólio da Suprema</a>;</li>
+        <li><strong>Preço público e por escrito:</strong> quem esconde valor até a reunião costuma vender escopo que você não comparou;</li>
+        <li><strong>O que está incluído:</strong> hospedagem (por quanto tempo), domínio, páginas, blog, divulgação em quais localidades;</li>
+        <li><strong>Sem promessa de ranking:</strong> garantia de primeira posição no Google não existe; agência séria promete trabalho, método e transparência;</li>
+        <li><strong>Conhecimento local:</strong> pergunte como ela trabalharia os seus bairros — a resposta mostra se ela conhece Curitiba ou só vende pacote;</li>
+        <li><strong>Continuidade:</strong> quem atualiza o site, publica conteúdo e acompanha as buscas depois da entrega? Site parado perde posição;</li>
+        <li><strong>Atendimento direto:</strong> você fala com quem faz, pelo WhatsApp, sem robô de ticket para dúvida simples.</li>
+      </ul>
+
+      <h2>Erros comuns ao contratar uma agência digital</h2>
+      <ul>
+        <li>Comparar só o preço da criação e ignorar hospedagem, domínio e divulgação — o barato inicial vira custo mensal escondido;</li>
+        <li>Aceitar promessa de “primeiro lugar garantido” ou de prazo fechado para ranking;</li>
+        <li>Contratar site sem plano de conteúdo: sem páginas e guias novos, o Google e as IAs têm pouco o que indexar e citar;</li>
+        <li>Não perguntar de quem é o domínio e o site ao fim do contrato;</li>
+        <li>Trocar de agência a cada poucos meses e nunca dar tempo do trabalho contínuo maturar;</li>
+        <li>Querer um site “igual ao do concorrente”: copiar layout e texto não posiciona e ainda cria problema de originalidade.</li>
+      </ul>
+
+      <h2>Como a Suprema Sites trabalha</h2>
+      <p>A Suprema cria o site completo — páginas de serviços, portfólio, blog e contato pelo WhatsApp — e trabalha a presença da empresa nas localidades contratadas, com guias e conteúdos como os de <a href="/blog/8">site para clínica</a>, <a href="/blog/9">site para oficina mecânica</a>, <a href="/blog/10">site para restaurante</a>, <a href="/blog/11">site para imobiliária</a> e <a href="/blog/12">site para salão e barbearia</a>, todos em Curitiba. O atendimento de Curitiba e da Região Metropolitana pode ser simulado na página de <a href="/presenca-local">presença local</a> e nos <a href="/bairros-curitiba">bairros de Curitiba</a>. Sem garantia de posição, de indexação ou de volume de contatos — com método, continuidade e valores públicos desde o primeiro contato.</p>
+
+      <h2>Perguntas frequentes sobre agência digital em Curitiba</h2>
+      <h3>O que faz uma agência digital em Curitiba?</h3>
+      <p>Uma agência digital cria e mantém a presença online de empresas: criação de sites, lojas virtuais e sistemas web, otimização para o Google (SEO) e para as respostas das IAs, presença local por bairros e cidades, conteúdo e, conforme o escopo, tráfego pago e redes sociais. Na prática, é a parceira que transforma busca no Google e no celular em contato e venda para o negócio.</p>
+      <h3>Quanto custa contratar uma agência digital em Curitiba?</h3>
+      <p>Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade.</p>
+      <h3>Agência digital, freelancer ou fazer o site sozinho: o que vale mais a pena?</h3>
+      <p>Fazer sozinho sai mais barato no início, mas consome o tempo do dono e costuma parar na parte técnica: SEO, velocidade, segurança e atualização. O freelancer resolve uma entrega pontual, mas pode não acompanhar a evolução. A agência reúne criação, hospedagem, conteúdo e divulgação num fluxo contínuo — faz sentido para quem quer o site trabalhando pela empresa todo mês, não só publicado uma vez.</p>
+      <h3>A agência cuida também de aparecer no Google e nas respostas das IAs?</h3>
+      <p>Na Suprema Sites, sim: o trabalho inclui otimização para buscas do Google (SEO), para mecanismos de respostas de IA (GEO/AIO) e presença local nas localidades contratadas, com páginas, guias e perguntas frequentes que ajudam o Google e as IAs a entenderem e citarem o negócio. Não há garantia de posição, de indexação ou de prazo de ranking.</p>
+      <h3>Preciso estar em Curitiba para contratar uma agência digital daqui?</h3>
+      <p>Não é obrigatório, mas ter a agência na mesma cidade facilita: ela conhece os bairros, a concorrência local e o jeito que o curitibano busca serviços — e é essa leitura local que orienta as páginas por bairro e por segmento. O atendimento é feito pelo WhatsApp e a Suprema atende Curitiba, a Região Metropolitana e clientes de outras regiões sob consulta.</p>
+      <h3>A agência garante a primeira posição no Google?</h3>
+      <p>Não — e desconfie de quem garante. Posição no Google depende de concorrência, histórico do domínio, conteúdo e dezenas de fatores que nenhuma agência controla. O que a agência entrega é o trabalho correto e contínuo: site rápido e completo, conteúdo útil, presença local e acompanhamento. Resultado de ranking é consequência, nunca promessa contratual séria.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se a sua empresa precisa de um site profissional e de presença real no Google e nas IAs em Curitiba e na Região Metropolitana, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte o seu segmento e os bairros que você atende e montamos a proposta no seu escopo — sem compromisso.</p>
+    `
+  },
+  {
     id: 12,
     title: "Site para salão de beleza e barbearia em Curitiba: serviços, portfólio e agendamento",
     excerpt: "Um site para salão de beleza e barbearia em Curitiba precisa organizar serviços e equipe, mostrar trabalhos reais, ter agendamento pelo WhatsApp em cada serviço e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
