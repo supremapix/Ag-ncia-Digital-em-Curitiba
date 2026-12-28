@@ -14,7 +14,7 @@ export const Home: React.FC = () => {
     document.title = "Suprema Sites Express | Criação de Sites, Sistemas Web, Apps e IA";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', "Criação do site por R$ 1.680 em pagamento único, com 60 meses de hospedagem. Plano regional: mínimo de 11 bairros, a partir de R$ 220/mês.");
+      metaDesc.setAttribute('content', "Criação do site por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. Plano regional: mínimo de 11 bairros, a partir de R$ 220/mês.");
     }
 
     // Organization & LocalBusiness Schema
@@ -104,7 +104,7 @@ export const Home: React.FC = () => {
       </section>
       <section className="capabilities"><div className="studio-shell capabilities-layout"><Reveal><p className="eyebrow">02 / O QUE MOVE SUA MARCA</p><h2>Bonito é<br />só o <em>começo.</em></h2><p>Design, desenvolvimento e estratégia trabalhando juntos. Do primeiro clique à próxima etapa do seu negócio.</p><Link className="studio-button orange" to="/servicos">Conheça nossas soluções <ArrowUpRight size={19}/></Link></Reveal><div className="service-list">{[
         ['Sites & e-commerce','Uma presença digital com a identidade da sua empresa.','/servicos'],
-        ['Site Express Serviços','Site profissional completo por R$ 1.680, com 60 meses de hospedagem incluídos.','/site-express-servicos'],
+        ['Site Express Serviços','Site profissional completo por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos.','/site-express-servicos'],
         ['Sistemas & aplicativos','Ferramentas sob medida para simplificar sua operação.','/servicos'],
         ['SEO, GEO & AIO','Estrutura e conteúdo para sua marca ser encontrada.','/agencia-seo-curitiba'],
         ['Tráfego & automação','Google Ads e inteligência artificial conectados à estratégia.','/google-ads-curitiba']

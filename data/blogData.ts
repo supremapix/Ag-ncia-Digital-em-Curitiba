@@ -17,7 +17,7 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 13,
     title: "Agência digital em Curitiba: o que faz, quanto custa e como escolher",
-    excerpt: "O que uma agência digital em Curitiba faz na prática (criação de sites, SEO, GEO/AIO, presença local por bairros, conteúdo e hospedagem), quanto custa — na Suprema Sites, site por R$ 1.680 com 60 meses de hospedagem incluídos e divulgação a partir de R$ 220/mês —, agência x freelancer x faça-você-mesmo e o checklist honesto para escolher sem cair em promessa de ranking garantido.",
+    excerpt: "O que uma agência digital em Curitiba faz na prática (criação de sites, SEO, GEO/AIO, presença local por bairros, conteúdo e hospedagem), quanto custa — na Suprema Sites, site por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos e divulgação a partir de R$ 220/mês —, agência x freelancer x faça-você-mesmo e o checklist honesto para escolher sem cair em promessa de ranking garantido.",
     date: "25 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
@@ -25,14 +25,14 @@ export const blogPosts: BlogPostContent[] = [
     tags: ["Agência digital em Curitiba", "Criação de sites em Curitiba", "SEO em Curitiba", "Site Express Serviços", "Divulgação por bairros"],
     faq: [
       { question: "O que faz uma agência digital em Curitiba?", answer: "Uma agência digital cria e mantém a presença online de empresas: criação de sites, lojas virtuais e sistemas web, otimização para o Google (SEO) e para as respostas das IAs, presença local por bairros e cidades, conteúdo e, conforme o escopo, tráfego pago e redes sociais. Na prática, é a parceira que transforma busca no Google e no celular em contato e venda para o negócio." },
-      { question: "Quanto custa contratar uma agência digital em Curitiba?", answer: "Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade." },
+      { question: "Quanto custa contratar uma agência digital em Curitiba?", answer: "Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade." },
       { question: "Agência digital, freelancer ou fazer o site sozinho: o que vale mais a pena?", answer: "Fazer sozinho sai mais barato no início, mas consome o tempo do dono e costuma parar na parte técnica: SEO, velocidade, segurança e atualização. O freelancer resolve uma entrega pontual, mas pode não acompanhar a evolução. A agência reúne criação, hospedagem, conteúdo e divulgação num fluxo contínuo — faz sentido para quem quer o site trabalhando pela empresa todo mês, não só publicado uma vez." },
       { question: "A agência cuida também de aparecer no Google e nas respostas das IAs?", answer: "Na Suprema Sites, sim: o trabalho inclui otimização para buscas do Google (SEO), para mecanismos de respostas de IA (GEO/AIO) e presença local nas localidades contratadas, com páginas, guias e perguntas frequentes que ajudam o Google e as IAs a entenderem e citarem o negócio. Não há garantia de posição, de indexação ou de prazo de ranking." },
       { question: "Preciso estar em Curitiba para contratar uma agência digital daqui?", answer: "Não é obrigatório, mas ter a agência na mesma cidade facilita: ela conhece os bairros, a concorrência local e o jeito que o curitibano busca serviços — e é essa leitura local que orienta as páginas por bairro e por segmento. O atendimento é feito pelo WhatsApp e a Suprema atende Curitiba, a Região Metropolitana e clientes de outras regiões sob consulta." },
       { question: "A agência garante a primeira posição no Google?", answer: "Não — e desconfie de quem garante. Posição no Google depende de concorrência, histórico do domínio, conteúdo e dezenas de fatores que nenhuma agência controla. O que a agência entrega é o trabalho correto e contínuo: site rápido e completo, conteúdo útil, presença local e acompanhamento. Resultado de ranking é consequência, nunca promessa contratual séria." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> uma <strong>agência digital em Curitiba</strong> é a empresa que cria o site, cuida da hospedagem e faz o negócio ser <strong>encontrado no Google e nas respostas das IAs</strong> nas buscas que importam — por serviço, por segmento e por bairro. Na <strong>Suprema Sites</strong>, a criação do site profissional custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação regional começa em <strong>R$ 220/mês</strong> para 11 bairros. Neste guia você vê o que uma agência digital faz de verdade, quanto custa em Curitiba, como comparar propostas sem cair em promessa vazia e quando vale contratar agência, freelancer ou fazer por conta própria.</p>
+      <p><strong>Resposta direta:</strong> uma <strong>agência digital em Curitiba</strong> é a empresa que cria o site, cuida da hospedagem e faz o negócio ser <strong>encontrado no Google e nas respostas das IAs</strong> nas buscas que importam — por serviço, por segmento e por bairro. Na <strong>Suprema Sites</strong>, a criação do site profissional custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação regional começa em <strong>R$ 220/mês</strong> para 11 bairros. Neste guia você vê o que uma agência digital faz de verdade, quanto custa em Curitiba, como comparar propostas sem cair em promessa vazia e quando vale contratar agência, freelancer ou fazer por conta própria.</p>
 
       <h2>O que faz uma agência digital, na prática</h2>
       <p>“Agência digital” virou um nome guarda-chuva, mas o trabalho concreto se divide em frentes bem claras:</p>
@@ -54,7 +54,7 @@ export const blogPosts: BlogPostContent[] = [
       <h2>Quanto custa uma agência digital em Curitiba</h2>
       <p>Preço de agência varia porque escopo varia: um site institucional completo não custa o mesmo que uma loja virtual com meios de pagamento, e divulgação contínua é um trabalho mensal, não uma entrega única. Para você ter uma referência real e pública, estes são os valores da Suprema Sites:</p>
       <ul>
-        <li><strong>Criação do site: R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> — ou <strong>R$ 2.290 em 12x no cartão</strong>;</li>
+        <li>Criação do site: <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>;</li>
         <li><strong>Divulgação regional: a partir de R$ 220/mês</strong> — mínimo de 11 bairros; de 11 a 29 bairros, R$ 20 por bairro/mês; a partir de 30 bairros, R$ 10 por bairro/mês para todos os contratados;</li>
         <li>Com o plano de divulgação ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong>;</li>
         <li>Loja virtual, sistema web e abrangências maiores: proposta sob consulta, conforme o escopo.</li>
@@ -97,7 +97,7 @@ export const blogPosts: BlogPostContent[] = [
       <h3>O que faz uma agência digital em Curitiba?</h3>
       <p>Uma agência digital cria e mantém a presença online de empresas: criação de sites, lojas virtuais e sistemas web, otimização para o Google (SEO) e para as respostas das IAs, presença local por bairros e cidades, conteúdo e, conforme o escopo, tráfego pago e redes sociais. Na prática, é a parceira que transforma busca no Google e no celular em contato e venda para o negócio.</p>
       <h3>Quanto custa contratar uma agência digital em Curitiba?</h3>
-      <p>Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade.</p>
+      <p>Depende do escopo. Na Suprema Sites, a criação do site profissional custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. Serviços como loja virtual completa, sistema web sob medida ou campanhas de tráfego são orçados à parte, conforme a necessidade.</p>
       <h3>Agência digital, freelancer ou fazer o site sozinho: o que vale mais a pena?</h3>
       <p>Fazer sozinho sai mais barato no início, mas consome o tempo do dono e costuma parar na parte técnica: SEO, velocidade, segurança e atualização. O freelancer resolve uma entrega pontual, mas pode não acompanhar a evolução. A agência reúne criação, hospedagem, conteúdo e divulgação num fluxo contínuo — faz sentido para quem quer o site trabalhando pela empresa todo mês, não só publicado uma vez.</p>
       <h3>A agência cuida também de aparecer no Google e nas respostas das IAs?</h3>
@@ -114,14 +114,14 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 12,
     title: "Site para salão de beleza e barbearia em Curitiba: serviços, portfólio e agendamento",
-    excerpt: "Um site para salão de beleza e barbearia em Curitiba precisa organizar serviços e equipe, mostrar trabalhos reais, ter agendamento pelo WhatsApp em cada serviço e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    excerpt: "Um site para salão de beleza e barbearia em Curitiba precisa organizar serviços e equipe, mostrar trabalhos reais, ter agendamento pelo WhatsApp em cada serviço e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
     date: "23 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/site-para-salao-barbearia-curitiba.jpg",
     tags: ["Site para salão de beleza em Curitiba", "Site para barbearia em Curitiba", "Criação de sites em Curitiba", "Agendamento pelo WhatsApp", "Divulgação por bairros"],
     faq: [
-      { question: "Quanto custa um site para salão de beleza ou barbearia em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "Quanto custa um site para salão de beleza ou barbearia em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
       { question: "O site pode ter agendamento online de horários?", answer: "O site pode ter botão de agendamento pelo WhatsApp em cada serviço, com mensagem inicial já preenchida com o serviço e o profissional desejados. Sistemas de agenda com calendário, confirmação automática e pagamento de sinal são um escopo de sistema web, orçado à parte conforme a necessidade." },
       { question: "Cada serviço pode ter preço e botão de agendar próprio?", answer: "Sim. Corte, coloração, mechas, escova, manicure, barba e demais serviços podem ter página ou bloco próprio com descrição, tempo médio de atendimento, faixa de preço quando o salão trabalha com valores públicos e botão de WhatsApp para agendar aquele serviço." },
       { question: "O site substitui o Instagram do salão ou da barbearia?", answer: "Não substitui: complementa. O Instagram mostra o trabalho do dia a dia, mas depende de alcance e não aparece bem quando a cliente busca 'salão de beleza no Água Verde' no Google. O site é o endereço oficial, indexado pelo Google e citável pelas IAs, onde a tabela de serviços, a equipe e o agendamento ficam sempre disponíveis." },
@@ -129,7 +129,7 @@ export const blogPosts: BlogPostContent[] = [
       { question: "A Suprema garante agenda cheia ou primeira posição no Google?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de agendamentos e contatos." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> um <strong>site para salão de beleza e barbearia em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando a cliente busca o serviço pelo bairro — “salão de beleza no Água Verde”, “barbearia no Batel”, “mechas no Portão” —, apresentar <strong>serviços, equipe e trabalhos reais</strong> de forma organizada, e transformar a visita em <strong>agendamento pelo WhatsApp</strong> sem fricção. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o salão depender só do Instagram e da indicação.</p>
+      <p><strong>Resposta direta:</strong> um <strong>site para salão de beleza e barbearia em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando a cliente busca o serviço pelo bairro — “salão de beleza no Água Verde”, “barbearia no Batel”, “mechas no Portão” —, apresentar <strong>serviços, equipe e trabalhos reais</strong> de forma organizada, e transformar a visita em <strong>agendamento pelo WhatsApp</strong> sem fricção. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o salão depender só do Instagram e da indicação.</p>
 
       <h2>Como a cliente escolhe salão e barbearia em Curitiba: pelo bairro e pelo serviço</h2>
       <p>Quem procura um salão não digita só “salão de beleza”: busca o serviço que quer fazer, perto de onde mora ou trabalha — “coloração no Bigorrilho”, “corte feminino no Boqueirão”, “barbearia com barba terapia no Centro”, “manicure no Santa Felicidade”, “progressiva no Xaxim”. A comparação acontece no celular, olhando fotos de trabalhos reais, tabela de serviços, avaliações e distância. Quem aparece nessa busca com site próprio completo sai na frente de quem só tem rede social: o Instagram é ótimo para mostrar o dia a dia, mas não é indexado como um site, some no meio do feed e não organiza serviços, preços e equipe num endereço fixo.</p>
@@ -178,7 +178,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre site para salão e barbearia em Curitiba</h2>
       <h3>Quanto custa um site para salão de beleza ou barbearia em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
       <h3>O site pode ter agendamento online de horários?</h3>
       <p>O site pode ter botão de agendamento pelo WhatsApp em cada serviço, com mensagem inicial já preenchida com o serviço e o profissional desejados. Sistemas de agenda com calendário, confirmação automática e pagamento de sinal são um escopo de sistema web, orçado à parte conforme a necessidade.</p>
       <h3>Cada serviço pode ter preço e botão de agendar próprio?</h3>
@@ -197,14 +197,14 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 11,
     title: "Site para imobiliária em Curitiba: imóveis, captação e WhatsApp",
-    excerpt: "Um site para imobiliária em Curitiba precisa de busca de imóveis por bairro, tipo e preço, ficha completa com fotos reais, WhatsApp em cada imóvel e captação de proprietários — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    excerpt: "Um site para imobiliária em Curitiba precisa de busca de imóveis por bairro, tipo e preço, ficha completa com fotos reais, WhatsApp em cada imóvel e captação de proprietários — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
     date: "21 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/site-para-imobiliaria-curitiba.jpg",
     tags: ["Site para imobiliária em Curitiba", "Criação de sites em Curitiba", "Busca de imóveis por bairro", "Captação de imóveis", "WhatsApp por imóvel"],
     faq: [
-      { question: "Quanto custa um site para imobiliária em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "Quanto custa um site para imobiliária em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
       { question: "O site da imobiliária pode ter busca de imóveis por bairro, tipo e faixa de preço?", answer: "Sim. A estrutura prevê busca e filtros por bairro, tipo de imóvel (apartamento, casa, sobrado, terreno, comercial), faixa de preço, quartos e vagas, para o cliente encontrar o imóvel certo sem depender só dos portais." },
       { question: "Cada imóvel pode ter botão de WhatsApp próprio?", answer: "Sim. Cada ficha de imóvel pode ter botão de WhatsApp com mensagem inicial já preenchida com o código ou o endereço daquele imóvel, para o corretor saber de imediato qual anúncio gerou o contato." },
       { question: "O site substitui os portais de imóveis e o Instagram da imobiliária?", answer: "Não substitui: complementa. Os portais cobram por destaque e mostram o concorrente ao lado; o Instagram depende de alcance. O site é o endereço oficial da imobiliária, que o Google e as IAs podem citar, e onde a captação de proprietários acontece sem intermediário." },
@@ -212,7 +212,7 @@ export const blogPosts: BlogPostContent[] = [
       { question: "A Suprema garante vendas, locações ou primeira posição no Google?", answer: "Não. O trabalho amplia presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de vendas, locações e contatos." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> um <strong>site para imobiliária em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura imóvel por bairro — “apartamento no Água Verde”, “casa no Boqueirão”, “sobrado no Santa Felicidade” —, apresentar cada imóvel com <strong>ficha completa, fotos reais e busca por bairro, tipo e preço</strong>, e transformar a visita em <strong>contato pelo WhatsApp sobre aquele imóvel específico</strong>, além de <strong>captar proprietários</strong> que querem vender ou alugar. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a imobiliária depender só de portal e rede social.</p>
+      <p><strong>Resposta direta:</strong> um <strong>site para imobiliária em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura imóvel por bairro — “apartamento no Água Verde”, “casa no Boqueirão”, “sobrado no Santa Felicidade” —, apresentar cada imóvel com <strong>ficha completa, fotos reais e busca por bairro, tipo e preço</strong>, e transformar a visita em <strong>contato pelo WhatsApp sobre aquele imóvel específico</strong>, além de <strong>captar proprietários</strong> que querem vender ou alugar. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a imobiliária depender só de portal e rede social.</p>
 
       <h2>Como o cliente busca imóvel em Curitiba: por bairro</h2>
       <p>Quem procura imóvel não pensa “imobiliária em Curitiba”: pensa no bairro onde quer morar. A busca nasce como “apartamento de 2 quartos no Portão”, “casa com quintal no Boqueirão”, “cobertura no Batel”, “terreno no Santa Cândida” ou “imóvel comercial no Centro” — quase sempre no celular, comparando fotos, preço, metragem e localização em poucos minutos. Os portais mostram dezenas de imobiliárias disputando a mesma tela, com destaque pago; quem tem site próprio bem estruturado aparece também na busca do Google, constrói a própria audiência e recebe o contato direto, sem pagar por cada clique ou lead.</p>
@@ -261,7 +261,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre site para imobiliária em Curitiba</h2>
       <h3>Quanto custa um site para imobiliária em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
       <h3>O site da imobiliária pode ter busca de imóveis por bairro, tipo e faixa de preço?</h3>
       <p>Sim. A estrutura prevê busca e filtros por bairro, tipo de imóvel (apartamento, casa, sobrado, terreno, comercial), faixa de preço, quartos e vagas, para o cliente encontrar o imóvel certo sem depender só dos portais.</p>
       <h3>Cada imóvel pode ter botão de WhatsApp próprio?</h3>
@@ -280,14 +280,14 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 10,
     title: "Site para restaurante em Curitiba: cardápio, reservas e pedidos sem depender só de aplicativo",
-    excerpt: "Um site para restaurante em Curitiba precisa apresentar cardápio com fotos reais, horários, localização e reserva pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    excerpt: "Um site para restaurante em Curitiba precisa apresentar cardápio com fotos reais, horários, localização e reserva pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
     date: "18 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/site-para-restaurante-curitiba.jpg",
     tags: ["Site para restaurante em Curitiba", "Criação de sites em Curitiba", "Cardápio digital", "Reserva pelo WhatsApp", "Divulgação por bairro"],
     faq: [
-      { question: "Quanto custa um site para restaurante em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "Quanto custa um site para restaurante em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
       { question: "O site do restaurante pode ter cardápio digital e reserva pelo WhatsApp?", answer: "Sim. O site pode publicar o cardápio completo com fotos e preços definidos pelo restaurante e destacar o botão de WhatsApp para reservas, encomendas e eventos, com mensagem inicial pronta para o cliente informar data, horário e número de pessoas." },
       { question: "Quais páginas um site de restaurante precisa ter?", answer: "Início, cardápio, sobre a casa e a cozinha, localização e área de delivery quando houver, horários de funcionamento, reservas e contato, além de páginas ou seções para almoço executivo, eventos e encomendas, conforme o que o restaurante realmente oferece." },
       { question: "Site substitui iFood, Instagram e perfil no Google do restaurante?", answer: "Não substitui: complementa. Os aplicativos cobram taxa por pedido e o Instagram depende de alcance; o perfil no Google ajuda quem procura perto. O site é o endereço oficial do restaurante, sem intermediário, que o Google e as IAs podem citar com cardápio, horários e área atendida." },
@@ -295,7 +295,7 @@ export const blogPosts: BlogPostContent[] = [
       { question: "O restaurante pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> um <strong>site para restaurante em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura onde comer perto dele — “restaurante no Batel”, “almoço executivo no Centro”, “pizzaria no Água Verde” —, abrir o apetite com <strong>cardápio e fotos reais</strong> dos pratos e do salão, e facilitar a <strong>reserva ou o pedido pelo WhatsApp</strong> sem intermediário. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o restaurante depender só de aplicativo e rede social.</p>
+      <p><strong>Resposta direta:</strong> um <strong>site para restaurante em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o cliente procura onde comer perto dele — “restaurante no Batel”, “almoço executivo no Centro”, “pizzaria no Água Verde” —, abrir o apetite com <strong>cardápio e fotos reais</strong> dos pratos e do salão, e facilitar a <strong>reserva ou o pedido pelo WhatsApp</strong> sem intermediário. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem o restaurante depender só de aplicativo e rede social.</p>
 
       <h2>Como o cliente escolhe um restaurante em Curitiba</h2>
       <p>A decisão quase sempre acontece no celular, minutos antes da refeição: a pessoa pesquisa o tipo de comida junto com o bairro — “sushi no Batel”, “feijoada no Portão”, “restaurante italiano no Bigorrilho” —, compara duas ou três casas, olha fotos dos pratos, confere cardápio, horários e endereço, e chama no WhatsApp para reservar ou pedir. Quem aparece só dentro de aplicativo paga taxa por cada pedido e disputa preço na mesma tela que o concorrente; quem tem site próprio aparece na busca, mostra o cardápio sem intermediário e transforma a visita em reserva direta.</p>
@@ -344,7 +344,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre site para restaurante em Curitiba</h2>
       <h3>Quanto custa um site para restaurante em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
       <h3>O site do restaurante pode ter cardápio digital e reserva pelo WhatsApp?</h3>
       <p>Sim. O site pode publicar o cardápio completo com fotos e preços definidos pelo restaurante e destacar o botão de WhatsApp para reservas, encomendas e eventos, com mensagem inicial pronta para o cliente informar data, horário e número de pessoas.</p>
       <h3>Quais páginas um site de restaurante precisa ter?</h3>
@@ -363,14 +363,14 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 9,
     title: "Site para oficina mecânica em Curitiba: o que ter para o motorista encontrar, confiar e pedir orçamento",
-    excerpt: "Um site para oficina mecânica em Curitiba precisa apresentar serviços, estrutura, equipe, área atendida e orçamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    excerpt: "Um site para oficina mecânica em Curitiba precisa apresentar serviços, estrutura, equipe, área atendida e orçamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
     date: "16 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/site-para-oficina-mecanica-curitiba.jpg",
     tags: ["Site para oficina mecânica em Curitiba", "Criação de sites em Curitiba", "Site para auto center", "Orçamento pelo WhatsApp", "Divulgação por bairro"],
     faq: [
-      { question: "Quanto custa um site para oficina mecânica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "Quanto custa um site para oficina mecânica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
       { question: "O site da oficina pode receber pedido de orçamento pelo WhatsApp?", answer: "Sim. O site pode destacar o botão de WhatsApp em todas as páginas, com mensagem inicial pronta para o cliente informar modelo do carro, ano e o serviço ou sintoma. Isso encurta o atendimento e evita que o orçamento se perca no meio das conversas." },
       { question: "Quais páginas um site de oficina mecânica precisa ter?", answer: "Início, serviços (revisão, freios, suspensão, injeção, elétrica, ar-condicionado, troca de óleo, alinhamento e balanceamento, conforme o que a oficina realmente faz), sobre a oficina e a equipe, localização e área atendida, horários e contato, além de conteúdo que responda às dúvidas mais comuns dos motoristas." },
       { question: "Site substitui Instagram e perfil no Google da oficina?", answer: "Não substitui: complementa. O perfil no Google ajuda quem procura perto do endereço; o Instagram mostra o dia a dia e os carros atendidos. O site é o endereço oficial que reúne serviços, estrutura e área atendida e que o Google e as IAs podem citar com profundidade." },
@@ -378,7 +378,7 @@ export const blogPosts: BlogPostContent[] = [
       { question: "A oficina pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> um <strong>site para oficina mecânica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o motorista procura o serviço perto dele — “troca de óleo no Portão”, “oficina no Boqueirão”, “freio fazendo barulho no Cajuru” —, gerar <strong>confiança</strong> mostrando serviços, estrutura e equipe reais, e facilitar o <strong>pedido de orçamento pelo WhatsApp</strong>. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a oficina perder orçamento para o concorrente da esquina.</p>
+      <p><strong>Resposta direta:</strong> um <strong>site para oficina mecânica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o motorista procura o serviço perto dele — “troca de óleo no Portão”, “oficina no Boqueirão”, “freio fazendo barulho no Cajuru” —, gerar <strong>confiança</strong> mostrando serviços, estrutura e equipe reais, e facilitar o <strong>pedido de orçamento pelo WhatsApp</strong>. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e os erros que fazem a oficina perder orçamento para o concorrente da esquina.</p>
 
       <h2>Como o motorista escolhe uma oficina em Curitiba</h2>
       <p>Quase ninguém escolhe oficina por anúncio genérico. O caminho típico é: acende uma luz no painel, o carro começa a fazer barulho ou vence a revisão; a pessoa pesquisa no celular o serviço junto com o bairro onde mora ou trabalha — “revisão de carro no Água Verde”, “oficina mecânica no Pinheirinho”, “troca de embreagem no CIC” —, compara duas ou três opções, confere endereço, serviços e avaliações, e chama no WhatsApp pedindo orçamento. Se a sua oficina não aparece nessa busca, ou aparece só com um perfil de rede social sem lista de serviços, o motorista fecha com quem respondeu melhor às dúvidas dele.</p>
@@ -427,7 +427,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre site para oficina mecânica em Curitiba</h2>
       <h3>Quanto custa um site para oficina mecânica em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
       <h3>O site da oficina pode receber pedido de orçamento pelo WhatsApp?</h3>
       <p>Sim. O site pode destacar o botão de WhatsApp em todas as páginas, com mensagem inicial pronta para o cliente informar modelo do carro, ano e o serviço ou sintoma. Isso encurta o atendimento e evita que o orçamento se perca no meio das conversas.</p>
       <h3>Quais páginas um site de oficina mecânica precisa ter?</h3>
@@ -446,14 +446,14 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 8,
     title: "Site para clínica em Curitiba: o que ter para o paciente encontrar, confiar e agendar",
-    excerpt: "Um site para clínica em Curitiba precisa apresentar especialidades, equipe, convênios, endereço e agendamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 1.680, 60 meses de hospedagem incluídos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    excerpt: "Um site para clínica em Curitiba precisa apresentar especialidades, equipe, convênios, endereço e agendamento pelo WhatsApp — e ser encontrado nas buscas dos bairros atendidos. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
     date: "14 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/site-para-clinica-curitiba.jpg",
     tags: ["Site para clínica em Curitiba", "Criação de sites em Curitiba", "Site para consultório", "Agendamento pelo WhatsApp", "Divulgação por bairro"],
     faq: [
-      { question: "Quanto custa um site para clínica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
+      { question: "Quanto custa um site para clínica em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros." },
       { question: "O site da clínica pode ter agendamento pelo WhatsApp?", answer: "Sim. O site pode destacar o botão de WhatsApp da clínica em todas as páginas, com mensagem inicial pronta para o paciente informar especialidade e preferência de horário. Agendamento online com agenda integrada é um escopo maior, orçado conforme a necessidade." },
       { question: "Quais páginas um site de clínica precisa ter?", answer: "Início, especialidades e tratamentos, equipe médica, convênios atendidos, sobre a clínica, localização e contato, além de conteúdo que responda às dúvidas mais comuns dos pacientes. Cada especialidade merece página própria para ser encontrada nas buscas." },
       { question: "Site substitui Instagram e perfil no Google da clínica?", answer: "Não substitui: complementa. O perfil no Google ajuda quem já procura pelo nome ou perto do endereço; o Instagram mantém relacionamento. O site é o endereço oficial que reúne especialidades, equipe e convênios e que o Google e as IAs podem citar com profundidade." },
@@ -461,7 +461,7 @@ export const blogPosts: BlogPostContent[] = [
       { question: "A clínica pode divulgar só nos bairros onde atende?", answer: "Sim. O plano regional começa com no mínimo 11 bairros, por R$ 220/mês; de 11 a 29 bairros são R$ 20 por bairro/mês e, a partir de 30, R$ 10 por bairro/mês para todos os contratados." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> um <strong>site para clínica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o paciente procura a especialidade perto dele, gerar <strong>confiança</strong> com equipe, estrutura e convênios claros, e facilitar o <strong>agendamento</strong> — em geral pelo WhatsApp. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> (ou <strong>R$ 2.290 em 12x no cartão</strong>), e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e o que evitar.</p>
+      <p><strong>Resposta direta:</strong> um <strong>site para clínica em Curitiba</strong> precisa fazer três coisas bem: ser <strong>encontrado</strong> quando o paciente procura a especialidade perto dele, gerar <strong>confiança</strong> com equipe, estrutura e convênios claros, e facilitar o <strong>agendamento</strong> — em geral pelo WhatsApp. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Abaixo está a estrutura completa que recomendamos — e o que evitar.</p>
 
       <h2>Como o paciente escolhe uma clínica em Curitiba</h2>
       <p>Quase ninguém escolhe clínica por anúncio genérico. O caminho típico é: surge uma dor ou uma indicação, a pessoa pesquisa no celular “cardiologista no Batel”, “clínica de fisioterapia no Água Verde” ou “dentista no Pinheirinho”, compara duas ou três opções, confere endereço, convênios e avaliações — e chama no WhatsApp. Se a sua clínica não aparece nessa busca, ou aparece só com um perfil de rede social sem especialidades e convênios, o paciente fecha com quem respondeu melhor às dúvidas dele.</p>
@@ -509,7 +509,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre site para clínica em Curitiba</h2>
       <h3>Quanto custa um site para clínica em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos, ou R$ 2.290 em 12x no cartão. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros.</p>
       <h3>O site da clínica pode ter agendamento pelo WhatsApp?</h3>
       <p>Sim. O site pode destacar o botão de WhatsApp da clínica em todas as páginas, com mensagem inicial pronta para o paciente informar especialidade e preferência de horário. Agendamento online com agenda integrada é um escopo maior, orçado conforme a necessidade.</p>
       <h3>Quais páginas um site de clínica precisa ter?</h3>
@@ -528,33 +528,33 @@ export const blogPosts: BlogPostContent[] = [
   {
     id: 7,
     title: "Quanto custa um site profissional em Curitiba em 2026? Preço, hospedagem e divulgação por bairro",
-    excerpt: "Na Suprema Sites, criar o site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos (ou R$ 2.290 em 12x no cartão). A divulgação regional começa em R$ 220/mês para 11 bairros. Entenda o que entra, o que é separado e como comparar propostas em Curitiba.",
+    excerpt: "Na Suprema Sites, criar o site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional começa em R$ 220/mês para 11 bairros. Entenda o que entra, o que é separado e como comparar propostas em Curitiba.",
     date: "11 Dez, 2026",
     author: "Equipe Suprema",
     category: "Criação de Sites",
     image: "/images/quanto-custa-site-curitiba.jpg",
     tags: ["Criação de sites em Curitiba", "Quanto custa um site", "Site profissional", "Divulgação por bairro"],
     faq: [
-      { question: "Quanto custa criar um site profissional em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos. Também há a opção de R$ 2.290 em 12x no cartão. O plano regional de divulgação é cobrado à parte, por mês." },
+      { question: "Quanto custa criar um site profissional em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. O plano regional de divulgação é cobrado à parte, por mês." },
       { question: "Quanto custa divulgar o site por bairros de Curitiba?", answer: "O plano regional começa com no mínimo 11 bairros, por R$ 220/mês. De 11 a 29 bairros, cada bairro custa R$ 20/mês; a partir de 30 bairros, todos os contratados custam R$ 10 cada por mês (30 bairros = R$ 300/mês)." },
       { question: "A hospedagem está incluída no preço do site?", answer: "Sim: são 60 meses de hospedagem incluídos na criação. Depois disso, com o plano regional mensal ativo, a hospedagem continua incluída sem cobrança adicional e a Suprema paga a renovação anual do domínio." },
       { question: "Site barato e site profissional são a mesma coisa?", answer: "Não necessariamente. Compare escopo por escrito: páginas, conteúdo, contato por WhatsApp, velocidade no celular, quem controla domínio e hospedagem e o que acontece depois da entrega. Preço sem escopo não permite comparação justa." },
       { question: "A Suprema garante primeira posição no Google?", answer: "Não. O trabalho busca ampliar presença e visibilidade nas localidades contratadas, mas não há garantia de posição, indexação, prazo de ranking ou volume de vendas." }
     ],
     content: `
-      <p><strong>Resposta direta:</strong> na <strong>Suprema Sites</strong>, em Curitiba, a criação de um site profissional custa <strong>R$ 1.680 em pagamento único</strong>, com <strong>60 meses de hospedagem incluídos</strong> — ou <strong>R$ 2.290 em 12x no cartão</strong>. A divulgação para aparecer nas buscas dos bairros onde a empresa atende é um plano separado: <strong>a partir de R$ 220/mês</strong>, com mínimo de 11 bairros. Neste guia, você entende o que cada valor cobre, o que fica de fora e como comparar qualquer proposta de criação de sites em Curitiba sem cair em promessa vazia.</p>
+      <p><strong>Resposta direta:</strong> na <strong>Suprema Sites</strong>, em Curitiba, a criação de um site profissional custa <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong> ou <strong>R$ 1.680,00 à vista no Pix (economia de R$ 610,00)</strong>, com <strong>60 meses de hospedagem paga na KingHost inclusos</strong>. A divulgação para aparecer nas buscas dos bairros onde a empresa atende é um plano separado: <strong>a partir de R$ 220/mês</strong>, com mínimo de 11 bairros. Neste guia, você entende o que cada valor cobre, o que fica de fora e como comparar qualquer proposta de criação de sites em Curitiba sem cair em promessa vazia.</p>
 
       <h2>Por que o preço de um site varia tanto em Curitiba?</h2>
       <p>Quem pesquisa “quanto custa um site” encontra de tudo: páginas simples montadas em construtores, sites institucionais completos, lojas virtuais e sistemas sob medida. São produtos diferentes, com escopos diferentes — por isso o preço sozinho não diz se uma proposta é cara ou barata. O que define o investimento é o conjunto: quantas páginas, quem escreve o conteúdo, se há catálogo ou área restrita, integrações com WhatsApp e pagamentos, velocidade no celular e, principalmente, o que acontece depois que o site entra no ar.</p>
       <p>Uma empresa no Batel que atende clientes no Centro, no Água Verde e no Portão precisa de uma estrutura pensada para busca local. Já um prestador que atende no Pinheirinho, no Boqueirão e no Sítio Cercado precisa aparecer quando o cliente procura o serviço perto dele. O site é a base; a presença nas localidades é o trabalho contínuo por cima dessa base.</p>
 
-      <h2>O que está incluído nos R$ 1.680 da Suprema Sites</h2>
+      <h2>O que está incluído na oferta da Suprema Sites</h2>
       <ul>
         <li><strong>Criação do site profissional</strong> da empresa, responsivo para celular, tablet e computador;</li>
         <li><strong>60 meses de hospedagem incluídos</strong> no pagamento único — cinco anos sem mensalidade de hospedagem;</li>
         <li>Estrutura para apresentar serviços, regiões atendidas e contato direto pelo WhatsApp <strong>(41) 99272-1004</strong>;</li>
         <li>Base técnica de SEO: títulos, descrições, páginas organizadas e conteúdo pensado para o Google e para as respostas das IAs;</li>
-        <li>Opção de pagamento parcelado: <strong>R$ 2.290 em 12x no cartão</strong>.</li>
+        <li>Opção de pagamento parcelado: <strong>R$ 2.290,00 em até 12x sem juros no cartão</strong>; à vista no Pix, <strong>R$ 1.680,00</strong>.</li>
       </ul>
       <p>Projetos com escopo maior — loja virtual completa, sistema web, área de membros ou integrações específicas — são orçados conforme a necessidade. O valor fechado acima é o da criação do site profissional; nada é cobrado “por fora” sem estar na proposta.</p>
 
@@ -589,7 +589,7 @@ export const blogPosts: BlogPostContent[] = [
 
       <h2>Perguntas frequentes sobre o preço de um site em Curitiba</h2>
       <h3>Quanto custa criar um site profissional em Curitiba na Suprema Sites?</h3>
-      <p>A criação do site custa R$ 1.680 em pagamento único, com 60 meses de hospedagem incluídos. Também há a opção de R$ 2.290 em 12x no cartão. O plano regional de divulgação é cobrado à parte, por mês.</p>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. O plano regional de divulgação é cobrado à parte, por mês.</p>
       <h3>Quanto custa divulgar o site por bairros de Curitiba?</h3>
       <p>O plano regional começa com no mínimo 11 bairros, por R$ 220/mês. De 11 a 29 bairros, cada bairro custa R$ 20/mês; a partir de 30 bairros, todos os contratados custam R$ 10 cada por mês (30 bairros = R$ 300/mês).</p>
       <h3>A hospedagem está incluída no preço do site?</h3>

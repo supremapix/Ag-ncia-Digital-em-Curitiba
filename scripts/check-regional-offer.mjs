@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import { regionalSubtotal, offer } from '../data/regionalOffer.ts';
 import { commercialNeighborhoods, metropolitanNeighbors } from '../data/commercialLocalities.ts';
 assert.equal(offer.sitePrice,1680);
+assert.equal(offer.siteCardPrice,2290);
+assert.equal(offer.siteCardPrice-offer.sitePrice,offer.siteDiscount);
 assert.equal(offer.hostingMonths,60);
 for(const [count,total] of [[0,null],[1,null],[10,null],[11,220],[29,580],[30,300],[31,310],[75,750]]) assert.equal(regionalSubtotal(count),total);
 assert.throws(()=>regionalSubtotal(-1),RangeError);
