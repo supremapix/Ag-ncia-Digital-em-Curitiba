@@ -15,6 +15,99 @@ export interface BlogPostContent {
 export const blogPosts: BlogPostContent[] = [
   localProvidersPost,
   {
+    id: 14,
+    title: "Site para advogado e escritório de advocacia em Curitiba: o que a OAB permite, estrutura e quanto custa",
+    excerpt: "Um site para advogado ou escritório de advocacia em Curitiba precisa ser institucional e informativo, dentro do Código de Ética da OAB e do Provimento 205/2021, com uma página por área de atuação, conteúdo jurídico informativo, LGPD e contato claro. Veja a estrutura completa, quanto custa na Suprema Sites (R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos) e como funciona a divulgação regional a partir de R$ 220/mês.",
+    date: "28 Dez, 2026",
+    author: "Equipe Suprema",
+    category: "Criação de Sites",
+    image: "/images/site-para-advogado-curitiba.jpg",
+    tags: ["Site para advogado", "Site para escritório de advocacia", "Advocacia em Curitiba", "Site Express Serviços", "Divulgação por bairros"],
+    faq: [
+      { question: "Advogado pode ter site? O que a OAB permite?", answer: "Sim. A publicidade na advocacia é permitida em caráter informativo, conforme o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021 do Conselho Federal: o site pode apresentar o nome do advogado ou da sociedade, o número de inscrição na OAB, a formação, as áreas de atuação, o endereço e conteúdo explicativo sobre Direito. O que não pode é mercantilizar a profissão: promessa ou garantia de resultado, captação indevida de clientela, divulgação de valores de honorários como chamariz e linguagem de propaganda comercial." },
+      { question: "Quanto custa um site para advogado ou escritório em Curitiba na Suprema Sites?", answer: "A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. O valor é o mesmo dos demais segmentos: o que muda no site jurídico é a estrutura e o cuidado com as regras da OAB, não o preço." },
+      { question: "Quais páginas um site de escritório de advocacia precisa ter?", answer: "O essencial: página inicial institucional, uma página por área de atuação (trabalhista, família, civil, previdenciário, empresarial, penal etc.), página sobre o escritório e a equipe com número da OAB, conteúdo informativo (artigos que respondem dúvidas reais), contato com WhatsApp e endereço, e a política de privacidade exigida pela LGPD. Cada área de atuação com página própria é o que permite ser encontrado nas buscas específicas de cada tema." },
+      { question: "Site de advogado pode ter blog e aparecer no Google?", answer: "Pode e deve: conteúdo jurídico informativo é permitido pela OAB e é a principal forma de o escritório ser encontrado nas buscas e citado nas respostas das IAs. O artigo precisa ser explicativo — como funciona um direito, prazos, documentos, cuidados — sem prometer resultado em casos concretos e sem transformar o conteúdo em anúncio de honorários." },
+      { question: "O site pode ter botão de WhatsApp e formulário de contato?", answer: "Pode: canais de contato são informação de atendimento, permitidos. O cuidado é com o texto ao redor: nada de promessa de ganho de causa, urgência artificial ou oferta comercial. O formulário deve coletar só o necessário, com aviso de privacidade, porque dados de quem procura um advogado são sensíveis por natureza (LGPD)." },
+      { question: "A Suprema Sites garante clientes ou primeira posição no Google para o escritório?", answer: "Não — e na advocacia essa promessa seria ainda mais grave, porque resultado jurídico e captação não podem ser garantidos nem anunciados. O que entregamos é o trabalho correto: site completo e rápido, páginas por área de atuação, conteúdo informativo contínuo e presença local nos bairros atendidos. Posição e contato são consequência do trabalho ao longo do tempo, nunca promessa." }
+    ],
+    content: `
+      <p><strong>Resposta direta:</strong> um <strong>site para advogado ou escritório de advocacia em Curitiba</strong> precisa ser <strong>institucional e informativo</strong> — dentro das regras da OAB — e ao mesmo tempo ser <strong>encontrado</strong> quando alguém busca a área de atuação pelo bairro ou pela cidade: “advogado trabalhista no Centro”, “advogado de família no Água Verde”, “inventário em Curitiba”. Na <strong>Suprema Sites</strong>, a criação desse site custa <strong>R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos</strong>, e a divulgação nos bairros atendidos começa em <strong>R$ 220/mês</strong>. Neste guia: o que a OAB permite e proíbe num site jurídico, a estrutura completa por áreas de atuação, o papel do conteúdo informativo e os erros que colocam o escritório em risco ético ou invisível no Google.</p>
+
+      <h2>Primeiro as regras: o que a OAB permite num site de advocacia</h2>
+      <p>Advocacia não é comércio, e o site precisa refletir isso. O Código de Ética e Disciplina da OAB e o Provimento nº 205/2021 do Conselho Federal tratam a publicidade profissional como <strong>informativa</strong>: pode informar, não pode vender como produto. Na prática:</p>
+      <ul>
+        <li><strong>Pode:</strong> nome do advogado ou da sociedade exatamente como registrado, número de inscrição na OAB e seccional, formação e títulos, áreas de atuação, endereço, telefone, WhatsApp, e-mail e conteúdo explicativo sobre Direito;</li>
+        <li><strong>Pode:</strong> publicar artigos e guias informativos sobre temas jurídicos e, nos termos do Provimento 205/2021, impulsionar esse conteúdo informativo;</li>
+        <li><strong>Não pode:</strong> promessa ou garantia de resultado (“ganhe sua causa”, “recupere seu dinheiro”), captação indevida de clientela, linguagem mercantil, divulgação de honorários como propaganda, fotos sensacionalistas ou comparações com outros escritórios;</li>
+        <li><strong>Deve:</strong> manter discrição e sobriedade — o tom do site é o de uma instituição que informa, não o de uma loja que anuncia.</li>
+      </ul>
+      <p>Quem cria o site precisa conhecer essas fronteiras antes de escrever a primeira linha. Um site lindo que promete resultado rende processo ético; um site ético que ninguém encontra não cumpre a função. O trabalho é acertar os dois lados. E a conferência final de conformidade é sempre do escritório, com o texto vigente da OAB na mão — regra que já mudou antes e pode mudar de novo.</p>
+
+      <h2>A estrutura que funciona: uma página por área de atuação</h2>
+      <p>Ninguém busca “advogado” no genérico quando tem um problema: busca o problema. Por isso a espinha dorsal do site jurídico é a página por área de atuação:</p>
+      <ul>
+        <li><strong>Direito Trabalhista:</strong> verbas rescisórias, horas extras, assédio, justa causa — explicando direitos e prazos sem prometer desfecho;</li>
+        <li><strong>Direito de Família e Sucessões:</strong> divórcio, guarda, pensão, inventário e testamento — tema delicado, tom acolhedor e estritamente informativo;</li>
+        <li><strong>Direito Civil e do Consumidor:</strong> contratos, cobranças, danos, problemas com empresas e bancos;</li>
+        <li><strong>Direito Previdenciário:</strong> aposentadorias, benefícios por incapacidade, revisões — sempre lembrando que cada caso depende de análise;</li>
+        <li><strong>Direito Empresarial:</strong> contratos, societário, recuperação de crédito para empresas da região;</li>
+        <li><strong>Direito Penal e Imobiliário:</strong> conforme a atuação real do escritório — página só do que o escritório de fato atende.</li>
+      </ul>
+      <p>Cada página explica, em linguagem que o leigo entende, o que é aquela área, quais situações ela cobre, quais documentos costumam ser necessários e como funciona o primeiro atendimento. Nada de copiar texto de outro escritório: conteúdo original é o que o Google e as IAs valorizam — e o que a ética exige.</p>
+
+      <h2>Conteúdo informativo: o motor de ser encontrado (e citado pelas IAs)</h2>
+      <p>As perguntas que chegam ao escritório toda semana são os temas dos artigos: “quanto tempo tenho para cobrar horas extras?”, “inventário pode ser feito em cartório?”, “fui demitido, o que recebo?”. Um artigo completo por tema, respondendo de forma direta no início e aprofundando depois, faz três trabalhos ao mesmo tempo: ajuda quem lê, mostra autoridade real do escritório e dá ao Google e às IAs material para indexar e citar. É o mesmo princípio dos guias desta casa, como <a href="/blog/13">o que faz uma agência digital em Curitiba</a> e <a href="/blog/7">quanto custa um site profissional</a> — transposto para o Direito, com o cuidado ético redobrado.</p>
+
+      <h2>Confiança, sigilo e LGPD no site jurídico</h2>
+      <ul>
+        <li><strong>Identificação completa:</strong> nome, OAB, endereço e canais oficiais — quem procura advogado confere se o escritório existe;</li>
+        <li><strong>Equipe real:</strong> foto e mini-currículo de cada advogado, sem superlativos de propaganda (“o melhor”, “o maior”);</li>
+        <li><strong>Formulário enxuto:</strong> nome, contato e tema geral — nunca pedir detalhes do caso em campo aberto; o relato sensível fica para a conversa protegida;</li>
+        <li><strong>Política de privacidade (LGPD):</strong> página própria explicando coleta, uso e direitos do titular; dados de quem busca ajuda jurídica são sensíveis por natureza;</li>
+        <li><strong>Site rápido e seguro:</strong> HTTPS, velocidade no celular e hospedagem estável — a primeira impressão de profissionalismo acontece antes da leitura.</li>
+      </ul>
+
+      <h2>Presença local: os bairros onde os clientes estão</h2>
+      <p>Escritórios no Centro e no Batel atendem a cidade inteira, mas quem busca costuma incluir o bairro onde mora ou trabalha — no Portão, no Boqueirão, no Água Verde, em São José dos Pinhais, em Colombo, em Pinhais. A divulgação regional da Suprema trabalha as localidades contratadas com páginas e conteúdo local, a partir de <strong>R$ 220/mês para 11 bairros</strong> (de 11 a 29 bairros, R$ 20 por bairro/mês; a partir de 30, R$ 10 por bairro/mês para todos). Veja como funciona na página de <a href="/presenca-local">presença local</a> e nos <a href="/bairros-curitiba">bairros de Curitiba</a>. Para quem precisa do site no ar no formato enxuto e direto, existe o <a href="/site-express-servicos">Site Express Serviços</a> — no caso jurídico, sempre adaptado ao tom institucional que a OAB exige.</p>
+
+      <h2>Quanto custa um site para advogado em Curitiba</h2>
+      <ul>
+        <li><strong>Criação do site: R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos</strong>;</li>
+        <li><strong>Divulgação regional: a partir de R$ 220/mês</strong> — plano separado, mínimo de 11 bairros;</li>
+        <li>Com o plano de divulgação ativo, a <strong>renovação anual do domínio é paga pela Suprema</strong> e, após os 60 meses iniciais, a <strong>hospedagem continua incluída</strong>;</li>
+        <li>Honorários advocatícios não entram aqui: são do escritório, combinados com cada cliente — e, pelas regras da OAB, não são material de propaganda do site.</li>
+      </ul>
+
+      <h2>Erros comuns em sites de advocacia</h2>
+      <ul>
+        <li>Prometer resultado ou usar linguagem de vendas — risco ético direto;</li>
+        <li>Uma página única “áreas de atuação” com uma linha por tema — não posiciona em nenhuma busca específica;</li>
+        <li>Copiar artigos de outros escritórios ou de bancos de texto — nem ética nem SEO;</li>
+        <li>Formulário pedindo o caso inteiro em texto aberto, sem política de privacidade;</li>
+        <li>Site sem número da OAB, sem endereço e sem equipe identificada — destrói a confiança que o tema exige;</li>
+        <li>Depender só de rede social: perfil não é patrimônio do escritório e não aparece direito nas buscas por área e bairro.</li>
+      </ul>
+
+      <h2>Perguntas frequentes sobre site para advogado e escritório de advocacia</h2>
+      <h3>Advogado pode ter site? O que a OAB permite?</h3>
+      <p>Sim. A publicidade na advocacia é permitida em caráter informativo, conforme o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021 do Conselho Federal: o site pode apresentar o nome do advogado ou da sociedade, o número de inscrição na OAB, a formação, as áreas de atuação, o endereço e conteúdo explicativo sobre Direito. O que não pode é mercantilizar a profissão: promessa ou garantia de resultado, captação indevida de clientela, divulgação de valores de honorários como chamariz e linguagem de propaganda comercial.</p>
+      <h3>Quanto custa um site para advogado ou escritório em Curitiba na Suprema Sites?</h3>
+      <p>A criação do site custa R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos. A divulgação regional por bairros é um plano separado, a partir de R$ 220/mês para 11 bairros. O valor é o mesmo dos demais segmentos: o que muda no site jurídico é a estrutura e o cuidado com as regras da OAB, não o preço.</p>
+      <h3>Quais páginas um site de escritório de advocacia precisa ter?</h3>
+      <p>O essencial: página inicial institucional, uma página por área de atuação (trabalhista, família, civil, previdenciário, empresarial, penal etc.), página sobre o escritório e a equipe com número da OAB, conteúdo informativo (artigos que respondem dúvidas reais), contato com WhatsApp e endereço, e a política de privacidade exigida pela LGPD. Cada área de atuação com página própria é o que permite ser encontrado nas buscas específicas de cada tema.</p>
+      <h3>Site de advogado pode ter blog e aparecer no Google?</h3>
+      <p>Pode e deve: conteúdo jurídico informativo é permitido pela OAB e é a principal forma de o escritório ser encontrado nas buscas e citado nas respostas das IAs. O artigo precisa ser explicativo — como funciona um direito, prazos, documentos, cuidados — sem prometer resultado em casos concretos e sem transformar o conteúdo em anúncio de honorários.</p>
+      <h3>O site pode ter botão de WhatsApp e formulário de contato?</h3>
+      <p>Pode: canais de contato são informação de atendimento, permitidos. O cuidado é com o texto ao redor: nada de promessa de ganho de causa, urgência artificial ou oferta comercial. O formulário deve coletar só o necessário, com aviso de privacidade, porque dados de quem procura um advogado são sensíveis por natureza (LGPD).</p>
+      <h3>A Suprema Sites garante clientes ou primeira posição no Google para o escritório?</h3>
+      <p>Não — e na advocacia essa promessa seria ainda mais grave, porque resultado jurídico e captação não podem ser garantidos nem anunciados. O que entregamos é o trabalho correto: site completo e rápido, páginas por área de atuação, conteúdo informativo contínuo e presença local nos bairros atendidos. Posição e contato são consequência do trabalho ao longo do tempo, nunca promessa.</p>
+
+      <h2>Próximo passo</h2>
+      <p>Se o seu escritório precisa de um site institucional, dentro das regras da OAB e encontrado nas buscas de Curitiba e da Região Metropolitana, fale com a Suprema Sites pelo WhatsApp <strong>(41) 99272-1004</strong> ou pela <a href="/contato">página de contato</a>. Estamos na Av. Sete de Setembro, 2775, no Batel, em Curitiba - PR. Conte suas áreas de atuação e os bairros que atende e montamos a proposta no seu escopo — sem compromisso e sem promessa de resultado, como manda a ética dos dois lados.</p>
+    `
+  },
+  {
     id: 13,
     title: "Agência digital em Curitiba: o que faz, quanto custa e como escolher",
     excerpt: "O que uma agência digital em Curitiba faz na prática (criação de sites, SEO, GEO/AIO, presença local por bairros, conteúdo e hospedagem), quanto custa — na Suprema Sites, site por R$ 2.290,00 em até 12x sem juros no cartão ou R$ 1.680,00 à vista no Pix (economia de R$ 610,00), com 60 meses de hospedagem paga na KingHost inclusos e divulgação a partir de R$ 220/mês —, agência x freelancer x faça-você-mesmo e o checklist honesto para escolher sem cair em promessa de ranking garantido.",
